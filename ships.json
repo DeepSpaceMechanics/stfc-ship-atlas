@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Deep Space Mechanics — STFC 1★–7★ Web Ship Atlas",
-    "version": "1.3.0",
+    "version": "2.0.0",
     "updated": "2026-12-06",
     "hubUrl": "https://deepspacemechanics.github.io/",
     "companionPackUrl": "https://ko-fi.com/deepspacemechanics/shop",
@@ -94,6 +94,47 @@
       "linkedTool": null
     },
     {
+      "id": "orion-corvette",
+      "name": "Orion Corvette",
+      "stars": 1,
+      "gradeLabel": "1★ (Grade 1)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 5,
+      "maxTier": 4,
+      "warpMin": 3,
+      "warpMax": 12,
+      "verdict": "Starter Hull",
+      "verdictType": "neutral",
+      "badges": [
+        "1★ Battleship",
+        "Early Combat"
+      ],
+      "origins": "Light Orion Syndicate raider corvette built for early-sector skirmishes.",
+      "unlockSource": "Shipyard Level 5 blueprint research and Ops 5–9 mission drops.",
+      "primaryUse": "First Battleship hull for countering early Explorer hostiles before Talla unlocks at Ops 14.",
+      "firingPattern": "2 Light Kinetic & Energy Weapons.",
+      "abilityName": "Raider Plating",
+      "abilityDesc": "Modest hull armor for Ops 5–13 hostile clears.",
+      "crews": {
+        "grinding": "Cadet Uhura (C) + Cadet McCoy + Cadet Kirk.",
+        "specialty": "Next Gen La Forge (C) + Next Gen Crusher + Chen.",
+        "lowerDeck": "Highest Attack and Health officers available."
+      },
+      "upgradeNotes": "Keep investment minimal; replace with Talla at Ops 14.",
+      "refits": [
+        {
+          "name": "Base Syndicate Hull",
+          "bonus": "Standard 1★ Battleship stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap once Talla or 3★ warships are operational.",
+      "linkedTool": null,
+      "blueprint": "independent_gunship"
+    },
+    {
       "id": "phindra",
       "name": "Phindra",
       "stars": 2,
@@ -132,6 +173,88 @@
       "refineryProtocols": "No dedicated refinery loop.",
       "scrappingRoi": "Scrap after Ops 20+ once 3★ warships replace your 2★ fleet (3.9% 2★-to-3★ ratio).",
       "linkedTool": null
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish (2★)",
+      "stars": 2,
+      "gradeLabel": "2★ (Grade 2)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 12,
+      "maxTier": 7,
+      "warpMin": 14,
+      "warpMax": 25,
+      "verdict": "Early Powerhouse",
+      "verdictType": "good",
+      "badges": [
+        "2★ Rare Explorer",
+        "Ops 12–20 Carry"
+      ],
+      "origins": "Ambassador Spock's high-speed experimental Vulcan vessel from Star Trek (2009).",
+      "unlockSource": "Ops 12–18 Event Stores and early milestone missions.",
+      "primaryUse": "Dominates Ops 12–20 PvE and mission bosses—easily outperforms every other 2★ combat hull.",
+      "firingPattern": "3 High-Damage Energy Weapons.",
+      "abilityName": "Vulcan Engineering",
+      "abilityDesc": "High base weapon damage and extended warp range for its grade.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (or Cadet Uhura / McCoy / Chen).",
+        "specialty": "Kirk (C) + Spock + Khan for early mission bosses.",
+        "lowerDeck": "High-stat Attack and Defense officers."
+      },
+      "upgradeNotes": "Uses 2★ Uncommon/Rare Gas & Ore; skip heavy spending if already past Ops 18.",
+      "refits": [
+        {
+          "name": "Base Vulcan Hull",
+          "bonus": "Standard 2★ Rare Explorer stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Keep as a collector hull or scrap after Ops 24+ once 3★ warships take over.",
+      "linkedTool": null,
+      "blueprint": "jellyfish_tendril"
+    },
+    {
+      "id": "turas",
+      "name": "Turas",
+      "stars": 2,
+      "gradeLabel": "2★ (Grade 2)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 12,
+      "maxTier": 6,
+      "warpMin": 10,
+      "warpMax": 20,
+      "verdict": "Early Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "2★ Explorer",
+        "Interceptor Counter"
+      ],
+      "origins": "Independent frontier explorer built for extended patrols across Grade 2 neutral space.",
+      "unlockSource": "Shipyard Level 12 research and Ops 12 mission rewards.",
+      "primaryUse": "Countering 2★ Interceptor hostiles and bridging Ops 12–19 progression.",
+      "firingPattern": "3 Energy Weapons with balanced shield capacity.",
+      "abilityName": "Frontier Shields",
+      "abilityDesc": "Strong shield pool against early Interceptor bursts.",
+      "crews": {
+        "grinding": "Cadet Uhura (C) + Cadet McCoy + Chen (or T'Laan vs Kinetic).",
+        "specialty": "Pike (C) + Moreau + Chen once recruited.",
+        "lowerDeck": "Defense and Health officers."
+      },
+      "upgradeNotes": "Uses 2★ Explorer Parts and 2★ Refined Gas/Ore.",
+      "refits": [
+        {
+          "name": "Base Frontier Hull",
+          "bonus": "Standard 2★ Explorer stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap at Ops 20+ for small 3★ Uncommon Gas/Ore returns.",
+      "linkedTool": null,
+      "blueprint": "independent_gunship"
     },
     {
       "id": "talla",
@@ -215,6 +338,173 @@
       "linkedTool": null
     },
     {
+      "id": "uss-franklin",
+      "name": "U.S.S. Franklin",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 17,
+      "maxTier": 9,
+      "warpMin": 15,
+      "warpMax": 40,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "3★ Explorer",
+        "Swarm Starter",
+        "Franklin-A Unlock Fuel"
+      ],
+      "origins": "Earth's first Warp 4 starship (NX-326) featured in Star Trek Beyond, retrofitted to combat Swarm drones.",
+      "unlockSource": "Cosmic Cleanup (Saturday event store) and Swarm Sunday events starting at Ops 17+.",
+      "primaryUse": "Clearing Level 15–32 Swarm Clusters for Frequency Modulators and maxing to Tier 9 to scrap for the 4★ U.S.S. Franklin-A at Ops 35+.",
+      "firingPattern": "4 Rapid Anti-Swarm Weapons.",
+      "abilityName": "Swarm Hunter (+1,500%)",
+      "abilityDesc": "Massively increases weapon damage against Swarm hostiles.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + T'Laan (Swarm hostiles fire Kinetic weapons).",
+        "specialty": "Jayla (C) + Pike + Moreau once Jayla is unlocked.",
+        "lowerDeck": "Hugh Culber + Lower Deck mitigation officers."
+      },
+      "upgradeNotes": "Upgraded with Frequency Modulators earned from Swarm kills; max to Tier 9 Level 45 before Ops 35.",
+      "refits": [
+        {
+          "name": "Base NX-326 Hull",
+          "bonus": "Standard +1,500% Swarm combat multiplier."
+        }
+      ],
+      "refineryProtocols": "Swarm Resources Refinery -> Parsteel, Tritanium, and Dilithium.",
+      "scrappingRoi": "Critical Unlock: Scrapping a maxed Tier 9 Franklin at Ops 35+ awards the full blueprint set for the 4★ U.S.S. Franklin-A.",
+      "linkedTool": null,
+      "blueprint": "saladin_single"
+    },
+    {
+      "id": "botany-bay",
+      "name": "Botany Bay",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 18,
+      "maxTier": 9,
+      "warpMin": 15,
+      "warpMax": 42,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "3★ Survey",
+        "Augment Data Miner",
+        "Independent Archive"
+      ],
+      "origins": "DY-100 sleeper ship (S.S. Botany Bay) that carried Khan Noonien Singh and his Augments across deep space.",
+      "unlockSource": "Free Augment introductory mission chain starting at Ops 18+.",
+      "primaryUse": "Mining Corrupted and Decoded Data in Augment Space to unlock Khan, Joachim, and Augment Faction Store credits.",
+      "firingPattern": "1 Data Extraction Laser + 1 Light Defense Weapon.",
+      "abilityName": "Data Harvester",
+      "abilityDesc": "Dramatically increases Data mining speed in Augment systems.",
+      "crews": {
+        "grinding": "Joaquin (C) + Otto + Marla McGivers (or T'Pring/Stonn) for fast Data mining & Protected Cargo.",
+        "specialty": "5 of 11 (C) + Joaquin + T'Pring for maximum cargo haul.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo ceiling."
+      },
+      "upgradeNotes": "Upgraded using Plutonium from the Augment Faction Store; unlocks Independent Archive mastery buffs at max tier.",
+      "refits": [
+        {
+          "name": "Base DY-100 Hull",
+          "bonus": "Standard Augment Data mining rate."
+        }
+      ],
+      "refineryProtocols": "Augment Store -> Corrupted/Decoded Data converted into Independent Credits, Khan shards, and Plutonium.",
+      "scrappingRoi": "Do NOT scrap—required for Augment Faction progression and Independent Archive mastery.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "north-star",
+      "name": "North Star",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 18,
+      "maxTier": 9,
+      "warpMin": 18,
+      "warpMax": 40,
+      "verdict": "Early Powerhouse",
+      "verdictType": "good",
+      "badges": [
+        "3★ Combat Survey",
+        "Ops 18–26 Carry",
+        "Fast Miner"
+      ],
+      "origins": "High-speed independent survey-combat hybrid craft prized by Ops 18–26 commanders.",
+      "unlockSource": "Event Stores and seasonal blueprint offers starting at Ops 18+.",
+      "primaryUse": "Functions as a pocket warship from Ops 18–26 (easily clearing mission bosses) while mining 3★ nodes rapidly despite small cargo capacity.",
+      "firingPattern": "3 Heavy Combat Lasers + Fast Mining Laser.",
+      "abilityName": "Turbo Extractor",
+      "abilityDesc": "Very high base mining speed paired with warship-grade firepower for Ops 18–25.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (for combat/mission boss clears).",
+        "specialty": "T'Pring (C) + Stonn + Barot for quick active mining bursts.",
+        "lowerDeck": "Attack officers for combat or Health officers for Protected Cargo."
+      },
+      "upgradeNotes": "Uses 3★ Survey Parts and 3★ Refined Materials; lets you skip upgrading Kehra and Vahklas.",
+      "refits": [
+        {
+          "name": "Base North Star Hull",
+          "bonus": "Standard high-speed survey-combat hybrid stats."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ Raw Gas, Ore, and Crystal into the Materials Refinery.",
+      "scrappingRoi": "Keep as a fast active miner or scrap once Ops 30+ faction miners take over.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "kehra",
+      "name": "Kehra",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 20,
+      "maxTier": 8,
+      "warpMin": 16,
+      "warpMax": 32,
+      "verdict": "Optional Stepping Stone",
+      "verdictType": "neutral",
+      "badges": [
+        "3★ Interceptor",
+        "Ops 20 Entry"
+      ],
+      "origins": "Independent mid-sector interceptor built as the first Grade 3 strike hull.",
+      "unlockSource": "Shipyard Level 20 research and Ops 20–23 hostile blueprint drops.",
+      "primaryUse": "Optional Ops 20–24 Battleship hunter if you do not own a North Star.",
+      "firingPattern": "3 Kinetic & Energy Weapons.",
+      "abilityName": "Light Strike Hull",
+      "abilityDesc": "Entry-level 3★ Interceptor speed and dodge.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (or T'Laan vs Kinetic).",
+        "specialty": "Cadet Uhura (C) + Cadet McCoy + T'Laan for F2P accounts.",
+        "lowerDeck": "Attack and Health officers."
+      },
+      "upgradeNotes": "Avoid over-spending 3★ Uncommon Crystal—save Crystal for Saladin/D3/Horizon.",
+      "refits": [
+        {
+          "name": "Base Kehra Hull",
+          "bonus": "Standard 3★ Common Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap once Ops 26–28 faction ships are built.",
+      "linkedTool": null,
+      "blueprint": "independent_gunship"
+    },
+    {
       "id": "uss-discovery",
       "name": "U.S.S. Discovery",
       "stars": 3,
@@ -258,6 +548,47 @@
       "refineryProtocols": "Discovery Support Refinery -> Discovery Parts, Mycelial Spores, and Officer/Research bundles.",
       "scrappingRoi": "Do NOT scrap—essential time-saving summoning taxi from Ops 21 all the way through Ops 70+.",
       "linkedTool": null
+    },
+    {
+      "id": "vahklas",
+      "name": "Vahklas",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 22,
+      "maxTier": 8,
+      "warpMin": 18,
+      "warpMax": 35,
+      "verdict": "Optional Stepping Stone",
+      "verdictType": "neutral",
+      "badges": [
+        "3★ Explorer",
+        "Ops 22 Entry"
+      ],
+      "origins": "Independent Grade 3 explorer cruiser designed to bridge neutral players toward Faction hulls.",
+      "unlockSource": "Shipyard Level 22 research and Ops 22–25 mission rewards.",
+      "primaryUse": "Countering Interceptor hostiles between Ops 22 and Ops 26.",
+      "firingPattern": "3 Energy Weapons with moderate shield strength.",
+      "abilityName": "Balanced Explorer Hull",
+      "abilityDesc": "Solid mid-20s shield pool for story missions.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Kirk (C) + Spock + Khan for early armadas.",
+        "lowerDeck": "Defense and Shield officers."
+      },
+      "upgradeNotes": "Do not max past Tier 4–5; save 3★ Gas for Ops 26–28 faction ships.",
+      "refits": [
+        {
+          "name": "Base Vahklas Hull",
+          "bonus": "Standard 3★ Uncommon Explorer stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap once Mayflower/Saladin/Enterprise are active.",
+      "linkedTool": null,
+      "blueprint": "independent_gunship"
     },
     {
       "id": "dvor",
@@ -304,6 +635,47 @@
       }
     },
     {
+      "id": "kumari",
+      "name": "Kumari",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 24,
+      "maxTier": 8,
+      "warpMin": 20,
+      "warpMax": 38,
+      "verdict": "Early Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "3★ Battleship",
+        "Andorian Cruiser"
+      ],
+      "origins": "Inspired by Commander Shran's Andorian Imperial Guard battlecruiser from Star Trek: Enterprise.",
+      "unlockSource": "Shipyard Level 24 research and Ops 24 story missions.",
+      "primaryUse": "Strong Ops 24–28 brawler for Explorer hostiles and early Armada participation.",
+      "firingPattern": "4 Heavy Particle & Energy Weapons.",
+      "abilityName": "Andorian Firepower",
+      "abilityDesc": "High opening weapon output for an Ops 24 neutral hull.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Kirk (C) + Spock + Khan for early group Armadas.",
+        "lowerDeck": "Hugh Culber + Defense/Health officers."
+      },
+      "upgradeNotes": "Tier 5–6 is plenty to carry you to Ops 28 Saladin/Bortas/Centurion.",
+      "refits": [
+        {
+          "name": "Base Andorian Hull",
+          "bonus": "Standard 3★ Uncommon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap after Ops 28+ faction warships replace it.",
+      "linkedTool": null,
+      "blueprint": "independent_gunship"
+    },
+    {
       "id": "meridian",
       "name": "Meridian",
       "stars": 3,
@@ -346,6 +718,180 @@
       ],
       "refineryProtocols": "Territory Isogen Refinery -> Refined Isogen, Meridian Parts, and Territory Service currencies.",
       "scrappingRoi": "Do NOT scrap—essential permanent Territory Capture & Isogen economy ship.",
+      "linkedTool": null
+    },
+    {
+      "id": "vidar",
+      "name": "Vi'dar",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 25,
+      "maxTier": 9,
+      "warpMin": 22,
+      "warpMax": 45,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "3★ Interceptor",
+        "Borg Probe Hunter",
+        "Talios Unlock Key"
+      ],
+      "origins": "Anti-Borg Federation-Romulan prototype interceptor built to harvest Inert Nanoprobes from Borg Probes.",
+      "unlockSource": "Cosmic Cleanup (Saturday event store) and Borg Mega Events starting at Ops 25+.",
+      "primaryUse": "Farming Inert Nanoprobes for massive Faction Credits & Borg Officers, and maxing to Tier 9 to unlock the 4★ Vi'dar Talios for free at Ops 35+.",
+      "firingPattern": "3 Heavy Kinetic & Energy Weapons.",
+      "abilityName": "Borg Hunter",
+      "abilityDesc": "Massively increases weapon damage against Borg Probes.",
+      "crews": {
+        "grinding": "5 of 11 (C) + 7 of 11 + Chen (or Pike/Moreau/T'Laan) for maximum Nanoprobe hauls.",
+        "specialty": "Pike (C) + Moreau + Chen when punching into higher-level Borg systems.",
+        "lowerDeck": "Hugh Culber + Cargo & Shield Mitigation officers."
+      },
+      "upgradeNotes": "Upgraded exclusively via Charged Nanoprobes from the Borg Refinery; maxing to Tier 9 is mandatory for Talios.",
+      "refits": [
+        {
+          "name": "Base Vi'dar Hull",
+          "bonus": "Standard anti-Borg probe damage multiplier."
+        }
+      ],
+      "refineryProtocols": "Borg Refinery -> Charged Nanoprobes, Faction Credits (Fed/Klg/Rom), and Borg Officer shards.",
+      "scrappingRoi": "Do NOT scrap until you complete 'They Have Adapted' at Ops 35+ to unlock Vi'dar Talios (and keep for Independent Archive mastery).",
+      "linkedTool": null,
+      "blueprint": "dauntless_slipstream"
+    },
+    {
+      "id": "d3-class",
+      "name": "D3 Class",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Klingon",
+        "Prime Scrap Fuel",
+        "Cloaking Capable"
+      ],
+      "origins": "Early Klingon Empire fast-attack cruiser predating the D7 battlecruiser.",
+      "unlockSource": "Klingon Faction Store (Consort rank, 12,000 Klingon Credits) or Away Team Store.",
+      "primaryUse": "Ops 26–33 Battleship hunting and Tier 9 Scrapping at Ops 39+ for 4★ Prime Research materials.",
+      "firingPattern": "2 Kinetic Cannons + 2 Disruptor Beams.",
+      "abilityName": "Klingon Aggression (Cloak Available)",
+      "abilityDesc": "High critical hit potential on opening weapon volleys.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + T'Laan (Kinetic hostiles) or Chen (Energy).",
+        "specialty": "Yuki (C) + Marcus + Khan for PvP shield stripping.",
+        "lowerDeck": "Critical Damage & Attack stat officers."
+      },
+      "upgradeNotes": "Requires 3★ Uncommon/Rare Crystal & Gas.",
+      "refits": [
+        {
+          "name": "Base Klingon Hull",
+          "bonus": "Standard 3★ Rare Interceptor stats."
+        },
+        {
+          "name": "D3 Cloaking Refit",
+          "bonus": "Unlocks active Cloaking ability."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 D3 scraps into 2,889 4★ Unc Crystal, 1,556 4★ Unc Gas, 454 Rare Crystal, and 244 Rare Gas for Primes.",
+      "linkedTool": null
+    },
+    {
+      "id": "ecs-horizon",
+      "name": "ECS Horizon",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "3★ Survey",
+        "3★ All-Material Miner",
+        "High Cargo"
+      ],
+      "origins": "Earth Cargo Service J-class heavy freighter (ECS Horizon) from Star Trek: Enterprise.",
+      "unlockSource": "Shipyard Level 26 research and Level 28–34 neutral Survey blueprint drops.",
+      "primaryUse": "Primary Ops 26–34 miner for 3★ Gas, Ore, Crystal, and Dilithium with huge Protected Cargo before Ops 30 Faction Miners are tiered up.",
+      "firingPattern": "1 Heavy Mining Laser + 2 Defensive Turrets.",
+      "abilityName": "Deep-Haul Cargo",
+      "abilityDesc": "High base mining rate across all 3★ raw materials and Dilithium.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or dedicated 3★ Gas/Ore/Crystal miners).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo safety.",
+        "lowerDeck": "High-health officers to expand Protected Cargo cap."
+      },
+      "upgradeNotes": "Build 1–2 Horizons; prioritize Warp Drive and Cargo Bay.",
+      "refits": [
+        {
+          "name": "Base ECS Freighter",
+          "bonus": "Standard 3★ Survey stats."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ Raw Gas, Ore, and Crystal into the Materials Refinery.",
+      "scrappingRoi": "Keep as a backup miner or scrap once G3/G4 faction miners replace it.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "legionary",
+      "name": "Legionary",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Romulan",
+        "Prime Scrap Fuel",
+        "Cloaking Capable"
+      ],
+      "origins": "Romulan Star Empire medium assault warship built for border enforcement.",
+      "unlockSource": "Romulan Faction Store (Consort rank, 12,000 Romulan Credits) or Away Team Store.",
+      "primaryUse": "Ops 26–33 Explorer hunting and Tier 9 Scrapping at Ops 39+ for 4★ Ore/Crystal.",
+      "firingPattern": "3 Plasma/Disruptor Weapons with balanced armor.",
+      "abilityName": "Romulan Ambush (Cloak Available)",
+      "abilityDesc": "Strong armor piercing and optional Cloak refit.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (Energy hostiles).",
+        "specialty": "Nero (C) + Vael + Liviana for Burning synergy.",
+        "lowerDeck": "Health and Defense officers."
+      },
+      "upgradeNotes": "Requires 3★ Uncommon/Rare Ore & Gas.",
+      "refits": [
+        {
+          "name": "Base Romulan Hull",
+          "bonus": "Standard 3★ Rare Battleship stats."
+        },
+        {
+          "name": "Legionary Cloaking Refit",
+          "bonus": "Unlocks active Cloaking ability."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 Legionary scraps into 2,965 4★ Unc Ore, 1,597 4★ Unc Crystal, 466 Rare Ore, and 251 Rare Crystal.",
       "linkedTool": null
     },
     {
@@ -394,94 +940,46 @@
       "linkedTool": null
     },
     {
-      "id": "d3-class",
-      "name": "D3 Class",
+      "id": "uss-reliant",
+      "name": "U.S.S. Reliant",
       "stars": 3,
-      "gradeLabel": "3★ (Grade 3)",
+      "gradeLabel": "3★+ (Scales 18 Tiers)",
       "shipClass": "Interceptor",
-      "faction": "Klingon",
-      "rarity": "Rare",
+      "faction": "Neutral",
+      "rarity": "Epic",
       "opsUnlock": 26,
-      "maxTier": 9,
-      "warpMin": 24,
-      "warpMax": 45,
-      "verdict": "Scrap at Ops 39+",
-      "verdictType": "scrap",
+      "maxTier": 18,
+      "warpMin": 30,
+      "warpMax": 1200,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
       "badges": [
-        "3★ Klingon",
-        "Prime Scrap Fuel",
-        "Cloaking Capable"
+        "Scaling 18-Tier Interceptor",
+        "Augment Exile Loop",
+        "Wrath Credits"
       ],
-      "origins": "Early Klingon Empire fast-attack cruiser predating the D7 battlecruiser.",
-      "unlockSource": "Klingon Faction Store (Consort rank, 12,000 Klingon Credits) or Away Team Store.",
-      "primaryUse": "Ops 26–33 Battleship hunting and Tier 9 Scrapping at Ops 39+ for 4★ Prime Research materials.",
-      "firingPattern": "2 Kinetic Cannons + 2 Disruptor Beams.",
-      "abilityName": "Klingon Aggression (Cloak Available)",
-      "abilityDesc": "High critical hit potential on opening weapon volleys.",
+      "origins": "Miranda-class Starfleet cruiser (NCC-1864) hijacked by Khan Noonien Singh in Star Trek II: The Wrath of Khan.",
+      "unlockSource": "Augment Exile Event Stores and Wrath / Augment Refinery loops starting at Ops 26+.",
+      "primaryUse": "Farming Augment Exile space and idle-grinding Hijacked D7s to earn Wrath Credits, Augment Favors, and Forbidden Tech claims.",
+      "firingPattern": "4 Precision Phaser & Photon Torpedo Batteries.",
+      "abilityName": "Exile Countermeasures",
+      "abilityDesc": "Massively scales survivability and Wrath Credit loot against Augment Exile hostiles across 18 progression tiers.",
       "crews": {
-        "grinding": "Pike (C) + Moreau + T'Laan (Kinetic hostiles) or Chen (Energy).",
-        "specialty": "Yuki (C) + Marcus + Khan for PvP shield stripping.",
-        "lowerDeck": "Critical Damage & Attack stat officers."
+        "grinding": "WOK Carol Marcus / WOK Scotty / Khan (or Enterprise-E Picard / Data / Garrett) for Augment Exile space.",
+        "specialty": "Janeway (C) + Doc + Torres for safe idle farming in Hijacked D7 systems.",
+        "lowerDeck": "Hugh Culber + Lower Deck Isolytic & Mitigation officers."
       },
-      "upgradeNotes": "Requires 3★ Uncommon/Rare Crystal & Gas.",
+      "upgradeNotes": "Scales across 18 tiers from Ops 26 through Ops 70+ using Reliant Parts from the Augment Exile Refinery.",
       "refits": [
         {
-          "name": "Base Klingon Hull",
-          "bonus": "Standard 3★ Rare Interceptor stats."
-        },
-        {
-          "name": "D3 Cloaking Refit",
-          "bonus": "Unlocks active Cloaking ability."
+          "name": "Base Miranda-Class Hull",
+          "bonus": "Standard Augment Exile & Wrath Credit scaling."
         }
       ],
-      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
-      "scrappingRoi": "High ROI: Maxed T9 D3 scraps into 2,889 4★ Unc Crystal, 1,556 4★ Unc Gas, 454 Rare Crystal, and 244 Rare Gas for Primes.",
-      "linkedTool": null
-    },
-    {
-      "id": "legionary",
-      "name": "Legionary",
-      "stars": 3,
-      "gradeLabel": "3★ (Grade 3)",
-      "shipClass": "Battleship",
-      "faction": "Romulan",
-      "rarity": "Rare",
-      "opsUnlock": 26,
-      "maxTier": 9,
-      "warpMin": 24,
-      "warpMax": 45,
-      "verdict": "Scrap at Ops 39+",
-      "verdictType": "scrap",
-      "badges": [
-        "3★ Romulan",
-        "Prime Scrap Fuel",
-        "Cloaking Capable"
-      ],
-      "origins": "Romulan Star Empire medium assault warship built for border enforcement.",
-      "unlockSource": "Romulan Faction Store (Consort rank, 12,000 Romulan Credits) or Away Team Store.",
-      "primaryUse": "Ops 26–33 Explorer hunting and Tier 9 Scrapping at Ops 39+ for 4★ Ore/Crystal.",
-      "firingPattern": "3 Plasma/Disruptor Weapons with balanced armor.",
-      "abilityName": "Romulan Ambush (Cloak Available)",
-      "abilityDesc": "Strong armor piercing and optional Cloak refit.",
-      "crews": {
-        "grinding": "Pike (C) + Moreau + Chen (Energy hostiles).",
-        "specialty": "Nero (C) + Vael + Liviana for Burning synergy.",
-        "lowerDeck": "Health and Defense officers."
-      },
-      "upgradeNotes": "Requires 3★ Uncommon/Rare Ore & Gas.",
-      "refits": [
-        {
-          "name": "Base Romulan Hull",
-          "bonus": "Standard 3★ Rare Battleship stats."
-        },
-        {
-          "name": "Legionary Cloaking Refit",
-          "bonus": "Unlocks active Cloaking ability."
-        }
-      ],
-      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
-      "scrappingRoi": "High ROI: Maxed T9 Legionary scraps into 2,965 4★ Unc Ore, 1,597 4★ Unc Crystal, 466 Rare Ore, and 251 Rare Crystal.",
-      "linkedTool": null
+      "refineryProtocols": "Augment Exile Refinery -> Wrath Credits, Reliant Parts, Augment Favors, and Forbidden Tech claims.",
+      "scrappingRoi": "Do NOT scrap—long-term 18-tier economy & Forbidden Tech progression ship.",
+      "linkedTool": null,
+      "blueprint": "saladin_single"
     },
     {
       "id": "stella",
@@ -529,6 +1027,90 @@
       "linkedTool": null
     },
     {
+      "id": "bortas",
+      "name": "Bortas",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 28,
+      "maxTier": 9,
+      "warpMin": 28,
+      "warpMax": 52,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Klingon",
+        "Prime Scrap Fuel",
+        "Ops 28 Brawler"
+      ],
+      "origins": "Klingon Empire heavy assault battleship named after Chancellor Gowron's flagship.",
+      "unlockSource": "Klingon Faction Store at Ops 28+ (Associate rank) and Away Team Store.",
+      "primaryUse": "Ops 28–34 Klingon brawler for Explorer hunting, Armadas, and Tier 9 scrapping at Ops 39+ for 4★ Ore & Crystal.",
+      "firingPattern": "4 Heavy Disruptor & Torpedo Weapons.",
+      "abilityName": "Klingon Honor Guard",
+      "abilityDesc": "High hull health and sustained firing durability.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Kirk (C) + Spock + Khan for Ops 28–34 Armadas.",
+        "lowerDeck": "Hugh Culber + Hull Health officers."
+      },
+      "upgradeNotes": "Uses 3★ Ore & Crystal; pairs well with Saladin.",
+      "refits": [
+        {
+          "name": "Base Klingon Battleship",
+          "bonus": "Standard 3★ Rare Klingon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 Bortas scraps into 4,440 4★ Unc Ore, 2,391 4★ Unc Crystal, 697 Rare Ore, and 376 Rare Crystal (3.4M Dilithium).",
+      "linkedTool": null,
+      "blueprint": "klingon_cruiser"
+    },
+    {
+      "id": "centurion",
+      "name": "Centurion",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 28,
+      "maxTier": 9,
+      "warpMin": 28,
+      "warpMax": 52,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Romulan",
+        "Prime Scrap Fuel",
+        "Ops 28 Cruiser"
+      ],
+      "origins": "Romulan Star Empire heavy explorer cruiser guarding the Neutral Zone.",
+      "unlockSource": "Romulan Faction Store at Ops 28+ (Associate rank) and Away Team Store.",
+      "primaryUse": "Ops 28–34 Romulan Interceptor hunter and high-yield Tier 9 scrap vessel for 4★ Gas & Ore at Ops 39+.",
+      "firingPattern": "3 Disruptor & Plasma Weapons.",
+      "abilityName": "Romulan Shielding",
+      "abilityDesc": "Strong shield pool and balanced Explorer profile.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Kirk (C) + Spock + Khan for mid-game Armadas.",
+        "lowerDeck": "Hugh Culber + Shield Mitigation officers."
+      },
+      "upgradeNotes": "Uses 3★ Gas & Ore; solid Romulan counterpart to Saladin and Bortas.",
+      "refits": [
+        {
+          "name": "Base Centurion Hull",
+          "bonus": "Standard 3★ Rare Romulan Explorer stats."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 Centurion scraps into 4,363 4★ Unc Gas, 2,350 4★ Unc Ore, 685 Rare Gas, and 369 Rare Ore (6.2M Dilithium).",
+      "linkedTool": null,
+      "blueprint": "romulan_warbird"
+    },
+    {
       "id": "uss-saladin",
       "name": "U.S.S. Saladin",
       "stars": 3,
@@ -572,6 +1154,216 @@
       "refineryProtocols": "No dedicated ship refinery.",
       "scrappingRoi": "Keep until Ops 40+ or scrap once your 4★ fleet is established (2,259 4★ Unc Gas & 4,195 4★ Unc Crystal).",
       "linkedTool": null
+    },
+    {
+      "id": "kvort",
+      "name": "K'Vort",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 30,
+      "maxTier": 9,
+      "warpMin": 30,
+      "warpMax": 60,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "3★ Klg Survey",
+        "Raw Crystal Specialist",
+        "High Protected Cargo"
+      ],
+      "origins": "Klingon Empire heavy industrial hauler engineered for rapid Raw Crystal extraction.",
+      "unlockSource": "Klingon Faction Store at Ops 30+ & Level 32–39 Klingon hostiles.",
+      "primaryUse": "High-speed 3★ & 4★ Raw Crystal mining with expanded Protected Cargo.",
+      "firingPattern": "1 Specialized Crystal Extraction Laser + 2 Defense Disruptors.",
+      "abilityName": "Imperial Crystal Harvester",
+      "abilityDesc": "Massively boosts Raw Crystal mining speed.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or dedicated Crystal mining officers).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo cap."
+      },
+      "upgradeNotes": "Essential for Crystal-heavy Klingon & Interceptor upgrades from Ops 30–41.",
+      "refits": [
+        {
+          "name": "Base K'Vort Hauler",
+          "bonus": "Standard 3★ Klingon Crystal mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ & 4★ Raw Crystal into the Materials Refinery.",
+      "scrappingRoi": "Keep until B'Chor (Ops 41) or Nova (Ops 52) replaces it.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "sarcophagus",
+      "name": "Sarcophagus",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 30,
+      "maxTier": 9,
+      "warpMin": 30,
+      "warpMax": 75,
+      "verdict": "Niche Territory Tank",
+      "verdictType": "good",
+      "badges": [
+        "3★ Epic Battleship",
+        "Territory Defense Tank",
+        "Cloaking Built-In"
+      ],
+      "origins": "T'Kuvma's ancient Klingon Ship of the Dead from Star Trek: Discovery, adorned with thousands of ceremonial coffins.",
+      "unlockSource": "Territory Capture / Incursion / Event Stores starting at Ops 30+.",
+      "primaryUse": "Holding Territory Capture nodes during Alliance takeovers thanks to its massive raw hull health and built-in Cloaking.",
+      "firingPattern": "4 Heavy Ancient Disruptor Batteries.",
+      "abilityName": "Ship of the Dead (Capture Node Defense)",
+      "abilityDesc": "Massively increases Hull Health and Defense while sitting on an Alliance Territory Capture node.",
+      "crews": {
+        "grinding": "Marcus / Yuki / Harrison or defensive PvP crews when holding Capture nodes.",
+        "specialty": "Pike (C) + Moreau + Chen for general PvE if used outside Territory.",
+        "lowerDeck": "Stack maximum Health and Defense officers."
+      },
+      "upgradeNotes": "Requires Sarcophagus Parts and Cloaking Tetrions; niche utility outside Territory Capture.",
+      "refits": [
+        {
+          "name": "Base Ship of the Dead",
+          "bonus": "Built-in Cloaking and Territory Capture node defense bonus."
+        }
+      ],
+      "refineryProtocols": "Territory Store -> Sarcophagus Parts & Cloaking Tetrions.",
+      "scrappingRoi": "Do NOT scrap—unique Territory Capture defensive wall.",
+      "linkedTool": null,
+      "blueprint": "klingon_cruiser"
+    },
+    {
+      "id": "serene-squall",
+      "name": "Serene Squall",
+      "stars": 3,
+      "gradeLabel": "3★ (Scales 18 Tiers)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 30,
+      "maxTier": 18,
+      "warpMin": 35,
+      "warpMax": 1400,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "Combat Miner (18 Tiers)",
+        "Transogen Tempest",
+        "Jump Drive @ T5"
+      ],
+      "origins": "Orion pirate vessel from Star Trek: Strange New Worlds outfitted with Transogen shielding and automated Suliban defense turrets.",
+      "unlockSource": "Transogen / Pirate Event Stores and Transogen Refinery starting at Ops 30+.",
+      "primaryUse": "Mining Epic Transogen inside Transogen Tempests with immunity to storm hazards while automatically fighting off Suliban chasers.",
+      "firingPattern": "2 Heavy Transogen Mining Lasers + Automated Defense Turrets.",
+      "abilityName": "Transogen Tempest Immunity & Automated Defenses",
+      "abilityDesc": "Protects against Transogen Tempest hazards, counters Suliban chasers automatically, and unlocks a Jump Drive at Tier 5.",
+      "crews": {
+        "grinding": "Dedicated Transogen mining officers (or T'Pring / Stonn / Barot) paired with combat-ready mitigation when needed.",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo inside Tempest space.",
+        "lowerDeck": "High-health & Hull-repair officers for extended Tempest sessions."
+      },
+      "upgradeNotes": "Scales across 18 tiers using Transogen Refinery pulls; prioritize reaching Tier 5 to unlock the Jump Drive.",
+      "refits": [
+        {
+          "name": "Base Orion Pirate Hull",
+          "bonus": "Standard Transogen Tempest immunity & Automated Defenses."
+        }
+      ],
+      "refineryProtocols": "Transogen Refinery -> Serene Squall Parts, Refined Transogen, and Research/Officer bundles.",
+      "scrappingRoi": "Do NOT scrap—unique combat miner and Transogen economy engine.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "uss-antares",
+      "name": "U.S.S. Antares",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 30,
+      "maxTier": 9,
+      "warpMin": 30,
+      "warpMax": 60,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "3★ Fed Survey",
+        "Raw Gas Specialist",
+        "High Protected Cargo"
+      ],
+      "origins": "Federation heavy industrial gas freighter built to supply Starfleet's Grade 3–4 shipyards.",
+      "unlockSource": "Federation Faction Store at Ops 30+ (Consort/Associate ranks) & Level 32–39 Fed hostiles.",
+      "primaryUse": "High-speed 3★ & 4★ Raw Gas mining with massive Protected Cargo capacity.",
+      "firingPattern": "1 Specialized Gas Extraction Laser + 2 Defense Phasers.",
+      "abilityName": "Federation Gas Harvester",
+      "abilityDesc": "Massively boosts Raw Gas mining speed compared to neutral surveys.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or dedicated Gas miners like Dupin/Stonn).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo cap."
+      },
+      "upgradeNotes": "Upgrade Mining Laser, Cargo Hold, and Warp Core first; carries Gas mining into early G4.",
+      "refits": [
+        {
+          "name": "Base Antares Freighter",
+          "bonus": "Standard 3★ Federation Gas mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ & 4★ Raw Gas into the Materials Refinery.",
+      "scrappingRoi": "Keep until U.S.S. Hydra (Ops 41) or Nova (Ops 52) replaces it.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "valkis",
+      "name": "Valkis",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 30,
+      "maxTier": 9,
+      "warpMin": 30,
+      "warpMax": 60,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "3★ Rom Survey",
+        "Raw Ore Specialist",
+        "High Protected Cargo"
+      ],
+      "origins": "Romulan Star Empire industrial ore harvester built to fuel Battleship construction.",
+      "unlockSource": "Romulan Faction Store at Ops 30+ & Level 32–39 Romulan hostiles.",
+      "primaryUse": "High-speed 3★ & 4★ Raw Ore mining with large Protected Cargo capacity.",
+      "firingPattern": "1 Specialized Ore Extraction Laser + 2 Defense Disruptors.",
+      "abilityName": "Romulan Ore Harvester",
+      "abilityDesc": "Massively boosts Raw Ore mining speed.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or dedicated Ore mining officers).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo cap."
+      },
+      "upgradeNotes": "Upgrade Mining Laser and Warp Drive first to reach early G4 Ore systems.",
+      "refits": [
+        {
+          "name": "Base Valkis Hauler",
+          "bonus": "Standard 3★ Romulan Ore mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ & 4★ Raw Ore into the Materials Refinery.",
+      "scrappingRoi": "Keep until Vorta Vor (Ops 41) or Nova (Ops 52) replaces it.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
     },
     {
       "id": "amalgam",
@@ -619,53 +1411,130 @@
       "linkedTool": null
     },
     {
-      "id": "uss-enterprise-g3",
-      "name": "U.S.S. Enterprise (3★)",
+      "id": "brel",
+      "name": "B'Rel",
       "stars": 3,
       "gradeLabel": "3★ (Grade 3)",
       "shipClass": "Explorer",
-      "faction": "Federation",
-      "rarity": "Epic",
-      "opsUnlock": 34,
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 32,
       "maxTier": 9,
-      "warpMin": 40,
-      "warpMax": 75,
-      "verdict": "Must-Build Workhorse",
-      "verdictType": "must",
+      "warpMin": 35,
+      "warpMax": 60,
+      "verdict": "Skip / Scrap if Maxed",
+      "verdictType": "scrap",
       "badges": [
-        "3★ Federation Epic",
-        "Shield Regen",
-        "Independent Archive"
+        "3★ Klingon",
+        "Ops 32 Explorer",
+        "High 4★ Gas Scrap"
       ],
-      "origins": "Kelvin-timeline Constitution-class flagship (NCC-1701) commanded by James T. Kirk.",
-      "unlockSource": "Federation Faction Store (Respected rank, 150 Blueprints) & Armada/Away Team Stores.",
-      "primaryUse": "The undisputed Ops 34–42 all-rounder for Armadas, Deep Space grinding, and Solo Armadas.",
-      "firingPattern": "4 Heavy Weapons (Energy Phasers + Photon Torpedoes).",
-      "abilityName": "Inspirational",
-      "abilityDesc": "Whenever the ship has Morale, restores a large percentage of Shield Health every round.",
+      "origins": "Classic Klingon B'Rel-class Bird-of-Prey scout explorer.",
+      "unlockSource": "Klingon Faction Store at Ops 32+ (Admired rank) and Away Team Store.",
+      "primaryUse": "Ops 32 Klingon Explorer (often skipped for Ops 34 D4/Enterprise), yielding massive 4★ Uncommon Gas if maxed and scrapped.",
+      "firingPattern": "4 Balanced Disruptor & Torpedo Weapons.",
+      "abilityName": "Bird-of-Prey Mobility",
+      "abilityDesc": "High impulse speed and strong Explorer mitigation.",
       "crews": {
-        "grinding": "Pike (C) + Moreau + Chen (triggers Morale/mitigation for near-zero hull damage).",
-        "specialty": "Kirk (C) + Spock + Khan (or 5 of 11) for Solo & Group Armadas.",
-        "lowerDeck": "Hugh Culber / Lower Deck damage & mitigation officers."
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Gorkon (C) + Kerla + Khan for quick PvP sweeps.",
+        "lowerDeck": "Hugh Culber + Shield Mitigation officers."
       },
-      "upgradeNotes": "Requires 3★ Rare & Epic Gas/Ore. Holds up deep into G4 space.",
+      "upgradeNotes": "Note: Scrapping a maxed B'Rel yields 0 Rare Gas/Crystal (Uncommon Gas/Ore + Rare Ore only).",
       "refits": [
         {
-          "name": "Base Constitution Hull",
-          "bonus": "Standard 3★ Epic Explorer stats."
-        },
-        {
-          "name": "Enterprise Cloaking Refit",
-          "bonus": "Unlocks active Cloaking."
-        },
-        {
-          "name": "Retro / Mirror Refits",
-          "bonus": "Boosts Shield Health & Officer Stats."
+          "name": "Base B'Rel Hull",
+          "bonus": "Standard 3★ Rare Klingon Explorer stats."
         }
       ],
-      "refineryProtocols": "Independent Archive Pillar available for permanent account-wide Federation & shield buffs.",
-      "scrappingRoi": "Keep 1 permanently for Independent Archive mastery; only scrap duplicates (15,066 4★ Unc Gas & 8,113 4★ Unc Ore).",
-      "linkedTool": null
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "Maxed T9 B'Rel scraps for 8,228 4★ Unc Gas, 4,431 4★ Unc Ore, and 695 Rare Ore (14.3M Dilithium).",
+      "linkedTool": null,
+      "blueprint": "klingon_bop"
+    },
+    {
+      "id": "gladius",
+      "name": "Gladius",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 32,
+      "maxTier": 9,
+      "warpMin": 35,
+      "warpMax": 60,
+      "verdict": "Skip / Scrap if Maxed",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Romulan",
+        "Ops 32 Interceptor",
+        "High 4★ Crystal Scrap"
+      ],
+      "origins": "Fast-strike Romulan Star Empire interceptor designed for high-speed raids.",
+      "unlockSource": "Romulan Faction Store at Ops 32+ (Admired rank) and Away Team Store.",
+      "primaryUse": "High-burst Ops 32 Interceptor (usually skipped for Ops 34 Augur/Enterprise), with massive 4★ Crystal Scrapyard payout if maxed.",
+      "firingPattern": "4 Rapid Disruptor & Kinetic Weapons.",
+      "abilityName": "Romulan Strike",
+      "abilityDesc": "High opening kinetic/disruptor burst against Battleships.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (or T'Laan).",
+        "specialty": "Nero (C) + Vael + Khan for PvP bursts.",
+        "lowerDeck": "Critical Damage & Attack officers."
+      },
+      "upgradeNotes": "Uses heavy 3★ Crystal; only build if skipping Augur or farming Crystal scrap.",
+      "refits": [
+        {
+          "name": "Base Gladius Hull",
+          "bonus": "Standard 3★ Rare Romulan Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "Huge Yield if Maxed: Scraps for 8,228 4★ Unc Crystal, 4,431 4★ Unc Gas, 1,291 Rare Crystal, and 695 Rare Gas (8.5M Dilithium).",
+      "linkedTool": null,
+      "blueprint": "romulan_dart"
+    },
+    {
+      "id": "uss-intrepid",
+      "name": "U.S.S. Intrepid",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 32,
+      "maxTier": 9,
+      "warpMin": 35,
+      "warpMax": 60,
+      "verdict": "Skip / Scrap if Maxed",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Federation",
+        "Ops 32 Battleship",
+        "High 4★ Scrap Yield"
+      ],
+      "origins": "Federation heavy cruiser (NCC-1631) famous for its all-Vulcan crew.",
+      "unlockSource": "Federation Faction Store at Ops 32+ (Admired rank) and Away Team Store.",
+      "primaryUse": "Generally skipped in favor of the Ops 34 Enterprise, but if already maxed to Tier 9, yields massive 4★ Ore & Crystal in the Scrapyard.",
+      "firingPattern": "4 Heavy Phaser & Torpedo Weapons.",
+      "abilityName": "Vulcan Precision",
+      "abilityDesc": "Boosts weapon accuracy and hull durability.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen.",
+        "specialty": "Kirk (C) + Spock + Khan for Ops 32–34 Armadas.",
+        "lowerDeck": "Hugh Culber + Defense officers."
+      },
+      "upgradeNotes": "Most players save 3★ materials for Ops 34 Enterprise instead of building Intrepid.",
+      "refits": [
+        {
+          "name": "Base Intrepid Hull",
+          "bonus": "Standard 3★ Rare Federation Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "Huge Yield if Maxed: Scraps for 8,228 4★ Unc Ore, 4,431 4★ Unc Crystal, 1,291 Rare Ore, and 695 Rare Crystal (18.5M Dilithium).",
+      "linkedTool": null,
+      "blueprint": "constitution_saucer"
     },
     {
       "id": "augur",
@@ -755,6 +1624,55 @@
       ],
       "refineryProtocols": "Independent Archive Pillar unlocks permanent Klingon & Interceptor combat buffs at Mastery.",
       "scrappingRoi": "Keep 1 permanently for Independent Archive mastery; duplicate maxed D4s scrap for 14,853 4★ Unc Crystal & 7,998 4★ Unc Gas.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-enterprise-g3",
+      "name": "U.S.S. Enterprise (3★)",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 34,
+      "maxTier": 9,
+      "warpMin": 40,
+      "warpMax": 75,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "3★ Federation Epic",
+        "Shield Regen",
+        "Independent Archive"
+      ],
+      "origins": "Kelvin-timeline Constitution-class flagship (NCC-1701) commanded by James T. Kirk.",
+      "unlockSource": "Federation Faction Store (Respected rank, 150 Blueprints) & Armada/Away Team Stores.",
+      "primaryUse": "The undisputed Ops 34–42 all-rounder for Armadas, Deep Space grinding, and Solo Armadas.",
+      "firingPattern": "4 Heavy Weapons (Energy Phasers + Photon Torpedoes).",
+      "abilityName": "Inspirational",
+      "abilityDesc": "Whenever the ship has Morale, restores a large percentage of Shield Health every round.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (triggers Morale/mitigation for near-zero hull damage).",
+        "specialty": "Kirk (C) + Spock + Khan (or 5 of 11) for Solo & Group Armadas.",
+        "lowerDeck": "Hugh Culber / Lower Deck damage & mitigation officers."
+      },
+      "upgradeNotes": "Requires 3★ Rare & Epic Gas/Ore. Holds up deep into G4 space.",
+      "refits": [
+        {
+          "name": "Base Constitution Hull",
+          "bonus": "Standard 3★ Epic Explorer stats."
+        },
+        {
+          "name": "Enterprise Cloaking Refit",
+          "bonus": "Unlocks active Cloaking."
+        },
+        {
+          "name": "Retro / Mirror Refits",
+          "bonus": "Boosts Shield Health & Officer Stats."
+        }
+      ],
+      "refineryProtocols": "Independent Archive Pillar available for permanent account-wide Federation & shield buffs.",
+      "scrappingRoi": "Keep 1 permanently for Independent Archive mastery; only scrap duplicates (15,066 4★ Unc Gas & 8,113 4★ Unc Ore).",
       "linkedTool": null
     },
     {
@@ -990,6 +1908,47 @@
       "linkedTool": null
     },
     {
+      "id": "uss-franklin-a",
+      "name": "U.S.S. Franklin-A",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 35,
+      "maxTier": 9,
+      "warpMin": 40,
+      "warpMax": 95,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "4★ Explorer",
+        "Swarm Hunter",
+        "Swarm Sunday"
+      ],
+      "origins": "Refit Freedom-class starship built from scrapping a maxed Tier 9 original U.S.S. Franklin to tackle Level 35–50 Swarm Clusters.",
+      "unlockSource": "Scrap a maxed Tier 9 original U.S.S. Franklin at Ops 35+ for the full Franklin-A blueprint unlock.",
+      "primaryUse": "Clearing daily Swarm goals, Swarm Sunday events, and Swarm Armadas (Levels 35–50 up to Beilum) for Frequency Modulators & Resources.",
+      "firingPattern": "4 Rapid Anti-Swarm Phaser Weapons.",
+      "abilityName": "Swarm Hunter (+3,500%)",
+      "abilityDesc": "Increases weapon damage against Swarm Hostiles and Swarm Armadas by +3,500%.",
+      "crews": {
+        "grinding": "Jayla (C) + Pike + Moreau (or Pike/Moreau/T'Laan since Swarm hostiles use Kinetic weapons).",
+        "specialty": "5 of 11 (C) + Jayla + T'Laan for maximum Frequency Modulator drops during Swarm Sunday.",
+        "lowerDeck": "Hugh Culber + Lower Deck mitigation & hull-repair officers."
+      },
+      "upgradeNotes": "Upgraded with Frequency Modulators earned from Swarm hostiles; eventually streamlined once Independent Archive mastery is reached.",
+      "refits": [
+        {
+          "name": "Base Refit Freedom Hull",
+          "bonus": "Standard +3,500% Swarm combat multiplier."
+        }
+      ],
+      "refineryProtocols": "Swarm Resources Refinery -> Parsteel, Tritanium, Dilithium, and Frequency Modulator efficiency.",
+      "scrappingRoi": "Keep permanently for Swarm Sunday, seasonal Swarm events (like The Gingerprise Incident), and Independent Archive mastery.",
+      "linkedTool": null
+    },
+    {
       "id": "vidar-talios",
       "name": "Vi'dar Talios",
       "stars": 4,
@@ -1032,47 +1991,6 @@
       ],
       "refineryProtocols": "Upgraded Borg Refinery -> Charged Nanoprobes, Faction Credits, Officer Shards, and Borg Solo Armada Directives.",
       "scrappingRoi": "Do NOT scrap—premier Borg economy, Faction Credit, and Solo Armada powerhouse.",
-      "linkedTool": null
-    },
-    {
-      "id": "uss-franklin-a",
-      "name": "U.S.S. Franklin-A",
-      "stars": 4,
-      "gradeLabel": "4★ (Grade 4)",
-      "shipClass": "Explorer",
-      "faction": "Neutral",
-      "rarity": "Uncommon",
-      "opsUnlock": 35,
-      "maxTier": 9,
-      "warpMin": 40,
-      "warpMax": 95,
-      "verdict": "Specialty Loop Essential",
-      "verdictType": "specialty",
-      "badges": [
-        "4★ Explorer",
-        "Swarm Hunter",
-        "Swarm Sunday"
-      ],
-      "origins": "Refit Freedom-class starship built from scrapping a maxed Tier 9 original U.S.S. Franklin to tackle Level 35–50 Swarm Clusters.",
-      "unlockSource": "Scrap a maxed Tier 9 original U.S.S. Franklin at Ops 35+ for the full Franklin-A blueprint unlock.",
-      "primaryUse": "Clearing daily Swarm goals, Swarm Sunday events, and Swarm Armadas (Levels 35–50 up to Beilum) for Frequency Modulators & Resources.",
-      "firingPattern": "4 Rapid Anti-Swarm Phaser Weapons.",
-      "abilityName": "Swarm Hunter (+3,500%)",
-      "abilityDesc": "Increases weapon damage against Swarm Hostiles and Swarm Armadas by +3,500%.",
-      "crews": {
-        "grinding": "Jayla (C) + Pike + Moreau (or Pike/Moreau/T'Laan since Swarm hostiles use Kinetic weapons).",
-        "specialty": "5 of 11 (C) + Jayla + T'Laan for maximum Frequency Modulator drops during Swarm Sunday.",
-        "lowerDeck": "Hugh Culber + Lower Deck mitigation & hull-repair officers."
-      },
-      "upgradeNotes": "Upgraded with Frequency Modulators earned from Swarm hostiles; eventually streamlined once Independent Archive mastery is reached.",
-      "refits": [
-        {
-          "name": "Base Refit Freedom Hull",
-          "bonus": "Standard +3,500% Swarm combat multiplier."
-        }
-      ],
-      "refineryProtocols": "Swarm Resources Refinery -> Parsteel, Tritanium, Dilithium, and Frequency Modulator efficiency.",
-      "scrappingRoi": "Keep permanently for Swarm Sunday, seasonal Swarm events (like The Gingerprise Incident), and Independent Archive mastery.",
       "linkedTool": null
     },
     {
@@ -1207,51 +2125,6 @@
       "linkedTool": null
     },
     {
-      "id": "monaveen",
-      "name": "Monaveen",
-      "stars": 4,
-      "gradeLabel": "4★ (Grade 4)",
-      "shipClass": "Battleship",
-      "faction": "Neutral",
-      "rarity": "Epic",
-      "opsUnlock": 40,
-      "maxTier": 12,
-      "warpMin": 65,
-      "warpMax": 420,
-      "verdict": "Specialty Loop Essential",
-      "verdictType": "specialty",
-      "badges": [
-        "4★ Battleship",
-        "Texas Space Auto-Grind",
-        "RSS Economy Engine"
-      ],
-      "origins": "Orion/Lower Decks–inspired heavy battleship engineered to hunt rogue Texas-class automated ships.",
-      "unlockSource": "Seasonal Event Stores, Queen's Favor loops, and Ops 40+ Specialty Blueprint Stores.",
-      "primaryUse": "Overnight auto-grinding in Texas-class space to feed the Queen's Favor Refinery for massive Parsteel, Tritanium, Dilithium, and officer/research pulls.",
-      "firingPattern": "4 Heavy Broadside Energy & Torpedo Weapons.",
-      "abilityName": "Queen's Favor (Anti-Texas Plating)",
-      "abilityDesc": "Massively scales damage and loot efficiency against automated Texas-class hostiles in Texas space.",
-      "crews": {
-        "grinding": "Janeway (C) + Doc + Torres (or Pike/Moreau/Chen) for safe overnight auto-grinding in Texas space.",
-        "specialty": "5 of 11 (C) + Janeway + Torres when actively hunting higher-level Texas hostiles for max loot.",
-        "lowerDeck": "Hugh Culber + Lower Deck Hull/Shield regen officers for extended AFK sessions."
-      },
-      "upgradeNotes": "Upgraded using Monaveen Parts from the Queen's Favor Refinery; minimal active playtime needed if parked in Texas space overnight.",
-      "refits": [
-        {
-          "name": "Base Monaveen Hull",
-          "bonus": "Standard Texas-class combat & refinery scaling."
-        },
-        {
-          "name": "Queen's Favor / Economy Refits",
-          "bonus": "Multiplies daily RSS (Parsteel/Tritanium/Dilithium) refinery payouts."
-        }
-      ],
-      "refineryProtocols": "Queen's Favor Refinery -> Monaveen Parts, huge Parsteel/Tritanium/Dilithium bundles, and Lower Decks shards.",
-      "scrappingRoi": "Do NOT scrap—one of the strongest passive resource (RSS) engines in G4–G6.",
-      "linkedTool": null
-    },
-    {
       "id": "enterprise-nx-01",
       "name": "Enterprise NX-01",
       "stars": 4,
@@ -1297,6 +2170,51 @@
       "linkedTool": null
     },
     {
+      "id": "monaveen",
+      "name": "Monaveen",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 40,
+      "maxTier": 12,
+      "warpMin": 65,
+      "warpMax": 420,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "4★ Battleship",
+        "Texas Space Auto-Grind",
+        "RSS Economy Engine"
+      ],
+      "origins": "Orion/Lower Decks–inspired heavy battleship engineered to hunt rogue Texas-class automated ships.",
+      "unlockSource": "Seasonal Event Stores, Queen's Favor loops, and Ops 40+ Specialty Blueprint Stores.",
+      "primaryUse": "Overnight auto-grinding in Texas-class space to feed the Queen's Favor Refinery for massive Parsteel, Tritanium, Dilithium, and officer/research pulls.",
+      "firingPattern": "4 Heavy Broadside Energy & Torpedo Weapons.",
+      "abilityName": "Queen's Favor (Anti-Texas Plating)",
+      "abilityDesc": "Massively scales damage and loot efficiency against automated Texas-class hostiles in Texas space.",
+      "crews": {
+        "grinding": "Janeway (C) + Doc + Torres (or Pike/Moreau/Chen) for safe overnight auto-grinding in Texas space.",
+        "specialty": "5 of 11 (C) + Janeway + Torres when actively hunting higher-level Texas hostiles for max loot.",
+        "lowerDeck": "Hugh Culber + Lower Deck Hull/Shield regen officers for extended AFK sessions."
+      },
+      "upgradeNotes": "Upgraded using Monaveen Parts from the Queen's Favor Refinery; minimal active playtime needed if parked in Texas space overnight.",
+      "refits": [
+        {
+          "name": "Base Monaveen Hull",
+          "bonus": "Standard Texas-class combat & refinery scaling."
+        },
+        {
+          "name": "Queen's Favor / Economy Refits",
+          "bonus": "Multiplies daily RSS (Parsteel/Tritanium/Dilithium) refinery payouts."
+        }
+      ],
+      "refineryProtocols": "Queen's Favor Refinery -> Monaveen Parts, huge Parsteel/Tritanium/Dilithium bundles, and Lower Decks shards.",
+      "scrappingRoi": "Do NOT scrap—one of the strongest passive resource (RSS) engines in G4–G6.",
+      "linkedTool": null
+    },
+    {
       "id": "nsea-protector",
       "name": "NSEA Protector",
       "stars": 4,
@@ -1336,6 +2254,218 @@
       "refineryProtocols": "NSEA Protector Refinery -> Daily Mirror Universe Rift Keys, Protector Parts, and Research/Officer chests.",
       "scrappingRoi": "Do NOT scrap—one of the highest-value F2P specialty ships for staying triple-locked across G4–G6.",
       "linkedTool": null
+    },
+    {
+      "id": "the-vindicator",
+      "name": "The Vindicator",
+      "stars": 4,
+      "gradeLabel": "4★+ (Scales 18 Tiers)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 40,
+      "maxTier": 18,
+      "warpMin": 75,
+      "warpMax": 1600,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "Armada Tank (18 Tiers)",
+        "Active Taunt",
+        "Fleet Commander Sourcing"
+      ],
+      "origins": "STFC-original heavy armored dreadnought engineered as a frontline Armada tank that draws enemy fire away from allied damage-dealers.",
+      "unlockSource": "Vindicator / Section 31 / Fleet Commander Event Stores starting at Ops 40+.",
+      "primaryUse": "Tanking heavy Group & Solo Armadas via active Taunt + stacking Unfettered Revenge damage while sourcing Fleet Commanders (Lorca/Sloan).",
+      "firingPattern": "5 Heavy Retaliatory Broadside Weapons.",
+      "abilityName": "Taunt & Unfettered Revenge",
+      "abilityDesc": "Forces enemy Armadas to target the Vindicator while cumulatively stacking retaliatory weapon damage every time it absorbs fire.",
+      "crews": {
+        "grinding": "Sisko (C) + Miles O'Brien + Bashir (or Janeway/Doc/Torres) to survive heavy Taunt focus in Armadas.",
+        "specialty": "Kirk (C) + Spock + Khan for Morale shield restoration while tanking multi-round Armadas.",
+        "lowerDeck": "Hugh Culber + Lower Deck Apex Barrier & Shield Mitigation officers."
+      },
+      "upgradeNotes": "Scales across 18 tiers via Vindicator Refinery pulls; pairs cleanly with glass-cannon DPS ships in Group Armadas.",
+      "refits": [
+        {
+          "name": "Base Vindicator Dreadnought",
+          "bonus": "Standard Taunt & Unfettered Revenge scaling."
+        }
+      ],
+      "refineryProtocols": "Vindicator Refinery -> Vindicator Parts, Fleet Commander (Lorca/Sloan) skill points, and Armada buffs.",
+      "scrappingRoi": "Do NOT scrap—unique Armada tank and Fleet Commander progression engine.",
+      "linkedTool": null,
+      "blueprint": "dreadnought_vengeance"
+    },
+    {
+      "id": "bchor",
+      "name": "B'Chor",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Survey",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 41,
+      "maxTier": 12,
+      "warpMin": 70,
+      "warpMax": 220,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "4★ Klg Survey",
+        "4★ Raw Crystal Specialist",
+        "Deep G4 Warp"
+      ],
+      "origins": "Heavy Klingon Grade 4 crystal harvester engineered for deep-space mining operations.",
+      "unlockSource": "Klingon Faction Store at Ops 41+ & Level 42–50 Klingon hostiles.",
+      "primaryUse": "Rapid 4★ Raw Crystal mining to fund G4 Interceptors and Station buildings.",
+      "firingPattern": "2 Heavy Crystal Extraction Lasers + 2 Defense Disruptors.",
+      "abilityName": "Deep-Space Crystal Extraction",
+      "abilityDesc": "High 4★ Raw Crystal mining speed and expanded Protected Cargo.",
+      "crews": {
+        "grinding": "Dedicated 4★ Crystal mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
+      },
+      "upgradeNotes": "Uses 4★ Survey Parts; prioritize Mining Lasers and Warp Core.",
+      "refits": [
+        {
+          "name": "Base B'Chor Hull",
+          "bonus": "Standard 4★ Klingon Crystal mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 4★ Raw Crystal into the Materials Refinery.",
+      "scrappingRoi": "Keep through G4–G5 as a dedicated Crystal harvester.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "uss-hydra",
+      "name": "U.S.S. Hydra",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Survey",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 41,
+      "maxTier": 12,
+      "warpMin": 70,
+      "warpMax": 220,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "4★ Fed Survey",
+        "4★ Raw Gas Specialist",
+        "Deep G4 Warp"
+      ],
+      "origins": "Grade 4 Starfleet deep-space gas harvester built to sustain 4★ Explorer and Station upgrades.",
+      "unlockSource": "Federation Faction Store at Ops 41+ & Level 42–50 Fed hostiles.",
+      "primaryUse": "Rapid 4★ Raw Gas mining in deep G4 space without frequent cargo resets.",
+      "firingPattern": "2 Heavy Gas Extraction Lasers + 2 Defense Phasers.",
+      "abilityName": "Deep-Space Gas Extraction",
+      "abilityDesc": "High 4★ Raw Gas mining speed and huge Protected Cargo threshold.",
+      "crews": {
+        "grinding": "Dedicated 4★ Gas mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
+      },
+      "upgradeNotes": "Uses 4★ Survey Parts; focus on Mining Lasers, Cargo Bay, and Warp Engines.",
+      "refits": [
+        {
+          "name": "Base Hydra Hull",
+          "bonus": "Standard 4★ Federation Gas mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 4★ Raw Gas into the Materials Refinery.",
+      "scrappingRoi": "Keep through G4–G5; pairs well alongside Nova.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "vorta-vor",
+      "name": "Vorta Vor",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Survey",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 41,
+      "maxTier": 12,
+      "warpMin": 70,
+      "warpMax": 220,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "4★ Rom Survey",
+        "4★ Raw Ore Specialist",
+        "Deep G4 Warp"
+      ],
+      "origins": "Romulan Star Empire Grade 4 industrial ore harvester built for deep-space extraction.",
+      "unlockSource": "Romulan Faction Store at Ops 41+ & Level 42–50 Romulan hostiles.",
+      "primaryUse": "Rapid 4★ Raw Ore mining to power G4 Battleships and Station upgrades.",
+      "firingPattern": "2 Heavy Ore Extraction Lasers + 2 Defense Disruptors.",
+      "abilityName": "Deep-Space Ore Extraction",
+      "abilityDesc": "High 4★ Raw Ore mining speed and large Protected Cargo threshold.",
+      "crews": {
+        "grinding": "Dedicated 4★ Ore mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
+      },
+      "upgradeNotes": "Uses 4★ Survey Parts; focus on Mining Lasers and Warp Range.",
+      "refits": [
+        {
+          "name": "Base Vorta Vor Hull",
+          "bonus": "Standard 4★ Romulan Ore mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 4★ Raw Ore into the Materials Refinery.",
+      "scrappingRoi": "Keep through G4–G5 as a dedicated Ore harvester.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "ktinga",
+      "name": "K'T'Inga",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Battleship",
+      "faction": "Klingon",
+      "rarity": "Uncommon",
+      "opsUnlock": 42,
+      "maxTier": 12,
+      "warpMin": 75,
+      "warpMax": 165,
+      "verdict": "Early G4 Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "4★ Klingon",
+        "Polaron Eligible",
+        "Station Defense Buff"
+      ],
+      "origins": "Iconic refit Klingon battlecruiser (Kronos One class) that formed the spine of the Imperial Klingon Fleet for decades.",
+      "unlockSource": "Klingon Faction Store at Ops 42+, Away Teams Store, and Level 45–58 Klingon hostile drops.",
+      "primaryUse": "Ops 42–49 Klingon workhorse for Explorer hunting, station defense support, and Ops 50+ Polaron entry.",
+      "firingPattern": "4 Heavy Disruptor & Photon Torpedo Batteries.",
+      "abilityName": "Offense is the Best Defense",
+      "abilityDesc": "When defending, increases the weapon damage of all allied ships and defense platforms by 10%+ each round.",
+      "crews": {
+        "grinding": "SNW Pike (C) + SNW Spock + SNW Uhura (or classic Pike/Moreau/Chen).",
+        "specialty": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Scotty (Ops 50+ Polaron Combat Zones).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Isolytic & Hull Health officers."
+      },
+      "upgradeNotes": "Uses 4★ Uncommon Ore & Gas. Great stepping-stone to Hegh'Ta (Ops 50) or Vor'Cha (Ops 53).",
+      "refits": [
+        {
+          "name": "Base Klingon Battlecruiser",
+          "bonus": "Standard 4★ Uncommon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones at Ops 50+.",
+      "scrappingRoi": "Scrap at Ops 53+ once your G5 Klingon ships replace your G4 Uncommon fleet.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
     },
     {
       "id": "ss-revenant",
@@ -1431,50 +2561,6 @@
       }
     },
     {
-      "id": "ktinga",
-      "name": "K'T'Inga",
-      "stars": 4,
-      "gradeLabel": "4★ (Grade 4)",
-      "shipClass": "Battleship",
-      "faction": "Klingon",
-      "rarity": "Uncommon",
-      "opsUnlock": 42,
-      "maxTier": 12,
-      "warpMin": 75,
-      "warpMax": 165,
-      "verdict": "Early G4 Workhorse",
-      "verdictType": "good",
-      "badges": [
-        "4★ Klingon",
-        "Polaron Eligible",
-        "Station Defense Buff"
-      ],
-      "origins": "Iconic refit Klingon battlecruiser (Kronos One class) that formed the spine of the Imperial Klingon Fleet for decades.",
-      "unlockSource": "Klingon Faction Store at Ops 42+, Away Teams Store, and Level 45–58 Klingon hostile drops.",
-      "primaryUse": "Ops 42–49 Klingon workhorse for Explorer hunting, station defense support, and Ops 50+ Polaron entry.",
-      "firingPattern": "4 Heavy Disruptor & Photon Torpedo Batteries.",
-      "abilityName": "Offense is the Best Defense",
-      "abilityDesc": "When defending, increases the weapon damage of all allied ships and defense platforms by 10%+ each round.",
-      "crews": {
-        "grinding": "SNW Pike (C) + SNW Spock + SNW Uhura (or classic Pike/Moreau/Chen).",
-        "specialty": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Scotty (Ops 50+ Polaron Combat Zones).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Isolytic & Hull Health officers."
-      },
-      "upgradeNotes": "Uses 4★ Uncommon Ore & Gas. Great stepping-stone to Hegh'Ta (Ops 50) or Vor'Cha (Ops 53).",
-      "refits": [
-        {
-          "name": "Base Klingon Battlecruiser",
-          "bonus": "Standard 4★ Uncommon Battleship stats."
-        }
-      ],
-      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones at Ops 50+.",
-      "scrappingRoi": "Scrap at Ops 53+ once your G5 Klingon ships replace your G4 Uncommon fleet.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
-    },
-    {
       "id": "valdore",
       "name": "Valdore",
       "stars": 4,
@@ -1527,52 +2613,46 @@
       }
     },
     {
-      "id": "uss-newton",
-      "name": "U.S.S. Newton",
+      "id": "gs-31",
+      "name": "GS-31",
       "stars": 4,
-      "gradeLabel": "4★ (Grade 4)",
-      "shipClass": "Battleship",
-      "faction": "Federation",
-      "rarity": "Rare",
-      "opsUnlock": 46,
-      "maxTier": 12,
-      "warpMin": 95,
-      "warpMax": 215,
-      "verdict": "G4 Rare Workhorse",
-      "verdictType": "good",
+      "gradeLabel": "4★ (Scales Ops 45–70)",
+      "shipClass": "Interceptor",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 45,
+      "maxTier": 15,
+      "warpMin": 110,
+      "warpMax": 1600,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
       "badges": [
-        "4★ Federation Rare",
-        "Polaron Eligible",
-        "+Hostile Loot"
+        "4★ Section 31 Interceptor",
+        "Gravitational Blast",
+        "#1 Ship Parts Refinery"
       ],
-      "origins": "Kelvin-timeline Federation heavy tactical cruiser (NCC-1727) designed for deep-border patrols.",
-      "unlockSource": "Federation Faction Store at Ops 46+, Away Teams Store, and Level 49–60 Fed hostile drops.",
-      "primaryUse": "High-durability Ops 46–52 Federation Battleship for heavy grinding, Solo Armadas, and early Polaron Combat Zones.",
-      "firingPattern": "5 Balanced Energy & Torpedo Weapons.",
-      "abilityName": "Confiscate Evidence",
-      "abilityDesc": "Gains +10% (scaling with tier) bonus resources from defeated hostiles.",
+      "origins": "Clandestine Section 31 covert strike interceptor equipped with experimental chain-beam gravitational weaponry.",
+      "unlockSource": "Section 31 / Apex Raider Event Stores and GS-31 Refinery starting at Ops 45+.",
+      "primaryUse": "Hunting Apex Raiders with its Gravitational Blast chain-beam and powering the highest-yield Ship Parts refinery in STFC.",
+      "firingPattern": "5 High-Speed Section 31 Weapons + Active Gravitational Blast Chain-Beam.",
+      "abilityName": "Gravitational Blast",
+      "abilityDesc": "Fires a high-impact gravitational beam that chains damage across targets and accelerates Apex Raider clears.",
       "crews": {
-        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or SNW Pike/Spock/Uhura).",
-        "specialty": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron space).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber."
+        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or SNW Pike crews) vs. Apex Raiders.",
+        "specialty": "5 of 11 (C) + Janeway + Torres when maximizing Apex Raider loot drops.",
+        "lowerDeck": "Hugh Culber + Lower Deck Isolytic & Apex Barrier officers."
       },
-      "upgradeNotes": "Uses 4★ Rare Ore & Gas. Great if skipping Enterprise-A to jump straight to Ops 53 G5 ships.",
+      "upgradeNotes": "Upgraded via GS-31 Refinery; dramatically reduces Ship Parts bottlenecks across G4, G5, and G6.",
       "refits": [
         {
-          "name": "Base Newton Hull",
-          "bonus": "Standard 4★ Rare Battleship stats."
-        },
-        {
-          "name": "Newton Apex Refit",
-          "bonus": "+500 Apex Barrier against non-Armada hostiles."
+          "name": "Base Section 31 Covert Hull",
+          "bonus": "Standard Gravitational Blast & Ship Parts refinery scaling."
         }
       ],
-      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones at Ops 50+.",
-      "scrappingRoi": "Keep through Ops 53+, then scrap once your G5/G6 Battleship replaces it.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
+      "refineryProtocols": "GS-31 Refinery -> Massive G4–G6 Ship Parts chests, GS-31 Parts, and Section 31 officer/research rewards.",
+      "scrappingRoi": "Do NOT scrap—premier Ship Parts economy engine for Ops 45–70+.",
+      "linkedTool": null,
+      "blueprint": "dauntless_slipstream"
     },
     {
       "id": "korinar",
@@ -1667,48 +2747,48 @@
       }
     },
     {
-      "id": "uss-enterprise-a",
-      "name": "U.S.S. Enterprise-A",
+      "id": "uss-newton",
+      "name": "U.S.S. Newton",
       "stars": 4,
-      "gradeLabel": "4★ (Grade 4 Epic)",
-      "shipClass": "Explorer",
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Battleship",
       "faction": "Federation",
-      "rarity": "Epic",
-      "opsUnlock": 50,
+      "rarity": "Rare",
+      "opsUnlock": 46,
       "maxTier": 12,
-      "warpMin": 140,
-      "warpMax": 310,
-      "verdict": "Endgame Powerhouse",
-      "verdictType": "must",
+      "warpMin": 95,
+      "warpMax": 215,
+      "verdict": "G4 Rare Workhorse",
+      "verdictType": "good",
       "badges": [
-        "4★ Federation Epic",
+        "4★ Federation Rare",
         "Polaron Eligible",
-        "Ops 50 Flagship"
+        "+Hostile Loot"
       ],
-      "origins": "Refit Constitution-class flagship (NCC-1701-A) launched at the conclusion of Star Trek IV: The Voyage Home.",
-      "unlockSource": "Federation Faction Store at Ops 50+ (Hero / Legend rank), Away Teams Store, and Level 58–61 Fed hostile drops.",
-      "primaryUse": "Primary Ops 50–56 combat flagship for Polaron hostiles, War Strongholds, Solo Armadas, and deep-space PvE/PvP.",
-      "firingPattern": "6 Heavy Phaser & Torpedo Weapons.",
-      "abilityName": "Starfleet Legacy",
-      "abilityDesc": "Massive shield regeneration under Morale and multi-round weapon output; fully eligible for Polaron Combat Zones.",
+      "origins": "Kelvin-timeline Federation heavy tactical cruiser (NCC-1727) designed for deep-border patrols.",
+      "unlockSource": "Federation Faction Store at Ops 46+, Away Teams Store, and Level 49–60 Fed hostile drops.",
+      "primaryUse": "High-durability Ops 46–52 Federation Battleship for heavy grinding, Solo Armadas, and early Polaron Combat Zones.",
+      "firingPattern": "5 Balanced Energy & Torpedo Weapons.",
+      "abilityName": "Confiscate Evidence",
+      "abilityDesc": "Gains +10% (scaling with tier) bonus resources from defeated hostiles.",
       "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron & War Strongholds).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (standard G4/G5 hostiles).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Lower Deck Isolytic officers."
+        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or SNW Pike/Spock/Uhura).",
+        "specialty": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron space).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber."
       },
-      "upgradeNotes": "Requires 4★ Rare & Epic Gas/Ore; easily carries players past Ops 53 into Ops 56+.",
+      "upgradeNotes": "Uses 4★ Rare Ore & Gas. Great if skipping Enterprise-A to jump straight to Ops 53 G5 ships.",
       "refits": [
         {
-          "name": "Base Refit Constitution Hull",
-          "bonus": "Standard 4★ Epic Explorer stats."
+          "name": "Base Newton Hull",
+          "bonus": "Standard 4★ Rare Battleship stats."
         },
         {
-          "name": "Enterprise-A Combat / Cloak Refits",
-          "bonus": "Adds active Cloaking and bonus Isolytic/Shield stats."
+          "name": "Newton Apex Refit",
+          "bonus": "+500 Apex Barrier against non-Armada hostiles."
         }
       ],
-      "refineryProtocols": "Eligible FKR flagship for Outbreak / Polaron Ion farming and War Strongholds.",
-      "scrappingRoi": "Keep through G5; maxed G4 Epics can optionally be scrapped late in G5 to jump-start Ops 60 G5 Epics.",
+      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones at Ops 50+.",
+      "scrappingRoi": "Keep through Ops 53+, then scrap once your G5/G6 Battleship replaces it.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -1811,6 +2891,54 @@
       }
     },
     {
+      "id": "uss-enterprise-a",
+      "name": "U.S.S. Enterprise-A",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4 Epic)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 50,
+      "maxTier": 12,
+      "warpMin": 140,
+      "warpMax": 310,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "4★ Federation Epic",
+        "Polaron Eligible",
+        "Ops 50 Flagship"
+      ],
+      "origins": "Refit Constitution-class flagship (NCC-1701-A) launched at the conclusion of Star Trek IV: The Voyage Home.",
+      "unlockSource": "Federation Faction Store at Ops 50+ (Hero / Legend rank), Away Teams Store, and Level 58–61 Fed hostile drops.",
+      "primaryUse": "Primary Ops 50–56 combat flagship for Polaron hostiles, War Strongholds, Solo Armadas, and deep-space PvE/PvP.",
+      "firingPattern": "6 Heavy Phaser & Torpedo Weapons.",
+      "abilityName": "Starfleet Legacy",
+      "abilityDesc": "Massive shield regeneration under Morale and multi-round weapon output; fully eligible for Polaron Combat Zones.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron & War Strongholds).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (standard G4/G5 hostiles).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Lower Deck Isolytic officers."
+      },
+      "upgradeNotes": "Requires 4★ Rare & Epic Gas/Ore; easily carries players past Ops 53 into Ops 56+.",
+      "refits": [
+        {
+          "name": "Base Refit Constitution Hull",
+          "bonus": "Standard 4★ Epic Explorer stats."
+        },
+        {
+          "name": "Enterprise-A Combat / Cloak Refits",
+          "bonus": "Adds active Cloaking and bonus Isolytic/Shield stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for Outbreak / Polaron Ion farming and War Strongholds.",
+      "scrappingRoi": "Keep through G5; maxed G4 Epics can optionally be scrapped late in G5 to jump-start Ops 60 G5 Epics.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
       "id": "uss-relativity",
       "name": "U.S.S. Relativity",
       "stars": 5,
@@ -1903,6 +3031,51 @@
       }
     },
     {
+      "id": "uss-excelsior",
+      "name": "U.S.S. Excelsior",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5 Epic)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 51,
+      "maxTier": 15,
+      "warpMin": 160,
+      "warpMax": 1300,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "5★ Support Battleship",
+        "Decloaking Deflector",
+        "Polaron Buff Synergy"
+      ],
+      "origins": "Excelsior-class Starfleet transwarp testbed flagship (NX-2000) commanded by Captain Hikaru Sulu.",
+      "unlockSource": "Challenge Refinery, V'Ger / Excelsior Event Stores starting at Ops 51+.",
+      "primaryUse": "Countering V'Ger Fighters & Challenge Refinery loops, revealing cloaked enemies with Decloaking Deflector, and granting active Enhance/Infusion buffs to matching-faction Polaron ships.",
+      "firingPattern": "5 Heavy Excelsior Phaser & Photon Torpedo Batteries.",
+      "abilityName": "Decloaking Deflector & Enhance",
+      "abilityDesc": "Strips enemy Cloaking in-system and activates Enhance to buff friendly ships (including bonus Infusion Capacitors when fighting matching-faction Polaron targets).",
+      "crews": {
+        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett vs. V'Ger Fighters.",
+        "specialty": "Impulse/warp support crew when deploying Excelsior to buff Polaron or PvP fleets.",
+        "lowerDeck": "Hugh Culber + Lower Deck Isolytic & Shield officers."
+      },
+      "upgradeNotes": "Upgraded via Challenge Refinery pulls; a major force multiplier for Ops 51+ Polaron and PvP fleets.",
+      "refits": [
+        {
+          "name": "Base NX-2000 Hull",
+          "bonus": "Standard Decloaking Deflector & Enhance fleet buffs."
+        }
+      ],
+      "refineryProtocols": "Challenge Refinery -> Excelsior Parts, V'Ger Officer shards, and Endgame Research bundles.",
+      "scrappingRoi": "Do NOT scrap—unique decloaking utility and Polaron Infusion buff partner.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "constitution_saucer"
+    },
+    {
       "id": "nova",
       "name": "Nova",
       "stars": 5,
@@ -1942,6 +3115,50 @@
       "refineryProtocols": "Feeds 5★ Raw Gas, Ore, and Crystal into the Materials Refinery.",
       "scrappingRoi": "Keep 1 permanently; G5 Scrapping enabled (Apr 2026) if retiring duplicate Novas in G6.",
       "linkedTool": null
+    },
+    {
+      "id": "corvus",
+      "name": "Corvus",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Explorer",
+      "faction": "Romulan",
+      "rarity": "Uncommon",
+      "opsUnlock": 53,
+      "maxTier": 15,
+      "warpMin": 175,
+      "warpMax": 520,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "5★ Romulan",
+        "Polaron Eligible",
+        "G5 Scrapping Enabled"
+      ],
+      "origins": "Calculated Romulan Star Empire deep-space explorer built to weather opening volleys and dismantle enemies in late rounds.",
+      "unlockSource": "Romulan Faction Store at Ops 53+, Ops 53 missions (Tal Shiar Burglary I / Son of the Empire), and Level 56–61 Romulan hostiles.",
+      "primaryUse": "Premier F2P G5 Explorer for Ops 53–59 Interceptor hunting, Solo Wave Defense, Polaron Combat Zones, and Borg Cube tier unlocks.",
+      "firingPattern": "5 Precision Plasma & Disruptor Weapons with strong shield scaling.",
+      "abilityName": "Calculated Finish",
+      "abilityDesc": "Calibrates enemy weaknesses as combat progresses, turning sustained fights decisively in your favor; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or SNW Pike/Uhura/Una).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Lower Deck Shield officers."
+      },
+      "upgradeNotes": "Uses 5★ Uncommon Gas & Ore; ideal first G5 ship for Romulan-focused Ops 53+ accounts.",
+      "refits": [
+        {
+          "name": "Base Corvus Hull",
+          "bonus": "Standard 5★ Uncommon Explorer stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones and Outbreak War Strongholds.",
+      "scrappingRoi": "Eligible for G5 Scrapping (Apr 2026) once Ops 60+ Epics or G6 ships take over.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
     },
     {
       "id": "uss-northcutt",
@@ -2026,94 +3243,6 @@
       ],
       "refineryProtocols": "Eligible FKR hull for Polaron Ion & Overheating Beam Amplifier farming.",
       "scrappingRoi": "Eligible for G5 Scrapping (Apr 2026) once G6 ships replace your G5 uncommon lineup.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
-    },
-    {
-      "id": "corvus",
-      "name": "Corvus",
-      "stars": 5,
-      "gradeLabel": "5★ (Grade 5)",
-      "shipClass": "Explorer",
-      "faction": "Romulan",
-      "rarity": "Uncommon",
-      "opsUnlock": 53,
-      "maxTier": 15,
-      "warpMin": 175,
-      "warpMax": 520,
-      "verdict": "Must-Build Workhorse",
-      "verdictType": "must",
-      "badges": [
-        "5★ Romulan",
-        "Polaron Eligible",
-        "G5 Scrapping Enabled"
-      ],
-      "origins": "Calculated Romulan Star Empire deep-space explorer built to weather opening volleys and dismantle enemies in late rounds.",
-      "unlockSource": "Romulan Faction Store at Ops 53+, Ops 53 missions (Tal Shiar Burglary I / Son of the Empire), and Level 56–61 Romulan hostiles.",
-      "primaryUse": "Premier F2P G5 Explorer for Ops 53–59 Interceptor hunting, Solo Wave Defense, Polaron Combat Zones, and Borg Cube tier unlocks.",
-      "firingPattern": "5 Precision Plasma & Disruptor Weapons with strong shield scaling.",
-      "abilityName": "Calculated Finish",
-      "abilityDesc": "Calibrates enemy weaknesses as combat progresses, turning sustained fights decisively in your favor; fully Polaron eligible.",
-      "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron Combat Zones).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or SNW Pike/Uhura/Una).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Lower Deck Shield officers."
-      },
-      "upgradeNotes": "Uses 5★ Uncommon Gas & Ore; ideal first G5 ship for Romulan-focused Ops 53+ accounts.",
-      "refits": [
-        {
-          "name": "Base Corvus Hull",
-          "bonus": "Standard 5★ Uncommon Explorer stats."
-        }
-      ],
-      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones and Outbreak War Strongholds.",
-      "scrappingRoi": "Eligible for G5 Scrapping (Apr 2026) once Ops 60+ Epics or G6 ships take over.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
-    },
-    {
-      "id": "uss-crozier",
-      "name": "U.S.S. Crozier",
-      "stars": 5,
-      "gradeLabel": "5★ (Grade 5)",
-      "shipClass": "Battleship",
-      "faction": "Federation",
-      "rarity": "Rare",
-      "opsUnlock": 56,
-      "maxTier": 15,
-      "warpMin": 210,
-      "warpMax": 600,
-      "verdict": "Strong G5 Rare",
-      "verdictType": "good",
-      "badges": [
-        "5★ Federation Rare",
-        "Polaron Eligible",
-        "G5 Scrapping Enabled"
-      ],
-      "origins": "Compact Utopia Planitia heavy battleship reinforced with duranium plating across its saucer and nacelles to absorb heavy fire.",
-      "unlockSource": "Federation Faction Store at Ops 56+, Changing Gears missions (Parts 1–5), and Level 59–61 Fed hostiles.",
-      "primaryUse": "Sturdy Ops 56–62 Federation Battleship for Explorer hunting, Polaron Combat Zones, Solo Armadas, and Borg Cube tier progression.",
-      "firingPattern": "6 Heavy Federation Phaser & Torpedo Batteries.",
-      "abilityName": "Reinforced Duranium Plating",
-      "abilityDesc": "High hull durability and sustained firing profile across multi-round Armada & Polaron engagements.",
-      "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G5 Polaron Combat Zones).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or Sisko/O'Brien/Bashir for Armadas).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Isolytic Cascade officers."
-      },
-      "upgradeNotes": "Uses 5★ Rare Ore & Gas; strong stepping-stone if camping Ops 56–59 before Enterprise-D.",
-      "refits": [
-        {
-          "name": "Base Crozier Hull",
-          "bonus": "Standard 5★ Rare Federation Battleship stats."
-        }
-      ],
-      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones and G5 Scrapping.",
-      "scrappingRoi": "Eligible for G5 Scrapping (Apr 2026) once G6 flagships replace it.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -2212,12 +3341,182 @@
       }
     },
     {
-      "id": "uss-enterprise-d",
-      "name": "U.S.S. Enterprise-D",
+      "id": "uss-crozier",
+      "name": "U.S.S. Crozier",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 56,
+      "maxTier": 15,
+      "warpMin": 210,
+      "warpMax": 600,
+      "verdict": "Strong G5 Rare",
+      "verdictType": "good",
+      "badges": [
+        "5★ Federation Rare",
+        "Polaron Eligible",
+        "G5 Scrapping Enabled"
+      ],
+      "origins": "Compact Utopia Planitia heavy battleship reinforced with duranium plating across its saucer and nacelles to absorb heavy fire.",
+      "unlockSource": "Federation Faction Store at Ops 56+, Changing Gears missions (Parts 1–5), and Level 59–61 Fed hostiles.",
+      "primaryUse": "Sturdy Ops 56–62 Federation Battleship for Explorer hunting, Polaron Combat Zones, Solo Armadas, and Borg Cube tier progression.",
+      "firingPattern": "6 Heavy Federation Phaser & Torpedo Batteries.",
+      "abilityName": "Reinforced Duranium Plating",
+      "abilityDesc": "High hull durability and sustained firing profile across multi-round Armada & Polaron engagements.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G5 Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or Sisko/O'Brien/Bashir for Armadas).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Isolytic Cascade officers."
+      },
+      "upgradeNotes": "Uses 5★ Rare Ore & Gas; strong stepping-stone if camping Ops 56–59 before Enterprise-D.",
+      "refits": [
+        {
+          "name": "Base Crozier Hull",
+          "bonus": "Standard 5★ Rare Federation Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones and G5 Scrapping.",
+      "scrappingRoi": "Eligible for G5 Scrapping (Apr 2026) once G6 flagships replace it.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "mowga",
+      "name": "Mow'ga",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Survey",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 58,
+      "maxTier": 15,
+      "warpMin": 240,
+      "warpMax": 900,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "5★ Klg Survey",
+        "5★ Raw Crystal Specialist",
+        "G5 Scrapping Enabled"
+      ],
+      "origins": "Heavy Klingon Grade 5 industrial crystal hauler built for deep-sector extraction.",
+      "unlockSource": "Klingon Faction Store at Ops 58+.",
+      "primaryUse": "Ultra-fast 5★ Raw Crystal mining to sustain late-G5 ships and research.",
+      "firingPattern": "2 Heavy G5 Crystal Lasers + 2 Defense Disruptors.",
+      "abilityName": "Imperial Crystal Extraction",
+      "abilityDesc": "Top-tier 5★ Raw Crystal mining speed and massive Protected Cargo.",
+      "crews": {
+        "grinding": "Specialized 5★ Crystal mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo cap."
+      },
+      "upgradeNotes": "Uses 5★ Rare Survey Parts; prioritize Mining Lasers and Warp Engines.",
+      "refits": [
+        {
+          "name": "Base Mow'ga Hull",
+          "bonus": "Standard 5★ Klingon Crystal mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 5★ Raw Crystal into the Grade 5 Materials Refinery.",
+      "scrappingRoi": "Keep through G5–G6 (G5 Scrapping available later if retired).",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "uss-beatty",
+      "name": "U.S.S. Beatty",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Survey",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 58,
+      "maxTier": 15,
+      "warpMin": 240,
+      "warpMax": 900,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "5★ Fed Survey",
+        "5★ Raw Gas Specialist",
+        "G5 Scrapping Enabled"
+      ],
+      "origins": "Grade 5 Starfleet heavy gas harvester engineered to feed Enterprise-D and Ops 58–62 upgrades.",
+      "unlockSource": "Federation Faction Store at Ops 58+.",
+      "primaryUse": "Ultra-fast 5★ Raw Gas mining in deep G5 systems with massive Protected Cargo.",
+      "firingPattern": "2 Heavy G5 Gas Lasers + 2 Defense Phasers.",
+      "abilityName": "Starfleet Gas Extraction",
+      "abilityDesc": "Top-tier 5★ Raw Gas mining speed and deep-space warp reach.",
+      "crews": {
+        "grinding": "Specialized 5★ Gas mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo cap."
+      },
+      "upgradeNotes": "Uses 5★ Rare Survey Parts; pairs with Nova for effortless daily Gas pulls.",
+      "refits": [
+        {
+          "name": "Base Beatty Hull",
+          "bonus": "Standard 5★ Federation Gas mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 5★ Raw Gas into the Grade 5 Materials Refinery.",
+      "scrappingRoi": "Keep through G5–G6 (G5 Scrapping available later if retired).",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "vrax",
+      "name": "Vrax",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Survey",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 58,
+      "maxTier": 15,
+      "warpMin": 240,
+      "warpMax": 900,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "5★ Rom Survey",
+        "5★ Raw Ore Specialist",
+        "G5 Scrapping Enabled"
+      ],
+      "origins": "Romulan Star Empire Grade 5 heavy ore harvester engineered for deep G5 systems.",
+      "unlockSource": "Romulan Faction Store at Ops 58+.",
+      "primaryUse": "Ultra-fast 5★ Raw Ore mining to fuel late-G5 Battleships and Station builds.",
+      "firingPattern": "2 Heavy G5 Ore Lasers + 2 Defense Disruptors.",
+      "abilityName": "Romulan Ore Extraction",
+      "abilityDesc": "Top-tier 5★ Raw Ore mining speed and massive Protected Cargo.",
+      "crews": {
+        "grinding": "Specialized 5★ Ore mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for overnight Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo cap."
+      },
+      "upgradeNotes": "Uses 5★ Rare Survey Parts; prioritize Mining Lasers and Warp Core.",
+      "refits": [
+        {
+          "name": "Base Vrax Hull",
+          "bonus": "Standard 5★ Romulan Ore mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 5★ Raw Ore into the Grade 5 Materials Refinery.",
+      "scrappingRoi": "Keep through G5–G6 (G5 Scrapping available later if retired).",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "dderidex",
+      "name": "D'Deridex",
       "stars": 5,
       "gradeLabel": "5★ (Grade 5 Epic)",
-      "shipClass": "Explorer",
-      "faction": "Federation",
+      "shipClass": "Interceptor",
+      "faction": "Romulan",
       "rarity": "Epic",
       "opsUnlock": 60,
       "maxTier": 15,
@@ -2226,34 +3525,34 @@
       "verdict": "Endgame Powerhouse",
       "verdictType": "must",
       "badges": [
-        "5★ Federation Epic",
+        "5★ Romulan Epic",
         "Polaron Eligible",
-        "Galaxy-Class Flagship"
+        "B-Type Warbird"
       ],
-      "origins": "Galaxy-class Federation flagship (NCC-1701-D) commanded by Captain Jean-Luc Picard, featuring 10 phaser banks and 250 photon torpedoes.",
-      "unlockSource": "Federation Faction Store at Ops 60+ (Legend / Paragon rank).",
-      "primaryUse": "Dominates G5–G6 FKR space, high-tier Polaron Combat Zones, Solo Armadas, and Territory Capture while bridging cleanly into Sigma (Σ) systems.",
-      "firingPattern": "6 Heavy Type-X Phaser Arrays & Photon Torpedo Spreads.",
-      "abilityName": "Galaxy-Class Command",
-      "abilityDesc": "Massive shield capacity, officer stat amplification, and full Polaron Combat Zone eligibility.",
+      "origins": "Iconic forced-quantum-singularity B-type Romulan Warbird serving as the backbone of the 24th-century Romulan Star Empire.",
+      "unlockSource": "Romulan Faction Store at Ops 60+ (Legend / Paragon rank).",
+      "primaryUse": "Apex Grade 5 Romulan Interceptor—crushes Battleships, leads G5–G6 Polaron runs, and dominates PvP & Solo Armadas.",
+      "firingPattern": "6 High-Output Singularity Disruptor & Plasma Torpedo Weapons.",
+      "abilityName": "Singularity Overcharge",
+      "abilityDesc": "Channels forced quantum singularity power into blistering weapon & Burning burst damage; fully Polaron eligible.",
       "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron space).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G5/G6 grinding).",
-        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier officers."
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G5/G6 Battleship grinding).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Critical Damage & Apex Barrier officers."
       },
-      "upgradeNotes": "Requires 5★ Rare/Epic Gas & Ore; a maxed Enterprise-D carries players well into G6.",
+      "upgradeNotes": "Requires 5★ Rare/Epic Crystal & Gas; unlocks high-tier Borg Cube milestones.",
       "refits": [
         {
-          "name": "Base Galaxy-Class Hull",
-          "bonus": "Standard 5★ Epic Explorer stats."
+          "name": "Base B-Type Warbird",
+          "bonus": "Standard 5★ Epic Interceptor stats."
         },
         {
-          "name": "All Good Things Dreadnought Refit",
-          "bonus": "Enhances firepower, shield health, and officer stats."
+          "name": "D'Deridex Cloaking Refit",
+          "bonus": "Unlocks signature Romulan active Cloaking."
         }
       ],
       "refineryProtocols": "Eligible FKR flagship for high-level Polaron & G5/G6 Armada loops.",
-      "scrappingRoi": "Do NOT scrap early—cornerstone Federation flagship bridging G5 and G6 (G5 Scrapping available later).",
+      "scrappingRoi": "Keep well into G6—iconic Romulan flagship bridging G5 and G6.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -2308,12 +3607,12 @@
       }
     },
     {
-      "id": "dderidex",
-      "name": "D'Deridex",
+      "id": "uss-enterprise-d",
+      "name": "U.S.S. Enterprise-D",
       "stars": 5,
       "gradeLabel": "5★ (Grade 5 Epic)",
-      "shipClass": "Interceptor",
-      "faction": "Romulan",
+      "shipClass": "Explorer",
+      "faction": "Federation",
       "rarity": "Epic",
       "opsUnlock": 60,
       "maxTier": 15,
@@ -2322,34 +3621,34 @@
       "verdict": "Endgame Powerhouse",
       "verdictType": "must",
       "badges": [
-        "5★ Romulan Epic",
+        "5★ Federation Epic",
         "Polaron Eligible",
-        "B-Type Warbird"
+        "Galaxy-Class Flagship"
       ],
-      "origins": "Iconic forced-quantum-singularity B-type Romulan Warbird serving as the backbone of the 24th-century Romulan Star Empire.",
-      "unlockSource": "Romulan Faction Store at Ops 60+ (Legend / Paragon rank).",
-      "primaryUse": "Apex Grade 5 Romulan Interceptor—crushes Battleships, leads G5–G6 Polaron runs, and dominates PvP & Solo Armadas.",
-      "firingPattern": "6 High-Output Singularity Disruptor & Plasma Torpedo Weapons.",
-      "abilityName": "Singularity Overcharge",
-      "abilityDesc": "Channels forced quantum singularity power into blistering weapon & Burning burst damage; fully Polaron eligible.",
+      "origins": "Galaxy-class Federation flagship (NCC-1701-D) commanded by Captain Jean-Luc Picard, featuring 10 phaser banks and 250 photon torpedoes.",
+      "unlockSource": "Federation Faction Store at Ops 60+ (Legend / Paragon rank).",
+      "primaryUse": "Dominates G5–G6 FKR space, high-tier Polaron Combat Zones, Solo Armadas, and Territory Capture while bridging cleanly into Sigma (Σ) systems.",
+      "firingPattern": "6 Heavy Type-X Phaser Arrays & Photon Torpedo Spreads.",
+      "abilityName": "Galaxy-Class Command",
+      "abilityDesc": "Massive shield capacity, officer stat amplification, and full Polaron Combat Zone eligibility.",
       "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron Combat Zones).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G5/G6 Battleship grinding).",
-        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Critical Damage & Apex Barrier officers."
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G5/G6 grinding).",
+        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier officers."
       },
-      "upgradeNotes": "Requires 5★ Rare/Epic Crystal & Gas; unlocks high-tier Borg Cube milestones.",
+      "upgradeNotes": "Requires 5★ Rare/Epic Gas & Ore; a maxed Enterprise-D carries players well into G6.",
       "refits": [
         {
-          "name": "Base B-Type Warbird",
-          "bonus": "Standard 5★ Epic Interceptor stats."
+          "name": "Base Galaxy-Class Hull",
+          "bonus": "Standard 5★ Epic Explorer stats."
         },
         {
-          "name": "D'Deridex Cloaking Refit",
-          "bonus": "Unlocks signature Romulan active Cloaking."
+          "name": "All Good Things Dreadnought Refit",
+          "bonus": "Enhances firepower, shield health, and officer stats."
         }
       ],
       "refineryProtocols": "Eligible FKR flagship for high-level Polaron & G5/G6 Armada loops.",
-      "scrappingRoi": "Keep well into G6—iconic Romulan flagship bridging G5 and G6.",
+      "scrappingRoi": "Do NOT scrap early—cornerstone Federation flagship bridging G5 and G6 (G5 Scrapping available later).",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -2490,6 +3789,48 @@
       "linkedTool": null
     },
     {
+      "id": "uss-athena",
+      "name": "U.S.S. Athena",
+      "stars": 6,
+      "gradeLabel": "6★+ (Grade 6 Epic)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 61,
+      "maxTier": 15,
+      "warpMin": 400,
+      "warpMax": 1800,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "6★ Academy Flagship",
+        "Duo Wave Defense (Waves 5–8)",
+        "Amplify & Regenerate"
+      ],
+      "origins": "Starfleet Academy 32nd-century flagship featured in the Starfleet Academy Part 2 arc, engineered with Programmable Matter countermeasures.",
+      "unlockSource": "Starfleet Academy Event Stores and Duo Wave Defense / Academy Refinery starting at Ops 61+.",
+      "primaryUse": "Essential flagship for Duo Wave Defense (Waves 5–8), countering Venari Ral Programmable Matter mechanics, and projecting Amplify & Regenerate fleet buffs.",
+      "firingPattern": "6 Adaptive 32nd-Century Phaser & Torpedo Arrays.",
+      "abilityName": "Amplify & Regenerate (Programmable Matter Counter)",
+      "abilityDesc": "Neutralizes Venari Ral Programmable Matter while actively boosting allied DPS (Amplify) and restoring hull/shields (Regenerate) in Duo Wave Defense.",
+      "crews": {
+        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (or Academy arc meta crews) in Duo Wave Defense.",
+        "specialty": "Sisko (C) + Miles O'Brien + Bashir when supporting high-wave Duo Wave Defense clears.",
+        "lowerDeck": "Hugh Culber + G6/G7 Apex Barrier & Isolytic Cascade officers."
+      },
+      "upgradeNotes": "Upgraded via Academy / Duo Wave Defense Refinery; top priority for Ops 61+ Wave Defense alliances.",
+      "refits": [
+        {
+          "name": "Base Academy Flagship Hull",
+          "bonus": "Standard Amplify, Regenerate & Programmable Matter counter."
+        }
+      ],
+      "refineryProtocols": "Starfleet Academy Refinery -> Athena Parts, Duo Wave Defense rewards, and G6/G7 officer shards.",
+      "scrappingRoi": "Do NOT scrap—cornerstone Ops 61+ Duo Wave Defense support & combat flagship.",
+      "linkedTool": null,
+      "blueprint": "sovereign_galaxy"
+    },
+    {
       "id": "uss-kelcie-mae",
       "name": "U.S.S. Kelcie Mae",
       "stars": 6,
@@ -2531,12 +3872,12 @@
       "linkedTool": null
     },
     {
-      "id": "uss-akira",
-      "name": "U.S.S. Akira",
+      "id": "minerva",
+      "name": "Minerva",
       "stars": 6,
       "gradeLabel": "6★ (Grade 6)",
-      "shipClass": "Interceptor",
-      "faction": "Federation",
+      "shipClass": "Explorer",
+      "faction": "Romulan",
       "rarity": "Uncommon",
       "opsUnlock": 63,
       "maxTier": 15,
@@ -2545,34 +3886,30 @@
       "verdict": "Early G6 Workhorse",
       "verdictType": "good",
       "badges": [
-        "6★ Federation",
-        "Ion Storm Resist",
-        "Field Repairs"
+        "6★ Romulan",
+        "Radiation Resist",
+        "Sigma (Σ) Era"
       ],
-      "origins": "Akira-class Starfleet forward-combat cruiser veteran of Deep Space Nine, Chin'toka, and the Battle of Cardassia.",
-      "unlockSource": "Federation Faction Store (150 BPs) at Shipyard Level 63, Challenge/Territory Refineries, and Starfleet Recon drops.",
-      "primaryUse": "Entry Grade 6 Federation Interceptor—resists G6 Ion Storm hazards, repairs 25% Hull out-of-combat via Field Repairs, and unlocks Borg Cube Tier 14.",
-      "firingPattern": "3 Multi-Shot Weapons (61% Kinetic / 39% Energy; 2-shot W1/W2/W3 volleys).",
-      "abilityName": "Ion Storm Resistance & Field Repairs",
-      "abilityDesc": "Increases Ion Storm hazard resistance (15%–150%) and activates Field Repairs out of combat to instantly restore 25% Hull Health.",
+      "origins": "Swift Romulan Star Empire deep-space reconnaissance explorer designed to claim the uncharted Grade 6 Frontier.",
+      "unlockSource": "Romulan Faction Store at Shipyard Level 63.",
+      "primaryUse": "Entry Grade 6 Romulan Explorer—resists G6 Radiation hazards, hunts Sigma Interceptors, unlocks Borg Cube Tier 14, and survives G6 Polaron zones.",
+      "firingPattern": "5 Precision Plasma & Disruptor Weapons with strong shield capacity.",
+      "abilityName": "Radiation Shielding",
+      "abilityDesc": "Increases Radiation hazard resistance across G6 systems; fully Polaron eligible.",
       "crews": {
         "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6 Polaron Combat Zones).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G6 Sigma & Solo Armadas).",
-        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier & Hazard officers."
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G6 Sigma space).",
+        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Shield & Hazard officers."
       },
-      "upgradeNotes": "Requires 6★ Common/Uncommon Crystal & Gas plus Sigma (Σ) Tritanium/Dilithium; opens Forbidden & Chaos Tech slots at Tier 2.",
+      "upgradeNotes": "Requires 6★ Uncommon Gas/Ore and Sigma (Σ) resources; unlocks Forbidden & Chaos Tech slots at Tier 2.",
       "refits": [
         {
-          "name": "Base Akira-Class Hull",
-          "bonus": "Standard Ion Storm Resistance & Field Repairs."
-        },
-        {
-          "name": "Akira Cloaking & Gold Refits",
-          "bonus": "Adds active Ship Cloaking and bonus combat stats."
+          "name": "Base Minerva Hull",
+          "bonus": "Standard 6★ Uncommon Explorer stats & Radiation Resistance."
         }
       ],
       "refineryProtocols": "Eligible FKR hull for G6 Polaron Combat Zones and Sigma resource loops.",
-      "scrappingRoi": "Keep through Ops 66–70; unlocks G6 Borg Cube tier milestones.",
+      "scrappingRoi": "Keep through Ops 66–70; unlocks G6 Borg Cube upgrade milestones.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -2623,12 +3960,12 @@
       }
     },
     {
-      "id": "minerva",
-      "name": "Minerva",
+      "id": "uss-akira",
+      "name": "U.S.S. Akira",
       "stars": 6,
       "gradeLabel": "6★ (Grade 6)",
-      "shipClass": "Explorer",
-      "faction": "Romulan",
+      "shipClass": "Interceptor",
+      "faction": "Federation",
       "rarity": "Uncommon",
       "opsUnlock": 63,
       "maxTier": 15,
@@ -2637,78 +3974,34 @@
       "verdict": "Early G6 Workhorse",
       "verdictType": "good",
       "badges": [
-        "6★ Romulan",
-        "Radiation Resist",
-        "Sigma (Σ) Era"
+        "6★ Federation",
+        "Ion Storm Resist",
+        "Field Repairs"
       ],
-      "origins": "Swift Romulan Star Empire deep-space reconnaissance explorer designed to claim the uncharted Grade 6 Frontier.",
-      "unlockSource": "Romulan Faction Store at Shipyard Level 63.",
-      "primaryUse": "Entry Grade 6 Romulan Explorer—resists G6 Radiation hazards, hunts Sigma Interceptors, unlocks Borg Cube Tier 14, and survives G6 Polaron zones.",
-      "firingPattern": "5 Precision Plasma & Disruptor Weapons with strong shield capacity.",
-      "abilityName": "Radiation Shielding",
-      "abilityDesc": "Increases Radiation hazard resistance across G6 systems; fully Polaron eligible.",
+      "origins": "Akira-class Starfleet forward-combat cruiser veteran of Deep Space Nine, Chin'toka, and the Battle of Cardassia.",
+      "unlockSource": "Federation Faction Store (150 BPs) at Shipyard Level 63, Challenge/Territory Refineries, and Starfleet Recon drops.",
+      "primaryUse": "Entry Grade 6 Federation Interceptor—resists G6 Ion Storm hazards, repairs 25% Hull out-of-combat via Field Repairs, and unlocks Borg Cube Tier 14.",
+      "firingPattern": "3 Multi-Shot Weapons (61% Kinetic / 39% Energy; 2-shot W1/W2/W3 volleys).",
+      "abilityName": "Ion Storm Resistance & Field Repairs",
+      "abilityDesc": "Increases Ion Storm hazard resistance (15%–150%) and activates Field Repairs out of combat to instantly restore 25% Hull Health.",
       "crews": {
         "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6 Polaron Combat Zones).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G6 Sigma space).",
-        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Shield & Hazard officers."
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G6 Sigma & Solo Armadas).",
+        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier & Hazard officers."
       },
-      "upgradeNotes": "Requires 6★ Uncommon Gas/Ore and Sigma (Σ) resources; unlocks Forbidden & Chaos Tech slots at Tier 2.",
+      "upgradeNotes": "Requires 6★ Common/Uncommon Crystal & Gas plus Sigma (Σ) Tritanium/Dilithium; opens Forbidden & Chaos Tech slots at Tier 2.",
       "refits": [
         {
-          "name": "Base Minerva Hull",
-          "bonus": "Standard 6★ Uncommon Explorer stats & Radiation Resistance."
+          "name": "Base Akira-Class Hull",
+          "bonus": "Standard Ion Storm Resistance & Field Repairs."
+        },
+        {
+          "name": "Akira Cloaking & Gold Refits",
+          "bonus": "Adds active Ship Cloaking and bonus combat stats."
         }
       ],
       "refineryProtocols": "Eligible FKR hull for G6 Polaron Combat Zones and Sigma resource loops.",
-      "scrappingRoi": "Keep through Ops 66–70; unlocks G6 Borg Cube upgrade milestones.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
-    },
-    {
-      "id": "uss-titan",
-      "name": "U.S.S. Titan",
-      "stars": 6,
-      "gradeLabel": "6★ (Grade 6)",
-      "shipClass": "Battleship",
-      "faction": "Federation",
-      "rarity": "Rare",
-      "opsUnlock": 66,
-      "maxTier": 15,
-      "warpMin": 1250,
-      "warpMax": 1650,
-      "verdict": "Endgame Powerhouse",
-      "verdictType": "must",
-      "badges": [
-        "6★ Federation Rare",
-        "Polaron Eligible",
-        "Shield Piercing"
-      ],
-      "origins": "Luna-class Starfleet speartip cruiser helmed by Captain William T. Riker in the years following the Shinzon crisis.",
-      "unlockSource": "Federation Faction Store at Shipyard Level 66.",
-      "primaryUse": "Premier Ops 66–69 Federation Battleship—punches straight through G6 hostile shields, anchors Sigma Solo Armadas, and unlocks Borg Cube Tier 15.",
-      "firingPattern": "6 Heavy Luna-Class Phaser & Quantum Torpedo Batteries.",
-      "abilityName": "Speartip Shield Piercing & Attack Pattern Alpha-1",
-      "abilityDesc": "Dramatically increases base Shield Piercing against Hostiles; fully Polaron eligible.",
-      "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6–G7 Polaron space).",
-        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (Sigma & Krenim Solos).",
-        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier & Isolytic officers."
-      },
-      "upgradeNotes": "Requires 6★ Rare Ore & Gas plus Sigma (Σ) resources; Tier 9 unlocks Borg Cube Tier 15.",
-      "refits": [
-        {
-          "name": "Base Luna-Class Hull",
-          "bonus": "Standard base Shield Piercing vs Hostiles."
-        },
-        {
-          "name": "Attack Pattern Alpha-1 / Gold Refits",
-          "bonus": "Enhances combat burst and stat scaling."
-        }
-      ],
-      "refineryProtocols": "Eligible FKR flagship for high-tier Polaron & Sigma loops.",
-      "scrappingRoi": "Do NOT scrap—high-longevity Ops 66 flagship bridging into Ops 70 Epics.",
+      "scrappingRoi": "Keep through Ops 66–70; unlocks G6 Borg Cube tier milestones.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
@@ -2763,6 +4056,54 @@
       }
     },
     {
+      "id": "uss-titan",
+      "name": "U.S.S. Titan",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 66,
+      "maxTier": 15,
+      "warpMin": 1250,
+      "warpMax": 1650,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "6★ Federation Rare",
+        "Polaron Eligible",
+        "Shield Piercing"
+      ],
+      "origins": "Luna-class Starfleet speartip cruiser helmed by Captain William T. Riker in the years following the Shinzon crisis.",
+      "unlockSource": "Federation Faction Store at Shipyard Level 66.",
+      "primaryUse": "Premier Ops 66–69 Federation Battleship—punches straight through G6 hostile shields, anchors Sigma Solo Armadas, and unlocks Borg Cube Tier 15.",
+      "firingPattern": "6 Heavy Luna-Class Phaser & Quantum Torpedo Batteries.",
+      "abilityName": "Speartip Shield Piercing & Attack Pattern Alpha-1",
+      "abilityDesc": "Dramatically increases base Shield Piercing against Hostiles; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6–G7 Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (Sigma & Krenim Solos).",
+        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier & Isolytic officers."
+      },
+      "upgradeNotes": "Requires 6★ Rare Ore & Gas plus Sigma (Σ) resources; Tier 9 unlocks Borg Cube Tier 15.",
+      "refits": [
+        {
+          "name": "Base Luna-Class Hull",
+          "bonus": "Standard base Shield Piercing vs Hostiles."
+        },
+        {
+          "name": "Attack Pattern Alpha-1 / Gold Refits",
+          "bonus": "Enhances combat burst and stat scaling."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for high-tier Polaron & Sigma loops.",
+      "scrappingRoi": "Do NOT scrap—high-longevity Ops 66 flagship bridging into Ops 70 Epics.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
       "id": "velox",
       "name": "Velox",
       "stars": 6,
@@ -2811,52 +4152,130 @@
       }
     },
     {
-      "id": "uss-enterprise-e",
-      "name": "U.S.S. Enterprise-E",
+      "id": "divitae",
+      "name": "Divitae",
       "stars": 6,
-      "gradeLabel": "6★ (Grade 6 Epic)",
-      "shipClass": "Explorer",
-      "faction": "Federation",
-      "rarity": "Epic",
-      "opsUnlock": 70,
-      "maxTier": 18,
-      "warpMin": 1400,
-      "warpMax": 2000,
-      "verdict": "Endgame Powerhouse",
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Survey",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 68,
+      "maxTier": 15,
+      "warpMin": 1250,
+      "warpMax": 1850,
+      "verdict": "Must-Build Miner",
       "verdictType": "must",
       "badges": [
-        "6★ Federation Epic",
-        "Polaron Eligible",
-        "Unwavering Diligence"
+        "6★ Rom Survey",
+        "6★ Raw Ore Specialist",
+        "Sigma (Σ) Era"
       ],
-      "origins": "Sovereign-class Starfleet flagship (NCC-1701-E) aboard which Captain Picard faced the Borg Queen and defeated Praetor Shinzon.",
-      "unlockSource": "Federation Faction Store (650 BPs) at Shipyard Level 70 & Territory G6 Epic FKR Blueprint Parts.",
-      "primaryUse": "Apex Grade 6 Federation Explorer—powers through Level 66–75+ Polaron Combat Zones, Sigma Armadas, and G6/G7 PvE with stacking Kinetic damage and active Isolytic buffs.",
-      "firingPattern": "5 Heavy Weapons (62% Energy / 38% Kinetic; Decimator Kinetic weapon ramps cumulative damage under Morale).",
-      "abilityName": "Drawing The Line & Unwavering Diligence",
-      "abilityDesc": "Under Morale, cumulatively boosts Kinetic Weapon Damage by +2,180%–2,360% per hit; active Unwavering Diligence adds +40%–70% Isolytic Damage against all enemies.",
+      "origins": "Romulan Star Empire Grade 6 deep-frontier ore harvester built to supply Scimitar construction.",
+      "unlockSource": "Romulan Faction Store at Shipyard Level 68.",
+      "primaryUse": "High-speed 6★ Raw Ore mining in deep Sigma (Σ) systems.",
+      "firingPattern": "3 Heavy Sigma Ore Lasers + 2 Defense Disruptors.",
+      "abilityName": "Sigma Ore Harvester",
+      "abilityDesc": "Elite 6★ Raw Ore extraction speed and deep Sigma Protected Cargo.",
       "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6–G7 Polaron space).",
-        "specialty": "Morale-trigger Armada/PvE crews or Enterprise-E Picard + Data + Garrett.",
-        "lowerDeck": "7 Below-Deck seats! Stack Planetfall Uhura + Hugh Culber + G6/G7 Apex & Isolytic officers."
+        "grinding": "Specialized 6★ Ore mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
       },
-      "upgradeNotes": "Requires 6★ Rare/Epic Gas & Ore plus Σ-Dilithium & Σ-Tritanium; opens Forbidden & Chaos Tech slots at Tier 2.",
+      "upgradeNotes": "Requires 6★ Rare Survey Parts and Sigma (Σ) resources.",
       "refits": [
         {
-          "name": "Base Sovereign-Class Hull",
-          "bonus": "Standard Drawing The Line & Unwavering Diligence."
-        },
-        {
-          "name": "Enterprise-E Cloaking / Gold / Simulacrum Refits",
-          "bonus": "Adds active Ship Cloaking and massive stat/damage scaling."
+          "name": "Base Divitae Hull",
+          "bonus": "Standard 6★ Romulan Ore mining rate."
         }
       ],
-      "refineryProtocols": "Eligible FKR flagship for high-end Polaron & Sigma loops.",
-      "scrappingRoi": "Do NOT scrap—apex Grade 6 Federation flagship.",
-      "linkedTool": {
-        "name": "Polaron & Infusion Calculator",
-        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
-      }
+      "refineryProtocols": "Feeds 6★ Raw Ore into the Grade 6 Materials Refinery.",
+      "scrappingRoi": "Do NOT scrap—essential permanent Grade 6 Ore engine.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "grishnar",
+      "name": "Grishnar",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Survey",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 68,
+      "maxTier": 15,
+      "warpMin": 1250,
+      "warpMax": 1850,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "6★ Klg Survey",
+        "6★ Raw Crystal Specialist",
+        "Sigma (Σ) Era"
+      ],
+      "origins": "Heavy Klingon Grade 6 crystal harvester built for deep Sigma (Σ) extraction.",
+      "unlockSource": "Klingon Faction Store at Shipyard Level 68.",
+      "primaryUse": "High-speed 6★ Raw Crystal mining to sustain Krencha and Ops 68–75 upgrades.",
+      "firingPattern": "3 Heavy Sigma Crystal Lasers + 2 Defense Disruptors.",
+      "abilityName": "Sigma Crystal Harvester",
+      "abilityDesc": "Elite 6★ Raw Crystal extraction speed and deep Sigma Protected Cargo.",
+      "crews": {
+        "grinding": "Specialized 6★ Crystal mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
+      },
+      "upgradeNotes": "Requires 6★ Rare Survey Parts and Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Grishnar Hull",
+          "bonus": "Standard 6★ Klingon Crystal mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 6★ Raw Crystal into the Grade 6 Materials Refinery.",
+      "scrappingRoi": "Do NOT scrap—essential permanent Grade 6 Crystal engine.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "uss-newgrange",
+      "name": "U.S.S. Newgrange",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Survey",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 68,
+      "maxTier": 15,
+      "warpMin": 1250,
+      "warpMax": 1850,
+      "verdict": "Must-Build Miner",
+      "verdictType": "must",
+      "badges": [
+        "6★ Fed Survey",
+        "6★ Raw Gas Specialist",
+        "Sigma (Σ) Era"
+      ],
+      "origins": "Grade 6 Starfleet deep-frontier gas harvester built to sustain Enterprise-E and Ops 68–75 builds.",
+      "unlockSource": "Federation Faction Store at Shipyard Level 68.",
+      "primaryUse": "High-speed 6★ Raw Gas mining in deep Sigma (Σ) systems.",
+      "firingPattern": "3 Heavy Sigma Gas Lasers + 2 Defense Phasers.",
+      "abilityName": "Sigma Gas Harvester",
+      "abilityDesc": "Elite 6★ Raw Gas extraction speed and deep Sigma Protected Cargo.",
+      "crews": {
+        "grinding": "Specialized 6★ Gas mining crew (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers for Protected Cargo padding."
+      },
+      "upgradeNotes": "Requires 6★ Rare Survey Parts and Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Newgrange Hull",
+          "bonus": "Standard 6★ Federation Gas mining rate."
+        }
+      ],
+      "refineryProtocols": "Feeds 6★ Raw Gas into the Grade 6 Materials Refinery.",
+      "scrappingRoi": "Do NOT scrap—essential permanent Grade 6 Gas engine.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
     },
     {
       "id": "krencha",
@@ -2955,89 +4374,499 @@
       }
     },
     {
-      "id": "uss-sovereign",
-      "name": "U.S.S. Sovereign",
-      "stars": 7,
-      "gradeLabel": "7★ (Grade 7)",
-      "shipClass": "Battleship",
+      "id": "uss-enterprise-e",
+      "name": "U.S.S. Enterprise-E",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6 Epic)",
+      "shipClass": "Explorer",
       "faction": "Federation",
       "rarity": "Epic",
-      "opsUnlock": 66,
-      "maxTier": 15,
-      "warpMin": 650,
-      "warpMax": 2200,
+      "opsUnlock": 70,
+      "maxTier": 18,
+      "warpMin": 1400,
+      "warpMax": 2000,
       "verdict": "Endgame Powerhouse",
       "verdictType": "must",
       "badges": [
-        "7★ Federation Epic",
-        "G7 Veil Access",
-        "Polaron Eligible"
+        "6★ Federation Epic",
+        "Polaron Eligible",
+        "Unwavering Diligence"
       ],
-      "origins": "Sovereign-class Starfleet heavy battleship engineered to confront the Borg and Dominion threats.",
-      "unlockSource": "Federation Faction Store at Ops 66+ (G7 Faction tier).",
-      "primaryUse": "Penetrating G7 Veil space, clearing Level 66–80 Polaron Combat Zones, and leading G7 Solo/Group Armadas.",
-      "firingPattern": "7 Heavy Quantum Torpedo & Type-XII Phaser Batteries.",
-      "abilityName": "Sovereign Vanguard",
-      "abilityDesc": "Endgame G7 hull plating, Apex Barrier penetration, and full Polaron Combat Zone eligibility.",
+      "origins": "Sovereign-class Starfleet flagship (NCC-1701-E) aboard which Captain Picard faced the Borg Queen and defeated Praetor Shinzon.",
+      "unlockSource": "Federation Faction Store (650 BPs) at Shipyard Level 70 & Territory G6 Epic FKR Blueprint Parts.",
+      "primaryUse": "Apex Grade 6 Federation Explorer—powers through Level 66–75+ Polaron Combat Zones, Sigma Armadas, and G6/G7 PvE with stacking Kinetic damage and active Isolytic buffs.",
+      "firingPattern": "5 Heavy Weapons (62% Energy / 38% Kinetic; Decimator Kinetic weapon ramps cumulative damage under Morale).",
+      "abilityName": "Drawing The Line & Unwavering Diligence",
+      "abilityDesc": "Under Morale, cumulatively boosts Kinetic Weapon Damage by +2,180%–2,360% per hit; active Unwavering Diligence adds +40%–70% Isolytic Damage against all enemies.",
       "crews": {
-        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G7 Polaron hostiles).",
-        "specialty": "Enterprise-E Picard (C) + Rachel Garrett + Enterprise-E Data (G7 Veil hostiles).",
-        "lowerDeck": "Planetfall Uhura + Planetfall Scotty + G7 Apex/Isolytic officers."
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G6–G7 Polaron space).",
+        "specialty": "Morale-trigger Armada/PvE crews or Enterprise-E Picard + Data + Garrett.",
+        "lowerDeck": "7 Below-Deck seats! Stack Planetfall Uhura + Hugh Culber + G6/G7 Apex & Isolytic officers."
       },
-      "upgradeNotes": "Requires 7★ Refined Materials, 7★ Ship Parts, and Sigma (Σ) Parsteel/Tritanium/Dilithium.",
+      "upgradeNotes": "Requires 6★ Rare/Epic Gas & Ore plus Σ-Dilithium & Σ-Tritanium; opens Forbidden & Chaos Tech slots at Tier 2.",
       "refits": [
         {
-          "name": "Base Sovereign Hull",
-          "bonus": "Standard 7★ Epic Battleship stats."
+          "name": "Base Sovereign-Class Hull",
+          "bonus": "Standard Drawing The Line & Unwavering Diligence."
+        },
+        {
+          "name": "Enterprise-E Cloaking / Gold / Simulacrum Refits",
+          "bonus": "Adds active Ship Cloaking and massive stat/damage scaling."
         }
       ],
-      "refineryProtocols": "Uses 7★ Faction & Polaron Refinery protocols.",
-      "scrappingRoi": "Do NOT scrap—top-tier Grade 7 flagship.",
+      "refineryProtocols": "Eligible FKR flagship for high-end Polaron & Sigma loops.",
+      "scrappingRoi": "Do NOT scrap—apex Grade 6 Federation flagship.",
       "linkedTool": {
         "name": "Polaron & Infusion Calculator",
         "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
       }
     },
     {
-      "id": "g7-heavy-survey",
-      "name": "K'Vort Heavy Survey (G7)",
+      "id": "aphelion",
+      "name": "Aphelion",
       "stars": 7,
-      "gradeLabel": "7★ (Grade 7)",
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
       "shipClass": "Survey",
-      "faction": "Klingon",
+      "faction": "Neutral",
       "rarity": "Rare",
-      "opsUnlock": 66,
+      "opsUnlock": 71,
       "maxTier": 15,
-      "warpMin": 620,
-      "warpMax": 2100,
-      "verdict": "Must-Build Workhorse",
+      "warpMin": 1600,
+      "warpMax": 3200,
+      "verdict": "Must-Build Miner",
       "verdictType": "must",
       "badges": [
-        "7★ Klingon Survey",
-        "7★ Node Miner",
-        "Sigma Cargo"
+        "7★ Margins Survey",
+        "All 7★ Materials",
+        "Sigma (Σ) Cargo"
       ],
-      "origins": "Heavy Klingon Empire deep-core industrial harvester built for Grade 7 resource extraction.",
-      "unlockSource": "Klingon Faction Store at Ops 66+.",
-      "primaryUse": "Harvesting 7★ Raw Gas, Ore, and Crystal nodes in deep G7 systems to sustain Grade 7 ship and research costs.",
-      "firingPattern": "3 Heavy Industrial Mining Lasers + 2 Defense Disruptors.",
-      "abilityName": "Imperial Deep-Core Extraction",
-      "abilityDesc": "High 7★ mining speed and massive Protected Cargo threshold for deep-space nodes.",
+      "origins": "Official Grade 7 (*The Margins*) deep-core independent harvester built to extract 7★ Raw Gas, Ore, and Crystal beyond the Veil.",
+      "unlockSource": "Federation, Klingon, or Romulan Faction Store at Shipyard Level 71.",
+      "primaryUse": "First official Grade 7 miner—harvests all three 7★ raw materials across The Margins to sustain Ops 71–80 ship and station builds.",
+      "firingPattern": "3 Heavy Grade-7 Industrial Mining Lasers + 2 Defense Turrets.",
+      "abilityName": "Margins Multi-Extractor",
+      "abilityDesc": "High 7★ extraction rate across Gas, Ore, and Crystal with massive Protected Cargo.",
       "crews": {
-        "grinding": "T'Pring (C) + Stonn + Barot (or G7 specialized mining officers).",
-        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
-        "lowerDeck": "High-health officers to maximize Protected Cargo cap."
+        "grinding": "Specialized G7 mining crews (or T'Pring / Stonn / Barot).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo in deep G7 space.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo threshold."
       },
-      "upgradeNotes": "Prioritize Mining Lasers, Cargo Hold, and Warp Core using 7★ Survey Parts.",
+      "upgradeNotes": "Requires 7★ Survey Parts and Sigma (Σ) resources; prioritize Warp Core and Mining Lasers.",
       "refits": [
         {
-          "name": "Base 7★ Survey Hull",
-          "bonus": "Standard Grade 7 mining configuration."
+          "name": "Base Aphelion Hull",
+          "bonus": "Standard Grade 7 multi-resource mining configuration."
         }
       ],
       "refineryProtocols": "Feeds 7★ Raw Gas, Ore, and Crystal into the Grade 7 Materials Refinery.",
-      "scrappingRoi": "Do NOT scrap—essential for sustaining Grade 7 economy.",
-      "linkedTool": null
+      "scrappingRoi": "Do NOT scrap—mandatory Grade 7 economy backbone.",
+      "linkedTool": null,
+      "blueprint": "heavy_survey"
+    },
+    {
+      "id": "iks-boreth",
+      "name": "I.K.S. Boreth",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Battleship",
+      "faction": "Klingon",
+      "rarity": "Uncommon",
+      "opsUnlock": 73,
+      "maxTier": 15,
+      "warpMin": 1850,
+      "warpMax": 2700,
+      "verdict": "Early G7 Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "7★ Klingon",
+        "Polaron Eligible",
+        "The Margins Entry"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Klingon Empire siege battleship named after the sacred monastery world of Boreth.",
+      "unlockSource": "Klingon Faction Store at Shipyard Level 73.",
+      "primaryUse": "Entry Grade 7 Klingon Battleship—anchors Ops 73–75 G7 Explorer hunting, Polaron Combat Zones, and Margins Solo Armadas.",
+      "firingPattern": "6 Heavy Grade-7 Disruptor & Torpedo Batteries.",
+      "abilityName": "Guardians of Boreth",
+      "abilityDesc": "Heavy G7 hull plating and hazard resilience; fully cleared for Level 70+ Polaron space.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G7 Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins hostiles).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Hugh Culber + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Uncommon Ore & Gas plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Boreth Hull",
+          "bonus": "Standard 7★ Uncommon Klingon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Level 70–80 Polaron Combat Zones and G7 loops.",
+      "scrappingRoi": "Keep through Ops 76–80 until Ak'voh or Gre'thor takes over.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "klingon_cruiser"
+    },
+    {
+      "id": "praefortis",
+      "name": "Praefortis",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Explorer",
+      "faction": "Romulan",
+      "rarity": "Uncommon",
+      "opsUnlock": 73,
+      "maxTier": 15,
+      "warpMin": 1850,
+      "warpMax": 2700,
+      "verdict": "Early G7 Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "7★ Romulan",
+        "Polaron Eligible",
+        "The Margins Entry"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Romulan Star Empire deep-space explorer built for sustained high-shield engagements.",
+      "unlockSource": "Romulan Faction Store at Shipyard Level 73.",
+      "primaryUse": "Entry Grade 7 Romulan Explorer—hunts G7 Interceptors, survives Margins hazards, and clears Level 70+ Polaron zones.",
+      "firingPattern": "6 Heavy Grade-7 Plasma & Disruptor Arrays.",
+      "abilityName": "Praetorian Shielding",
+      "abilityDesc": "High G7 shield capacity and hazard resistance; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G7 Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins hostiles).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Hugh Culber + G7 Shield/Apex officers."
+      },
+      "upgradeNotes": "Requires 7★ Uncommon Gas & Ore plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Praefortis Hull",
+          "bonus": "Standard 7★ Uncommon Romulan Explorer stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Level 70–80 Polaron Combat Zones and G7 loops.",
+      "scrappingRoi": "Keep through Ops 76–80 until Snakehead or Admonition takes over.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "romulan_warbird"
+    },
+    {
+      "id": "uss-socrates",
+      "name": "U.S.S. Socrates",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Interceptor",
+      "faction": "Federation",
+      "rarity": "Uncommon",
+      "opsUnlock": 73,
+      "maxTier": 15,
+      "warpMin": 1850,
+      "warpMax": 2700,
+      "verdict": "Early G7 Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "7★ Federation",
+        "Polaron Eligible",
+        "The Margins Entry"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Starfleet vanguard interceptor engineered for Ops 73–75 deep-space operations.",
+      "unlockSource": "Federation Faction Store at Shipyard Level 73.",
+      "primaryUse": "Entry Grade 7 Federation combat hull—clears Level 71–76 Polaron Combat Zones, hunts G7 Battleships, and opens Margins progression.",
+      "firingPattern": "6 Heavy Grade-7 Kinetic & Phaser Weapons.",
+      "abilityName": "Federation Margins Vanguard",
+      "abilityDesc": "High G7 hazard mitigation and Interceptor burst; fully cleared for Level 70+ Polaron Combat Zones.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G7 Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins hostiles).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Planetfall Scotty + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Uncommon Crystal & Gas plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Socrates Hull",
+          "bonus": "Standard 7★ Uncommon Federation Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Level 70–80 Polaron Combat Zones and G7 loops.",
+      "scrappingRoi": "Keep through Ops 76–80 until Stargazer or Enterprise M414 takes over.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "constitution_saucer"
+    },
+    {
+      "id": "iks-akvoh",
+      "name": "I.K.S. Ak'voh",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Explorer",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 76,
+      "maxTier": 15,
+      "warpMin": 2200,
+      "warpMax": 3200,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "7★ Klingon Rare",
+        "Polaron Eligible",
+        "Margins Explorer"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Klingon Empire deep-frontier explorer engineered for relentless pursuit beyond the Veil.",
+      "unlockSource": "Klingon Faction Store at Shipyard Level 76.",
+      "primaryUse": "Premier Ops 76–79 Klingon Explorer—shreds G7 Interceptors, anchors Level 75–80 Polaron zones, and leads G7 Armadas.",
+      "firingPattern": "7 Heavy Klingon Disruptor & Torpedo Arrays.",
+      "abilityName": "Imperial Frontier Surge",
+      "abilityDesc": "High G7 accuracy, shield durability, and sustained combat scaling; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 75–80 Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins & Armadas).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Hugh Culber + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare Gas & Ore plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Ak'voh Hull",
+          "bonus": "Standard 7★ Rare Klingon Explorer stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for Level 75–80 Polaron & Margins loops.",
+      "scrappingRoi": "Do NOT scrap—premier Ops 76 Klingon Explorer.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "klingon_cruiser"
+    },
+    {
+      "id": "snakehead",
+      "name": "Snakehead",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Interceptor",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 76,
+      "maxTier": 15,
+      "warpMin": 2200,
+      "warpMax": 3200,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "7★ Romulan Rare",
+        "Polaron Eligible",
+        "Margins Strike Hunter"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Romulan Star Empire strike interceptor from Star Trek: Picard, built for lethal high-speed ambushes.",
+      "unlockSource": "Romulan Faction Store at Shipyard Level 76.",
+      "primaryUse": "Premier Ops 76–79 Romulan Interceptor—punches through G7 Battleships, dominates Level 75–80 Polaron zones, and excels in endgame PvP.",
+      "firingPattern": "7 Rapid-Fire Grade-7 Disruptor & Kinetic Weapons.",
+      "abilityName": "Venomous Strike",
+      "abilityDesc": "High G7 Armor Piercing and critical burst scaling; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 75–80 Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins Battleships).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Critical Damage + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare Crystal & Gas plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Snakehead Hull",
+          "bonus": "Standard 7★ Rare Romulan Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for Level 75–80 Polaron & Margins loops.",
+      "scrappingRoi": "Do NOT scrap—premier Ops 76 Romulan Interceptor.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "romulan_dart"
+    },
+    {
+      "id": "uss-stargazer",
+      "name": "U.S.S. Stargazer",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 — The Margins)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 76,
+      "maxTier": 15,
+      "warpMin": 2200,
+      "warpMax": 3200,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "7★ Federation Rare",
+        "Polaron Eligible",
+        "Picard S2 Flagship"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) Sagan-class Starfleet battleship (NCC-82893) featuring quad nacelles and Borg-adapted tactical systems.",
+      "unlockSource": "Federation Faction Store at Shipyard Level 76.",
+      "primaryUse": "Premier Ops 76–79 Federation Battleship for deep Margins hostiles, Level 75–80 Polaron Combat Zones, and G7 Solo/Group Armadas.",
+      "firingPattern": "7 Heavy Sagan-Class Phaser & Quantum Torpedo Batteries.",
+      "abilityName": "Sagan-Class Tactical Matrix",
+      "abilityDesc": "High G7 weapon output, piercing, and hull durability; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 75–80 Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G7 Margins & Armadas).",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Planetfall Scotty + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare Ore & Gas plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Sagan-Class Hull",
+          "bonus": "Standard 7★ Rare Federation Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for Level 75–80 Polaron & Margins loops.",
+      "scrappingRoi": "Do NOT scrap—high-longevity Ops 76 flagship bridging into Ops 80 Epics.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "sovereign_galaxy"
+    },
+    {
+      "id": "admonition",
+      "name": "Admonition",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 Epic — The Margins)",
+      "shipClass": "Battleship",
+      "faction": "Romulan",
+      "rarity": "Epic",
+      "opsUnlock": 80,
+      "maxTier": 18,
+      "warpMin": 2600,
+      "warpMax": 3800,
+      "verdict": "Endgame Apex",
+      "verdictType": "must",
+      "badges": [
+        "7★ Romulan Epic",
+        "Ops 80 Apex",
+        "Polaron Eligible"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) apex Romulan Star Empire dreadnought inspired by the ancient Zhat Vash warning.",
+      "unlockSource": "Romulan Faction Store at Shipyard Level 80 (Apex G7 Faction Rank).",
+      "primaryUse": "Ultimate Ops 80 Romulan Battleship—dominates Level 80 Polaron Combat Zones, Margins Armadas, and Territory Capture.",
+      "firingPattern": "7+ Apex Grade-7 Singularity Disruptor & Plasma Batteries.",
+      "abilityName": "Zhat Vash Reckoning",
+      "abilityDesc": "Massive Burning-powered G7 weapon amplification and dreadnought hull durability; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 80 Polaron Combat Zones).",
+        "specialty": "Burning Armada/PvP meta crews or Enterprise-E Picard + Data + Garrett.",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Critical Damage + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare/Epic Ore & Gas plus Sigma (Σ) resources across 18 tiers.",
+      "refits": [
+        {
+          "name": "Base Admonition Dreadnought",
+          "bonus": "Standard Ops 80 Romulan Epic Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Apex FKR flagship for Level 80 Polaron & Margins endgame loops.",
+      "scrappingRoi": "Do NOT scrap—pinnacle Grade 7 Romulan flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "romulan_warbird"
+    },
+    {
+      "id": "iks-grethor",
+      "name": "I.K.S. Gre'thor",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 Epic — The Margins)",
+      "shipClass": "Interceptor",
+      "faction": "Klingon",
+      "rarity": "Epic",
+      "opsUnlock": 80,
+      "maxTier": 18,
+      "warpMin": 2600,
+      "warpMax": 3800,
+      "verdict": "Endgame Apex",
+      "verdictType": "must",
+      "badges": [
+        "7★ Klingon Epic",
+        "Ops 80 Apex",
+        "Polaron Eligible"
+      ],
+      "origins": "Official Grade 7 (*The Margins*) apex Klingon Interceptor named after the mythological Klingon underworld of Gre'thor.",
+      "unlockSource": "Klingon Faction Store at Shipyard Level 80 (Apex G7 Faction Rank).",
+      "primaryUse": "Ultimate Ops 80 Klingon Interceptor—unmatched PvP and Level 80 Polaron burst damage against Battleships and Armadas.",
+      "firingPattern": "7+ Apex Grade-7 Disruptor & Kinetic Salvos.",
+      "abilityName": "Fury of Gre'thor",
+      "abilityDesc": "Devastating Hull Breach-powered G7 weapon escalation and Apex Barrier penetration; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 80 Polaron Combat Zones).",
+        "specialty": "Hull Breach PvP/Armada meta crews or Enterprise-E Picard + Data + Garrett.",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Planetfall Scotty + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare/Epic Crystal & Gas plus Sigma (Σ) resources across 18 tiers.",
+      "refits": [
+        {
+          "name": "Base Gre'thor Hull",
+          "bonus": "Standard Ops 80 Klingon Epic Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "Apex FKR flagship for Level 80 Polaron & Margins endgame loops.",
+      "scrappingRoi": "Do NOT scrap—pinnacle Grade 7 Klingon flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "klingon_bop"
+    },
+    {
+      "id": "uss-enterprise-m414",
+      "name": "U.S.S. Enterprise M414",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7 Epic — The Margins)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 80,
+      "maxTier": 18,
+      "warpMin": 2600,
+      "warpMax": 3800,
+      "verdict": "Endgame Apex",
+      "verdictType": "must",
+      "badges": [
+        "7★ Federation Epic",
+        "STFC-Exclusive Flagship",
+        "Polaron Eligible"
+      ],
+      "origins": "STFC-exclusive Grade 7 (*The Margins*) apex Starfleet flagship representing the pinnacle of Ops 80 Federation naval engineering.",
+      "unlockSource": "Federation Faction Store at Shipyard Level 80 (Apex G7 Faction Rank).",
+      "primaryUse": "Ultimate Ops 80 Federation Explorer—dominates Level 80 Polaron Combat Zones, Margins Armadas, Territory Capture, and top-tier PvP.",
+      "firingPattern": "7+ Apex Grade-7 Phaser & Quantum Torpedo Batteries.",
+      "abilityName": "Apex Starfleet Command",
+      "abilityDesc": "Endgame G7 Morale-driven shield & weapon amplification with maximum Isolytic/Apex scaling; fully Polaron eligible.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Level 80 Polaron Combat Zones).",
+        "specialty": "Endgame Morale / Isolytic Armada & PvP meta crews.",
+        "lowerDeck": "7 Below-Deck seats: Planetfall Uhura + Hugh Culber + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Rare/Epic Gas & Ore plus Sigma (Σ) resources across 18 tiers.",
+      "refits": [
+        {
+          "name": "Base Enterprise M414 Hull",
+          "bonus": "Standard Ops 80 Federation Epic Explorer stats."
+        }
+      ],
+      "refineryProtocols": "Apex FKR flagship for Level 80 Polaron & Margins endgame loops.",
+      "scrappingRoi": "Do NOT scrap—pinnacle Grade 7 Federation flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      },
+      "blueprint": "sovereign_galaxy"
     }
   ]
 }
