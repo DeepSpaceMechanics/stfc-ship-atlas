@@ -1,0 +1,2331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Space Mechanics — STFC 1★–7★ Web Ship Atlas</title>
+  <style>
+    :root {
+      --bg-main: #0B0F17;
+      --bg-card: #131A26;
+      --bg-card-hover: #182233;
+      --bg-input: #0E1420;
+      --border: #243044;
+      --text-primary: #E6EDF3;
+      --text-secondary: #94A3B8;
+      --accent-cyan: #56B4D3;
+      --accent-amber: #E5A952;
+      --accent-green: #5CB88A;
+      --accent-red: #D96B6B;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      padding: 20px 16px 72px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .back-link {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .back-link:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-cyan);
+    }
+
+    .badge-pill {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-green);
+      background: rgba(92, 184, 138, 0.12);
+      border: 1px solid rgba(92, 184, 138, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+
+    .brand-tag {
+      color: var(--accent-cyan);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      max-width: 760px;
+    }
+
+    .companion-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 18px;
+      padding: 14px 16px;
+      background: rgba(229, 169, 82, 0.08);
+      border: 1px solid rgba(229, 169, 82, 0.35);
+      border-radius: 10px;
+    }
+
+    .companion-text {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      max-width: 650px;
+    }
+
+    .companion-text span {
+      color: var(--accent-amber);
+      font-weight: 700;
+    }
+
+    .kofi-cta {
+      display: inline-block;
+      background: rgba(229, 169, 82, 0.18);
+      color: var(--accent-amber);
+      border: 1px solid var(--accent-amber);
+      padding: 9px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+
+    .kofi-cta:hover {
+      background: rgba(229, 169, 82, 0.28);
+    }
+
+    .filter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .filter-group {
+      margin-bottom: 14px;
+    }
+
+    .filter-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .filter-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      background: var(--bg-input);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-cyan);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-cyan);
+      color: #0B0F17;
+      border-color: var(--accent-cyan);
+      font-weight: 700;
+    }
+
+    .controls-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    input[type="text"],
+    input[type="number"],
+    select {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      padding: 9px 12px;
+      font-size: 0.94rem;
+      width: 100%;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+    }
+
+    .checkbox-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-wrap input {
+      accent-color: var(--accent-cyan);
+      width: 16px;
+      height: 16px;
+    }
+
+    .results-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    .active-summary {
+      color: var(--accent-cyan);
+      font-weight: 600;
+    }
+
+    .ship-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .ship-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .ship-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-cyan);
+      transform: translateY(-2px);
+    }
+
+    .ship-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .star-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      background: rgba(229, 169, 82, 0.12);
+      border: 1px solid rgba(229, 169, 82, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .class-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .ship-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .ship-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .ops-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+    }
+
+    .ship-meta {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    .verdict-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .v-must {
+      color: var(--accent-green);
+      background: rgba(92, 184, 138, 0.14);
+      border: 1px solid rgba(92, 184, 138, 0.4);
+    }
+
+    .v-specialty {
+      color: var(--accent-cyan);
+      background: rgba(86, 180, 211, 0.14);
+      border: 1px solid rgba(86, 180, 211, 0.4);
+    }
+
+    .v-scrap {
+      color: var(--accent-amber);
+      background: rgba(229, 169, 82, 0.14);
+      border: 1px solid rgba(229, 169, 82, 0.4);
+    }
+
+    .v-good, .v-neutral {
+      color: var(--text-secondary);
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .ship-summary {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      margin-bottom: 14px;
+      font-size: 0.82rem;
+    }
+
+    .mini-stats span {
+      display: block;
+      color: var(--text-secondary);
+      font-size: 0.74rem;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-open {
+      flex: 1;
+      background: rgba(86, 180, 211, 0.15);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(86, 180, 211, 0.45);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-open:hover {
+      background: rgba(86, 180, 211, 0.26);
+    }
+
+    .btn-compare {
+      background: var(--bg-input);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-compare.selected {
+      background: rgba(229, 169, 82, 0.18);
+      color: var(--accent-amber);
+      border-color: var(--accent-amber);
+    }
+
+    .compare-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 32px);
+      max-width: 760px;
+      background: #162032;
+      border: 1px solid var(--accent-cyan);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      z-index: 90;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    }
+
+    .compare-bar.visible {
+      display: flex;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 14, 0.84);
+      display: none;
+      justify-content: center;
+      align-items: flex-start;
+      overflow-y: auto;
+      padding: 24px 12px 48px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 860px;
+      padding: 24px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      background: var(--bg-input);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+
+    .schematic-box {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin: 16px 0;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (max-width: 600px) {
+      .schematic-box {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .detail-panel {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .detail-panel h3 {
+      font-size: 0.94rem;
+      color: var(--accent-cyan);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .detail-panel p, .detail-panel li {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    .detail-panel ul {
+      padding-left: 18px;
+    }
+
+    .slider-box {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-top: 14px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent-cyan);
+      margin: 10px 0;
+    }
+
+    .refit-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-input);
+      color: var(--accent-cyan);
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .disclaimer {
+      max-width: 780px;
+      margin: 0 auto;
+      line-height: 1.5;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a class="back-link" href="https://deepspacemechanics.github.io/">&#8592; Back to Deep Space Mechanics Hub</a>
+      <span class="badge-pill">1&#9733;&ndash;7&#9733; Fleet Atlas &bull; v1.1 Free &amp; Ad-Free</span>
+    </nav>
+
+    <header>
+      <div class="brand-tag">Deep Space Mechanics &bull; Tool #5</div>
+      <h1>STFC 1&#9733;&ndash;7&#9733; Web Ship Atlas</h1>
+      <p class="subtitle">
+        Filter Star Trek Fleet Command vessels by Star Rating (1&#9733;&ndash;7&#9733;) and Ship Class (Survey, Explorer, Battleship, Interceptor). Inspect origins, best bridge &amp; lower-deck crews, tier warp ranges, refits, refinery protocols, and scrapping ROI.
+      </p>
+
+      <div class="companion-strip">
+        <div class="companion-text">
+          <span>Want Offline Upgrade &amp; Scrapping Spreadsheets?</span> Browse every 1&#9733;&ndash;7&#9733; ship profile free right here, or grab the <strong>$5.00 G4&ndash;G7 Master Fleet &amp; Scrapping Companion Pack</strong> (Excel/Google Sheets + printable dark-mode PDF ship cards) on Ko-fi.
+        </div>
+        <a class="kofi-cta" href="https://ko-fi.com/deepspacemechanics/shop" target="_blank" rel="noopener">Get $5 Companion Pack &#8594;</a>
+      </div>
+    </header>
+
+    <section class="filter-card">
+      <div class="filter-group">
+        <span class="filter-label">1. Filter by Star Rating (Grade 1 &ndash; Grade 7)</span>
+        <div class="pill-row" id="starFilters">
+          <button class="filter-btn active" data-star="all" type="button" onclick="setStarFilter('all')">All Stars (1&#9733;&ndash;7&#9733;)</button>
+          <button class="filter-btn" data-star="1" type="button" onclick="setStarFilter('1')">1&#9733; (G1)</button>
+          <button class="filter-btn" data-star="2" type="button" onclick="setStarFilter('2')">2&#9733; (G2)</button>
+          <button class="filter-btn" data-star="3" type="button" onclick="setStarFilter('3')">3&#9733; (G3)</button>
+          <button class="filter-btn" data-star="4" type="button" onclick="setStarFilter('4')">4&#9733; (G4)</button>
+          <button class="filter-btn" data-star="5" type="button" onclick="setStarFilter('5')">5&#9733; (G5)</button>
+          <button class="filter-btn" data-star="6" type="button" onclick="setStarFilter('6')">6&#9733; (G6)</button>
+          <button class="filter-btn" data-star="7" type="button" onclick="setStarFilter('7')">7&#9733; (G7)</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">2. Filter by Ship Class</span>
+        <div class="pill-row" id="classFilters">
+          <button class="filter-btn active" data-ship-class="all" type="button" onclick="setClassFilter('all')">All Classes</button>
+          <button class="filter-btn" data-ship-class="Survey" type="button" onclick="setClassFilter('Survey')">Survey</button>
+          <button class="filter-btn" data-ship-class="Explorer" type="button" onclick="setClassFilter('Explorer')">Explorer</button>
+          <button class="filter-btn" data-ship-class="Battleship" type="button" onclick="setClassFilter('Battleship')">Battleship</button>
+          <button class="filter-btn" data-ship-class="Interceptor" type="button" onclick="setClassFilter('Interceptor')">Interceptor</button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div>
+          <label class="filter-label" for="factionSelect">Faction / Origin</label>
+          <select id="factionSelect" onchange="renderShips()">
+            <option value="all">All Factions</option>
+            <option value="Federation">Federation</option>
+            <option value="Klingon">Klingon</option>
+            <option value="Romulan">Romulan</option>
+            <option value="Neutral">Neutral / Specialty</option>
+          </select>
+        </div>
+        <div>
+          <label class="filter-label" for="opsInput">Your Ops Level (1&ndash;80)</label>
+          <input id="opsInput" type="number" min="1" max="80" value="52" oninput="renderShips()" />
+        </div>
+        <div>
+          <label class="filter-label" for="searchInput">Search Ship, Loop, or Crew</label>
+          <input id="searchInput" type="text" placeholder="e.g. Dauntless, Polaron, Scrap, Uhura..." oninput="renderShips()" />
+        </div>
+        <div style="display:flex; align-items:flex-end;">
+          <label class="checkbox-wrap" style="width:100%;">
+            <input id="buildableOnly" type="checkbox" onchange="renderShips()" />
+            <span>Buildable at My Ops</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <div id="resultsCount">Loading ships...</div>
+      <button class="filter-btn" type="button" onclick="resetFilters()">Reset All Filters</button>
+    </div>
+
+    <main id="shipGrid" class="ship-grid"></main>
+
+    <footer>
+      <div class="footer-links">
+        <a class="kofi-cta" href="https://ko-fi.com/deepspacemechanics" target="_blank" rel="noopener">Fuel the Warp Core on Ko-fi</a>
+        <a class="back-link" href="https://deepspacemechanics.github.io/">All Free STFC Tools</a>
+        <a class="back-link" href="https://www.youtube.com/@DeepSpaceMechanics" target="_blank" rel="noopener">YouTube Briefings</a>
+      </div>
+      <p class="disclaimer">
+        Disclaimer: Deep Space Mechanics is an independent, unofficial fan project and is not affiliated with, endorsed, sponsored, or specifically approved by Scopely, Inc., CBS Studios Inc., or Paramount Pictures Corporation. Star Trek&trade; Fleet Command is &copy; 2026 Scopely. TM &amp; &copy; CBS Studios Inc. &copy; 2026 Paramount Pictures Corp. STAR TREK and related marks and logos are trademarks of CBS Studios Inc. All Rights Reserved.
+      </p>
+    </footer>
+  </div>
+
+  <div id="compareBar" class="compare-bar">
+    <div id="compareBarText" style="font-size:0.9rem; font-weight:600;">Selected for comparison: 0 / 3</div>
+    <div style="display:flex; gap:8px;">
+      <button class="btn-open" type="button" onclick="openCompareModal()">Compare Side-by-Side</button>
+      <button class="btn-compare" type="button" onclick="clearCompare()">Clear</button>
+    </div>
+  </div>
+
+  <div id="shipModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" type="button" onclick="closeShipModal()">Close &#10005;</button>
+      <div id="shipModalContent"></div>
+    </div>
+  </div>
+
+  <div id="compareModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" type="button" onclick="closeCompareModal()">Close &#10005;</button>
+      <div id="compareModalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    var FALLBACK_DATA = {
+  "meta": {
+    "title": "Deep Space Mechanics — STFC 1★–7★ Web Ship Atlas",
+    "version": "1.1.0",
+    "updated": "2026-12-06",
+    "hubUrl": "https://deepspacemechanics.github.io/",
+    "companionPackUrl": "https://ko-fi.com/deepspacemechanics/shop",
+    "companionPackPrice": "$5.00",
+    "companionPackTitle": "G4–G7 Master Fleet & Scrapping Companion Pack"
+  },
+  "ships": [
+    {
+      "id": "realta",
+      "name": "Realta",
+      "stars": 1,
+      "gradeLabel": "1★ (Grade 1)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 1,
+      "maxTier": 4,
+      "warpMin": 1,
+      "warpMax": 12,
+      "verdict": "Starter Hull",
+      "verdictType": "neutral",
+      "badges": [
+        "Starter Ship",
+        "Fast Scout"
+      ],
+      "origins": "Original independent light scout vessel issued at the beginning of your Star Trek Fleet Command career.",
+      "unlockSource": "Automatically awarded during the opening Shipyard tutorial at Operations Level 1.",
+      "primaryUse": "Completing early Operations 1–10 story missions, basic hostile sweeps, and fast system scouting.",
+      "firingPattern": "2 Energy Beams (1 shot per round). Lightweight shield-focused Explorer profile.",
+      "abilityName": "Light Scout Hull",
+      "abilityDesc": "Low repair time and minimal Tritanium upkeep for early mission chains.",
+      "crews": {
+        "grinding": "Cadet Uhura (C) + Cadet McCoy + Cadet Kirk (standard early-game mitigation synergy).",
+        "specialty": "Next Gen La Forge (C) + Next Gen Crusher + Chen for early Explorer/Survey targets.",
+        "lowerDeck": "Any available high-stat officers to boost Attack, Defense, and Health."
+      },
+      "upgradeNotes": "Requires 1★ Tritanium and 1★ Explorer Parts. Cap upgrades once Phindra and Talla unlock at Ops 10–14.",
+      "refits": [
+        {
+          "name": "Standard Hull",
+          "bonus": "Base starter configuration (no refits)."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery protocol; uses standard 1★–2★ ship parts.",
+      "scrappingRoi": "Keep as a zero-cost mission runner or fast bookmark scout; minimal scrap return.",
+      "linkedTool": null
+    },
+    {
+      "id": "fortunate",
+      "name": "Fortunate",
+      "stars": 1,
+      "gradeLabel": "1★ (Grade 1)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 4,
+      "maxTier": 5,
+      "warpMin": 3,
+      "warpMax": 14,
+      "verdict": "Early Miner",
+      "verdictType": "neutral",
+      "badges": [
+        "1★ Survey",
+        "Early Mining"
+      ],
+      "origins": "Inspired by the Earth Cargo Service J-class freighter ECS Fortunate from Star Trek: Enterprise.",
+      "unlockSource": "Blueprint shards earned from Ops 4–8 main story missions and early Refinery chests.",
+      "primaryUse": "Early Parsteel, Tritanium, and Dilithium mining until the 2★ Envoy unlocks at Ops 16.",
+      "firingPattern": "1 Mining Laser + 1 Light Defense Weapon.",
+      "abilityName": "Cargo Hauler",
+      "abilityDesc": "Boosts base mining speed on 1★–2★ resource nodes compared to combat hulls.",
+      "crews": {
+        "grinding": "Helvia (C) + Dupont + Domitia for early cargo capacity and mining speed.",
+        "specialty": "T'Pring (C) + Stonn + Barot once 2★–3★ mining officers are recruited.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo survivability."
+      },
+      "upgradeNotes": "Upgrade cargo bay and warp drive to reach early 2★ nodes; avoid over-investing once Envoy is built.",
+      "refits": [
+        {
+          "name": "Standard ECS Hull",
+          "bonus": "Base freighter configuration."
+        }
+      ],
+      "refineryProtocols": "Feeds raw 2★ resources into the standard Materials Refinery.",
+      "scrappingRoi": "Safe to scrap once you own two upgraded 2★ Envoys.",
+      "linkedTool": null
+    },
+    {
+      "id": "phindra",
+      "name": "Phindra",
+      "stars": 2,
+      "gradeLabel": "2★ (Grade 2)",
+      "shipClass": "Interceptor",
+      "faction": "Neutral",
+      "rarity": "Common",
+      "opsUnlock": 10,
+      "maxTier": 6,
+      "warpMin": 8,
+      "warpMax": 18,
+      "verdict": "Early Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "2★ Interceptor",
+        "Battleship Counter"
+      ],
+      "origins": "Independent mid-rim strike interceptor designed for rapid hit-and-run patrols.",
+      "unlockSource": "Shipyard Level 10 blueprint research and early hostile chest drops.",
+      "primaryUse": "Countering 2★ Battleships and clearing Ops 10–15 mission bosses.",
+      "firingPattern": "2 Kinetic Cannons + 1 Energy Beam (high early-round burst).",
+      "abilityName": "Interceptor Strike",
+      "abilityDesc": "High dodge and kinetic burst against Battleship targets.",
+      "crews": {
+        "grinding": "Cadet Uhura (C) + Cadet McCoy + T'Laan (against Kinetic hostiles).",
+        "specialty": "Pike (C) + Moreau + T'Laan once standard bridge officers are unlocked.",
+        "lowerDeck": "Stack Attack-focused officers to amplify kinetic rounds."
+      },
+      "upgradeNotes": "Uses 2★ Common/Uncommon Interceptor Parts and 2★ Tritanium.",
+      "refits": [
+        {
+          "name": "Base Interceptor Hull",
+          "bonus": "Standard 2★ Interceptor stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap after Ops 20+ once 3★ warships replace your 2★ fleet.",
+      "linkedTool": null
+    },
+    {
+      "id": "talla",
+      "name": "Talla",
+      "stars": 2,
+      "gradeLabel": "2★ (Grade 2)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 14,
+      "maxTier": 6,
+      "warpMin": 12,
+      "warpMax": 22,
+      "verdict": "Early Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "2★ Battleship",
+        "Explorer Counter"
+      ],
+      "origins": "Heavy independent gunship built to anchor early-game combat fleets.",
+      "unlockSource": "Shipyard Level 14 research + Ops 14 mission rewards.",
+      "primaryUse": "Carrying players from Ops 14 through Ops 22 and countering Explorer hostiles.",
+      "firingPattern": "3 Heavy Energy/Kinetic Weapons with strong hull plating.",
+      "abilityName": "Heavy Hull Plating",
+      "abilityDesc": "High armor and hull health for multi-kill hostile grinding.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (for Energy hostiles) or T'Laan (for Kinetic).",
+        "specialty": "Cadet Uhura (C) + Cadet McCoy + Chen for early F2P accounts.",
+        "lowerDeck": "Defense and Health officers to extend hull longevity."
+      },
+      "upgradeNotes": "Requires 2★ Uncommon Refined Gas/Crystal/Ore at higher tiers.",
+      "refits": [
+        {
+          "name": "Base Gunship Hull",
+          "bonus": "Standard 2★ Battleship stats."
+        }
+      ],
+      "refineryProtocols": "No dedicated refinery loop.",
+      "scrappingRoi": "Scrap once your 3★ Vahklas / Kumari / Faction warships are operational.",
+      "linkedTool": null
+    },
+    {
+      "id": "envoy",
+      "name": "Envoy",
+      "stars": 2,
+      "gradeLabel": "2★ (Grade 2)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 16,
+      "maxTier": 7,
+      "warpMin": 14,
+      "warpMax": 28,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "2★ Survey",
+        "Scrapping Staple",
+        "Multi-Build"
+      ],
+      "origins": "Versatile mid-tier civilian freighter prized across neutral and faction border systems.",
+      "unlockSource": "Shipyard Level 16 research and neutral Survey hostile blueprint drops.",
+      "primaryUse": "Primary 2★ & 3★ Gas/Ore/Crystal miner from Ops 16–30, and later farmed/scrapped for 3★ Uncommon materials.",
+      "firingPattern": "1 Heavy Mining Laser + 2 Defensive Turrets.",
+      "abilityName": "Efficient Extraction",
+      "abilityDesc": "High protected cargo ratio and fast mining speed across all 2★/3★ raw materials.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or Helvia for extra Protected Cargo).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring when over-protected-cargo raiding.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo ceiling."
+      },
+      "upgradeNotes": "Build 2–3 Envoys early; maxing extras later provides steady 3★ Uncommon Refined Materials in the Scrapyard.",
+      "refits": [
+        {
+          "name": "Standard Envoy Hull",
+          "bonus": "Base freighter stats."
+        }
+      ],
+      "refineryProtocols": "Feeds 3★ Raw Gas, Ore, and Crystal into the Materials Refinery.",
+      "scrappingRoi": "High ROI: Maxed Tier 7 Envoys scrap into 3★ Uncommon Gas, Ore, and Crystal.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-mayflower",
+      "name": "U.S.S. Mayflower",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Federation",
+        "Prime Scrap Fuel",
+        "Cloaking Capable"
+      ],
+      "origins": "Kelvin-timeline Federation starship (NCC-1621) lost during the Vulcan emergency response.",
+      "unlockSource": "Federation Faction Store (Consort rank, 12,000 Federation Credits) or Away Team Store.",
+      "primaryUse": "Mid-game Interceptor hunting and—most importantly—maxing to Tier 9 to scrap for 4★ Uncommon/Rare materials at Ops 39+.",
+      "firingPattern": "3 Energy Weapons + 1 Torpedo Launcher.",
+      "abilityName": "Federation Shielding (Cloak Available)",
+      "abilityDesc": "Strong shield regeneration; supports optional Cloaking refit for PvP/armada utility.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (Energy hostiles).",
+        "specialty": "Kirk (C) + Spock + Khan for shield-regen armada support.",
+        "lowerDeck": "Hugh Culber / Lower Deck mitigation officers."
+      },
+      "upgradeNotes": "Requires 3★ Uncommon/Rare Gas & Ore. Take to Tier 9 Level 45 specifically for Scrapyard conversion.",
+      "refits": [
+        {
+          "name": "Base Federation Hull",
+          "bonus": "Standard 3★ Rare Explorer stats."
+        },
+        {
+          "name": "Mayflower Cloaking Refit",
+          "bonus": "Unlocks active Cloaking ability in combat/PvP."
+        }
+      ],
+      "refineryProtocols": "No dedicated ship refinery; converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "Essential ROI: Scrapping a maxed T9 Mayflower yields 4★ Uncommon & Rare Gas/Ore/Crystal to unlock Prime Research nodes.",
+      "linkedTool": null
+    },
+    {
+      "id": "d3-class",
+      "name": "D3 Class",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Klingon",
+        "Prime Scrap Fuel",
+        "Cloaking Capable"
+      ],
+      "origins": "Early Klingon Empire fast-attack cruiser predating the D7 battlecruiser.",
+      "unlockSource": "Klingon Faction Store (Consort rank, 12,000 Klingon Credits) or Away Team Store.",
+      "primaryUse": "Ops 26–33 Battleship hunting and Tier 9 Scrapping at Ops 39+ for 4★ Prime Research materials.",
+      "firingPattern": "2 Kinetic Cannons + 2 Disruptor Beams.",
+      "abilityName": "Klingon Aggression (Cloak Available)",
+      "abilityDesc": "High critical hit potential on opening weapon volleys.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + T'Laan (Kinetic hostiles) or Chen (Energy).",
+        "specialty": "Yuki (C) + Marcus + Khan for PvP shield stripping.",
+        "lowerDeck": "Critical Damage & Attack stat officers."
+      },
+      "upgradeNotes": "Requires 3★ Uncommon/Rare Crystal & Gas.",
+      "refits": [
+        {
+          "name": "Base Klingon Hull",
+          "bonus": "Standard 3★ Rare Interceptor stats."
+        },
+        {
+          "name": "D3 Cloaking Refit",
+          "bonus": "Unlocks active Cloaking ability."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 D3 scraps into 4★ Uncommon & Rare Crystal/Gas for Prime upgrades.",
+      "linkedTool": null
+    },
+    {
+      "id": "legionary",
+      "name": "Legionary",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Battleship",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 26,
+      "maxTier": 9,
+      "warpMin": 24,
+      "warpMax": 45,
+      "verdict": "Scrap at Ops 39+",
+      "verdictType": "scrap",
+      "badges": [
+        "3★ Romulan",
+        "Prime Scrap Fuel",
+        "Cloaking Capable"
+      ],
+      "origins": "Romulan Star Empire medium assault warship built for border enforcement.",
+      "unlockSource": "Romulan Faction Store (Consort rank, 12,000 Romulan Credits) or Away Team Store.",
+      "primaryUse": "Ops 26–33 Explorer hunting and Tier 9 Scrapping at Ops 39+ for 4★ Ore/Gas/Crystal.",
+      "firingPattern": "3 Plasma/Disruptor Weapons with balanced armor.",
+      "abilityName": "Romulan Ambush (Cloak Available)",
+      "abilityDesc": "Strong armor piercing and optional Cloak refit.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (Energy hostiles).",
+        "specialty": "Nero (C) + Vael + Liviana for Burning synergy.",
+        "lowerDeck": "Health and Defense officers."
+      },
+      "upgradeNotes": "Requires 3★ Uncommon/Rare Ore & Gas.",
+      "refits": [
+        {
+          "name": "Base Romulan Hull",
+          "bonus": "Standard 3★ Rare Battleship stats."
+        },
+        {
+          "name": "Legionary Cloaking Refit",
+          "bonus": "Unlocks active Cloaking ability."
+        }
+      ],
+      "refineryProtocols": "Converts via Scrapyard at Ops 39+.",
+      "scrappingRoi": "High ROI: Maxed T9 Legionary scraps into 4★ Uncommon & Rare Ore/Gas/Crystal.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-saladin",
+      "name": "U.S.S. Saladin",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Interceptor",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 28,
+      "maxTier": 9,
+      "warpMin": 28,
+      "warpMax": 52,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "3★ Federation",
+        "G3 King",
+        "Big Cannon Burst"
+      ],
+      "origins": "Single-nacelle Kelvin-timeline Federation destroyer (NCC-500) built around a massive spinal kinetic cannon.",
+      "unlockSource": "Federation Faction Store (Associate rank, 18,000 Federation Credits) or Away Team Store.",
+      "primaryUse": "The premier Ops 28–34 daily grinder, armada striker, and PvP hunter capable of punching far above its power.",
+      "firingPattern": "1 Massive Round-1 Kinetic Cannon + 2 Energy Beams.",
+      "abilityName": "Heavy Spinal Cannon",
+      "abilityDesc": "Fires an enormous Kinetic shot in Round 1, ending battles before hostiles fire back.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (or T'Laan against Interceptor/Kinetic targets).",
+        "specialty": "Beverly Crusher (C) + Kirk + Spock or Khan for Armadas/PvP.",
+        "lowerDeck": "Critical Damage & Attack officers to maximize Round 1 burst."
+      },
+      "upgradeNotes": "Uses 3★ Crystal & Gas. Easily carries players all the way to Ops 34 Epic ships.",
+      "refits": [
+        {
+          "name": "Base Federation Hull",
+          "bonus": "Standard 3★ Rare Interceptor stats."
+        },
+        {
+          "name": "Saladin Cloaking Refit",
+          "bonus": "Enables stealth strikes in PvP."
+        }
+      ],
+      "refineryProtocols": "No dedicated ship refinery.",
+      "scrappingRoi": "Keep until Ops 40+ or scrap once your 4★ Valdore / Enterprise-A fleet is established.",
+      "linkedTool": null
+    },
+    {
+      "id": "dvor",
+      "name": "D'Vor",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Uncommon",
+      "opsUnlock": 23,
+      "maxTier": 9,
+      "warpMin": 16,
+      "warpMax": 38,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "3★ Survey",
+        "Raw Latinum",
+        "Feesha Unlock Fuel"
+      ],
+      "origins": "Ferengi Trade Alliance commercial mining vessel engineered specifically for Raw Latinum extraction.",
+      "unlockSource": "30-Day Loyalty Chests, Ferengi Event Stores, and Cosmic Cleanup.",
+      "primaryUse": "Mining Raw Latinum (for Latinum Rush / Latinum Monday) and scrapping at Tier 6–9 to unlock the 4★ D'Vor Feesha.",
+      "firingPattern": "1 Latinum Extraction Laser + 1 Light Defense Weapon.",
+      "abilityName": "Ferengi Greed",
+      "abilityDesc": "Massively increases Raw Latinum mining speed (standard warships mine Latinum near zero).",
+      "crews": {
+        "grinding": "Arrock (C) + T'Pring + Stonn (or Joachim for Protected Cargo).",
+        "specialty": "Mavery (C) + Quark + Arrock for maximum Latinum yield.",
+        "lowerDeck": "High-health officers to protect Latinum cargo from OPC hits."
+      },
+      "upgradeNotes": "Upgraded exclusively with D'Vor Parts from the Latinum Refinery.",
+      "refits": [
+        {
+          "name": "Base Ferengi Hull",
+          "bonus": "Standard Raw Latinum mining laser."
+        }
+      ],
+      "refineryProtocols": "Raw Latinum Refinery (22h cooldown) -> Latinum Tokens + D'Vor Parts.",
+      "scrappingRoi": "Critical Unlock: Scrapping a Tier 6–9 D'Vor at Ops 35+ awards Advanced Data Cores required to build the D'Vor Feesha.",
+      "linkedTool": {
+        "name": "Concentrated Latinum Mining Planner",
+        "url": "https://deepspacemechanics.github.io/stfc-latinum-planner/"
+      }
+    },
+    {
+      "id": "uss-enterprise-g3",
+      "name": "U.S.S. Enterprise (3★)",
+      "stars": 3,
+      "gradeLabel": "3★ (Grade 3)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 34,
+      "maxTier": 9,
+      "warpMin": 40,
+      "warpMax": 75,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "3★ Federation Epic",
+        "Shield Regen",
+        "Independent Archive"
+      ],
+      "origins": "Kelvin-timeline Constitution-class flagship (NCC-1701) commanded by James T. Kirk.",
+      "unlockSource": "Federation Faction Store (Respected rank, 150 Blueprints) & Armada/Away Team Stores.",
+      "primaryUse": "The undisputed Ops 34–42 all-rounder for Armadas, Deep Space grinding, and Solo Armadas.",
+      "firingPattern": "4 Heavy Weapons (Energy Phasers + Photon Torpedoes).",
+      "abilityName": "Inspirational",
+      "abilityDesc": "Whenever the ship has Morale, restores a large percentage of Shield Health every round.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (triggers Morale/mitigation for near-zero hull damage).",
+        "specialty": "Kirk (C) + Spock + Khan (or 5 of 11) for Solo & Group Armadas.",
+        "lowerDeck": "Hugh Culber / Lower Deck damage & mitigation officers."
+      },
+      "upgradeNotes": "Requires 3★ Rare & Epic Gas/Ore. Holds up deep into G4 space.",
+      "refits": [
+        {
+          "name": "Base Constitution Hull",
+          "bonus": "Standard 3★ Epic Explorer stats."
+        },
+        {
+          "name": "Enterprise Cloaking Refit",
+          "bonus": "Unlocks active Cloaking."
+        },
+        {
+          "name": "Retro / Mirror Refits",
+          "bonus": "Boosts Shield Health & Officer Stats."
+        }
+      ],
+      "refineryProtocols": "Independent Archive Pillar available for permanent account-wide Federation & shield buffs.",
+      "scrappingRoi": "Do NOT scrap—keep permanently for Independent Archive mastery and mid-tier event loops.",
+      "linkedTool": null
+    },
+    {
+      "id": "dvor-feesha",
+      "name": "D'Vor Feesha",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Survey",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 35,
+      "maxTier": 12,
+      "warpMin": 38,
+      "warpMax": 320,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "4★ Survey",
+        "Concentrated Latinum",
+        "Independent Archive"
+      ],
+      "origins": "Upgraded Ferengi commerce vessel retrofitted to harvest high-density Concentrated Latinum.",
+      "unlockSource": "Scrap a Tier 6–9 original D'Vor at Ops 35+ for Advanced Data Cores, then refine blueprints.",
+      "primaryUse": "Mining Concentrated Latinum across 25 systems (up to Tarna at Warp 320) for 22h Latinum & Ship Part pulls.",
+      "firingPattern": "1 Concentrated Latinum Extractor + 2 Defensive Weapons.",
+      "abilityName": "Maximized Profit",
+      "abilityDesc": "Extracts Concentrated Latinum; unlocks Independent Archive mastery buffs at max tier.",
+      "crews": {
+        "grinding": "Arrock (C) + Mavery + Quark (maximum Concentrated Latinum mining speed).",
+        "specialty": "Joaquin (C) + T'Pring + Dupont (Protected Cargo focus—avoid Fess who reduces Protected Cargo).",
+        "lowerDeck": "High-health officers to expand Protected Cargo cap."
+      },
+      "upgradeNotes": "Upgraded via Feesha Parts from the 22-hour Concentrated Latinum Refinery.",
+      "refits": [
+        {
+          "name": "Base Feesha Hull",
+          "bonus": "Standard Concentrated Latinum mining rate."
+        },
+        {
+          "name": "Salvager Refit (120 Shards)",
+          "bonus": "Increases Feesha Parts from Latinum pulls & unlocks other ship parts."
+        },
+        {
+          "name": "Glas Refit (120 Shards)",
+          "bonus": "Adds +200,000% base Raw Latinum mining speed + extra refinery option."
+        }
+      ],
+      "refineryProtocols": "22-Hour Concentrated Latinum Refinery -> Latinum Tokens, Feesha Parts & Faction Ship Parts.",
+      "scrappingRoi": "Do NOT scrap—essential permanent economy engine and Independent Archive pillar.",
+      "linkedTool": {
+        "name": "Concentrated Latinum Mining Planner",
+        "url": "https://deepspacemechanics.github.io/stfc-latinum-planner/"
+      }
+    },
+    {
+      "id": "uss-defiant",
+      "name": "U.S.S. Defiant",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 35,
+      "maxTier": 12,
+      "warpMin": 40,
+      "warpMax": 260,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "4★ Battleship",
+        "Dominion Solo Armadas",
+        "Armada Buff"
+      ],
+      "origins": "Starfleet's compact escort warship (NX-74205) designed to counter the Borg and fight in the Dominion War.",
+      "unlockSource": "Bajoran Faction Store (Ops 35+) and Seasonal Event Stores.",
+      "primaryUse": "Defeating Dominion Solo Armadas, boosting alliance Armada damage, and accelerating Bajoran Faction progression.",
+      "firingPattern": "4 Rapid-Fire Pulse Phaser Cannons + Quantum Torpedoes.",
+      "abilityName": "Escort Dominance & Fleet Support",
+      "abilityDesc": "Amplifies damage against Dominion targets and provides active fleet buff support for allied ships.",
+      "crews": {
+        "grinding": "Sisko (C) + Miles O'Brien + Bashir (Dominion Solo Armada meta).",
+        "specialty": "Janeway (C) + Doc + Torres or 5 of 11 for multi-armada loot.",
+        "lowerDeck": "Lower Deck Isolytic & Crit Damage officers."
+      },
+      "upgradeNotes": "Upgraded using Defiant Parts from the Bajoran Favor / Dominion Solo Armada Refinery.",
+      "refits": [
+        {
+          "name": "Base Escort Hull",
+          "bonus": "Standard Defiant Dominion bonuses."
+        },
+        {
+          "name": "Defiant Cloaking Refit",
+          "bonus": "Grants iconic Romulan-supplied cloaking device."
+        }
+      ],
+      "refineryProtocols": "Bajoran / Dominion Solo Armada Refinery -> Defiant Parts, Favors, and Research credits.",
+      "scrappingRoi": "Do NOT scrap—required for Bajoran favors and Solo Armada efficiency.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-voyager",
+      "name": "U.S.S. Voyager",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Explorer",
+      "faction": "Neutral",
+      "rarity": "Rare",
+      "opsUnlock": 34,
+      "maxTier": 12,
+      "warpMin": 45,
+      "warpMax": 340,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "4★ Explorer",
+        "Delta Quadrant",
+        "Long-Range Scout"
+      ],
+      "origins": "Intrepid-class starship (NCC-74656) stranded 70,000 light-years away in the Delta Quadrant.",
+      "unlockSource": "Voyager Refinery (Hirogen Relics / Bio-Neural Gel Packs) at Ops 34+ and Event Stores.",
+      "primaryUse": "Farming Hirogen & Species 8472 Anomalies, long-range deep-space summoning/scanning, and Delta Quadrant favors.",
+      "firingPattern": "4 Adaptive Energy/Torpedo Weapons.",
+      "abilityName": "Long-Range Sensors & Bio-Neural Shielding",
+      "abilityDesc": "Bonus loot/damage vs. Delta Quadrant hostiles and extended warp jump capabilities.",
+      "crews": {
+        "grinding": "Janeway (C) + Doc + Tuvok (or Torres) for Species 8472 & Hirogen hostiles.",
+        "specialty": "5 of 11 (C) + Janeway + Torres for maximum anomaly loot.",
+        "lowerDeck": "Neelix / Lower Deck loot and shield officers."
+      },
+      "upgradeNotes": "Requires Voyager Parts & Bio-Neural Gel Packs from the Voyager Refinery.",
+      "refits": [
+        {
+          "name": "Base Intrepid Hull",
+          "bonus": "Standard Delta Quadrant capabilities."
+        },
+        {
+          "name": "Ablative Armor Refit",
+          "bonus": "Boosts hull durability and Delta loot payouts."
+        }
+      ],
+      "refineryProtocols": "Voyager Refinery -> Voyager Parts, Officer Shards (Janeway/Doc/Torres), and Artifact pieces.",
+      "scrappingRoi": "Do NOT scrap—permanent Delta Quadrant & deep-space utility ship.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-kelvin",
+      "name": "U.S.S. Kelvin",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Uncommon",
+      "opsUnlock": 42,
+      "maxTier": 12,
+      "warpMin": 75,
+      "warpMax": 165,
+      "verdict": "Early G4 Workhorse",
+      "verdictType": "good",
+      "badges": [
+        "4★ Federation",
+        "Polaron Eligible",
+        "Ops 42+ Entry"
+      ],
+      "origins": "Kelvin-timeline Federation survey/combat cruiser (NCC-0514) commanded by Richard Robau and George Kirk.",
+      "unlockSource": "Federation Faction Store at Ops 42+ (Celebrated rank).",
+      "primaryUse": "First true 4★ Federation combat ship for Ops 42–49 progression and eligible for early Polaron space at Ops 50+.",
+      "firingPattern": "4 Heavy Weapons with strong shield/hull balance.",
+      "abilityName": "Tactical Resilience",
+      "abilityDesc": "Reliable G4 Battleship workhorse; eligible FKR hull for Polaron hostiles.",
+      "crews": {
+        "grinding": "Pike (C) + Moreau + Chen (or SNW Pike / Spock / Ortegas).",
+        "specialty": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (when entering Ops 50 Polaron space).",
+        "lowerDeck": "Planetfall Uhura (below deck for +500% Polaron Ions) or Hugh Culber."
+      },
+      "upgradeNotes": "Uses 4★ Uncommon Ore & Gas; avoid over-investing past Tier 8–9 if saving 4★ Rare/Epic for Ops 46/50 ships.",
+      "refits": [
+        {
+          "name": "Base Kelvin Hull",
+          "bonus": "Standard 4★ Uncommon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Uses standard 4★ Materials Refinery; eligible for Polaron Combat Zones at Ops 50+.",
+      "scrappingRoi": "Scrap at Ops 53+ once your G5 FKR fleet replaces G4 Uncommon ships.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "valdore",
+      "name": "Valdore",
+      "stars": 4,
+      "gradeLabel": "4★ (Grade 4)",
+      "shipClass": "Interceptor",
+      "faction": "Romulan",
+      "rarity": "Rare",
+      "opsUnlock": 46,
+      "maxTier": 12,
+      "warpMin": 95,
+      "warpMax": 215,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "4★ Romulan Rare",
+        "Polaron Eligible",
+        "Crit Monster"
+      ],
+      "origins": "Norexan-class Romulan warbird commanded by Commander Donatra during the Shinzon crisis.",
+      "unlockSource": "Romulan Faction Store at Ops 46+ (Gladiator / Admiral rank).",
+      "primaryUse": "Arguably the strongest G4 Rare ship—melts Battleship hostiles, dominates Armadas, and serves as a great early Polaron hull.",
+      "firingPattern": "5 Rapid-Fire Disruptor & Plasma Weapons.",
+      "abilityName": "Critical Overdrive",
+      "abilityDesc": "Massive critical hit chance and critical damage scaling in combat.",
+      "crews": {
+        "grinding": "SNW Pike (C) + SNW Ortegas + SNW Una (or classic Pike/Moreau/T'Laan).",
+        "specialty": "Planetfall Kirk (C) + Planetfall Uhura + Planetfall Scotty (Polaron space).",
+        "lowerDeck": "Critical Damage & Isolytic Damage officers."
+      },
+      "upgradeNotes": "Uses 4★ Rare Crystal & Gas; easily carries players to Ops 50–53.",
+      "refits": [
+        {
+          "name": "Base Norexan Hull",
+          "bonus": "Standard 4★ Rare Interceptor stats."
+        },
+        {
+          "name": "Valdore Cloaking Refit",
+          "bonus": "Adds active stealth ambush capability."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Polaron Combat Zones at Ops 50+.",
+      "scrappingRoi": "Keep until G5/G6 ships are firmly established, then scrap for 5★ materials.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "nx-01-a-dauntless",
+      "name": "NX-01-A Dauntless",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Interceptor",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 45,
+      "maxTier": 15,
+      "warpMin": 100,
+      "warpMax": 1700,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "5★ Interceptor",
+        "Seek & Destroy Auto-Hunt",
+        "Aggregation Loop"
+      ],
+      "origins": "Experimental Quantum Slipstream interceptor featured in Star Trek: Voyager and Star Trek: Prodigy.",
+      "unlockSource": "Aggregation Refinery (Recon Locus Level 1 at Ops 45+) and Seasonal Event Stores.",
+      "primaryUse": "Automated non-Armada hostile grinding via Seek & Destroy (100 System Scans/activation) and farming Reclaimed Loot in Aggregation systems.",
+      "firingPattern": "5 High-Speed Slipstream Weapons.",
+      "abilityName": "Seek & Destroy + Aggregation Plunder (+200%)",
+      "abilityDesc": "Auto-targets and chains non-Armada hostiles while boosting Reclaimed Loot, Critical Damage, and Apex Barrier.",
+      "crews": {
+        "grinding": "Enterprise-E Picard (C) + Rachel Garrett + 5 of 11 (maximum Reclaimed Loot).",
+        "specialty": "Annorax (C) + Seska + Suder (maximum hostile chest drops during Seek & Destroy).",
+        "lowerDeck": "Isolytic Cascade & Lower Deck loot/mitigation officers."
+      },
+      "upgradeNotes": "Upgraded with Dauntless Parts from the Aggregation Refinery; pair with Recon Locus upgrades at Ops 45/51/61/67.",
+      "refits": [
+        {
+          "name": "Base Slipstream Hull",
+          "bonus": "Standard Seek & Destroy & Aggregation Plunder."
+        },
+        {
+          "name": "Dauntless Jump Drive Research",
+          "bonus": "Unlocks instant system jumping across deep space."
+        }
+      ],
+      "refineryProtocols": "Aggregation Refinery -> Dauntless Parts, Forbidden/Prototype Tech catalysts, and Smuggled Studies.",
+      "scrappingRoi": "Do NOT scrap—premier daily-goals auto-grinder and Aggregation economy ship.",
+      "linkedTool": {
+        "name": "Aggregation & Dauntless Planner",
+        "url": "https://deepspacemechanics.github.io/stfc-aggregation-planner/"
+      }
+    },
+    {
+      "id": "uss-enterprise-a",
+      "name": "U.S.S. Enterprise-A",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 50,
+      "maxTier": 15,
+      "warpMin": 140,
+      "warpMax": 620,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "5★ Federation Epic",
+        "Polaron Eligible",
+        "G5 Flagship"
+      ],
+      "origins": "Refit Constitution-class flagship (NCC-1701-A) launched at the conclusion of Star Trek IV: The Voyage Home.",
+      "unlockSource": "Federation Faction Store at Ops 50+ (Hero / Legend rank) and Endgame Event Stores.",
+      "primaryUse": "Primary G5 combat flagship for Polaron hostiles, War Strongholds, Solo Armadas, and deep-space PvE/PvP.",
+      "firingPattern": "6 Heavy Phaser & Torpedo Weapons.",
+      "abilityName": "Starfleet Legacy",
+      "abilityDesc": "Massive shield/hull scaling and multi-round weapon output; fully eligible for Polaron Combat Zones.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron & War Strongholds).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (standard G5 hostiles).",
+        "lowerDeck": "Planetfall Uhura (+500% Polaron Ions) + Hugh Culber + Lower Deck Isolytic officers."
+      },
+      "upgradeNotes": "Requires 5★ Rare & Epic Gas/Ore; easily carries players into Ops 60+.",
+      "refits": [
+        {
+          "name": "Base Refit Constitution Hull",
+          "bonus": "Standard 5★ Epic Explorer stats."
+        },
+        {
+          "name": "Enterprise-A Combat / Cloak Refits",
+          "bonus": "Adds active Cloaking and bonus Isolytic/Shield stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for Outbreak / Polaron Ion farming and War Strongholds.",
+      "scrappingRoi": "Do NOT scrap—long-term G5/G6 staple.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "korinar",
+      "name": "Korinar",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Battleship",
+      "faction": "Klingon",
+      "rarity": "Uncommon",
+      "opsUnlock": 53,
+      "maxTier": 15,
+      "warpMin": 165,
+      "warpMax": 520,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "5★ Klingon",
+        "Polaron Eligible",
+        "G5 F2P Staple"
+      ],
+      "origins": "Heavy Klingon Defense Force siege battleship built for sustained frontline engagements.",
+      "unlockSource": "Klingon Faction Store at Ops 53+ (Champion rank).",
+      "primaryUse": "High-efficiency F2P G5 Battleship for Polaron Combat Zones, Explorer hunting, and Solo Armadas.",
+      "firingPattern": "5 Heavy Disruptor & Torpedo Weapons.",
+      "abilityName": "Klingon Siege Armor",
+      "abilityDesc": "High hull health and armor mitigation; fully eligible for Polaron space.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Scotty (Polaron space).",
+        "specialty": "SNW Pike (C) + SNW Spock + SNW Uhura (standard G5 Explorers).",
+        "lowerDeck": "Planetfall Uhura (below deck) + Isolytic Damage officers."
+      },
+      "upgradeNotes": "Uses 5★ Uncommon Ore & Gas—much more affordable to tier up than 5★ Epics.",
+      "refits": [
+        {
+          "name": "Base Klingon Hull",
+          "bonus": "Standard 5★ Uncommon Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR hull for Polaron Ion & Overheating Beam Amplifier farming.",
+      "scrappingRoi": "Keep until G6 ships replace your G5 uncommon lineup.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "stars": 5,
+      "gradeLabel": "5★ (Grade 5)",
+      "shipClass": "Survey",
+      "faction": "Federation",
+      "rarity": "Rare",
+      "opsUnlock": 51,
+      "maxTier": 15,
+      "warpMin": 150,
+      "warpMax": 600,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "5★ Federation Survey",
+        "G5 Deep-Space Miner",
+        "High Protected Cargo"
+      ],
+      "origins": "Starfleet deep-space planetary research and resource extraction vessel.",
+      "unlockSource": "Federation Faction Store at Ops 51+.",
+      "primaryUse": "High-speed 5★ Raw Gas, Ore, and Crystal mining in deep G5 systems without constant cargo trips.",
+      "firingPattern": "2 Heavy Mining Lasers + 2 Defense Phasers.",
+      "abilityName": "Deep-Space Extraction",
+      "abilityDesc": "High 5★ mining rate and expanded Protected Cargo for overnight/workday mining.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or specialized 5★ Gas/Ore/Crystal miners).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo threshold."
+      },
+      "upgradeNotes": "Focus on Mining Lasers, Cargo Bay, and Warp Engines first.",
+      "refits": [
+        {
+          "name": "Base Survey Hull",
+          "bonus": "Standard 5★ Federation Survey stats."
+        }
+      ],
+      "refineryProtocols": "Feeds 5★ Raw Gas, Ore, and Crystal into the Materials Refinery.",
+      "scrappingRoi": "Keep permanently as a dedicated G5/G6 mining workhorse.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-vengeance",
+      "name": "U.S.S. Vengeance",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 50,
+      "maxTier": 15,
+      "warpMin": 200,
+      "warpMax": 1200,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "6★ Epic Battleship",
+        "Polaron Eligible",
+        "Dreadnought"
+      ],
+      "origins": "Section 31 Dreadnought-class warship (NX-V) engineered by Khan Noonien Singh and Admiral Marcus.",
+      "unlockSource": "Outbreak / Section 31 Endgame Event Stores & Specialty Blueprint Refineries (Ops 50+).",
+      "primaryUse": "The ONLY non-FKR ship cleared to survive Polaron space—dominates Polaron Combat Zones, War Strongholds, and G6 PvE/PvP.",
+      "firingPattern": "6 Heavy Dreadnought Phasers & Advanced Drone Torpedoes.",
+      "abilityName": "Dreadnought Supremacy (Polaron Cleared)",
+      "abilityDesc": "Bypassed from Polaron instant-destruction rules; scales massive Infusion & Isolytic damage.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron Combat Zones).",
+        "specialty": "Enterprise-E Picard (C) + Rachel Garrett + Enterprise-E Data (endgame hostiles).",
+        "lowerDeck": "Planetfall Uhura + Planetfall Scotty + Isolytic Cascade officers."
+      },
+      "upgradeNotes": "Requires 6★ / Specialty Dreadnought Parts; top priority for Ops 50+ Polaron players.",
+      "refits": [
+        {
+          "name": "Base Section 31 Hull",
+          "bonus": "Standard Dreadnought Polaron-eligible configuration."
+        },
+        {
+          "name": "Vengeance Cloaking / Tactical Refits",
+          "bonus": "Unlocks active Cloaking and bonus Infusion Capacitors."
+        }
+      ],
+      "refineryProtocols": "Outbreak Refinery -> Polaron Modulator upgrades, Planetfall officer shards, and Polaron Ions.",
+      "scrappingRoi": "Do NOT scrap—premier multi-arc flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "gorn-eviscerator",
+      "name": "Gorn Eviscerator",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Battleship",
+      "faction": "Neutral",
+      "rarity": "Epic",
+      "opsUnlock": 56,
+      "maxTier": 15,
+      "warpMin": 240,
+      "warpMax": 1100,
+      "verdict": "Specialty Loop Essential",
+      "verdictType": "specialty",
+      "badges": [
+        "6★ Battleship",
+        "Gorn Space & Isolytic",
+        "Rift Summon"
+      ],
+      "origins": "Heavy Gorn Hegemony assault cruiser outfitted with spatial rift generators and caustic plasma weaponry.",
+      "unlockSource": "Gorn Refinery & Endgame Event Stores (Ops 56+).",
+      "primaryUse": "Opening spatial rifts for alliance-mates, farming Gorn hostiles, and accelerating Isolytic & Chaos Tech progression.",
+      "firingPattern": "5 Caustic Plasma & Isolytic Weapons.",
+      "abilityName": "Spatial Rift & Isolytic Tear",
+      "abilityDesc": "Opens accessible rifts in deep space and deals heavy Isolytic Cascade damage.",
+      "crews": {
+        "grinding": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett.",
+        "specialty": "Isolytic Cascade / Chaos Tech synergy crews for Gorn rift bosses.",
+        "lowerDeck": "Hugh Culber + Lower Deck Isolytic & Apex Barrier officers."
+      },
+      "upgradeNotes": "Upgraded via Gorn Parts from the Gorn Refinery.",
+      "refits": [
+        {
+          "name": "Base Hegemony Hull",
+          "bonus": "Standard Gorn spatial rift and caustic loot bonuses."
+        }
+      ],
+      "refineryProtocols": "Gorn Refinery -> Gorn Parts, Chaos Tech materials, and Isolytic Artifact shards.",
+      "scrappingRoi": "Do NOT scrap—key endgame utility and alliance rift enabler.",
+      "linkedTool": null
+    },
+    {
+      "id": "uss-enterprise-d",
+      "name": "U.S.S. Enterprise-D",
+      "stars": 6,
+      "gradeLabel": "6★ (Grade 6)",
+      "shipClass": "Explorer",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 60,
+      "maxTier": 15,
+      "warpMin": 300,
+      "warpMax": 1350,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "6★ Federation Epic",
+        "Polaron Eligible",
+        "Sigma (Σ) Era"
+      ],
+      "origins": "Galaxy-class Federation flagship (NCC-1701-D) commanded by Captain Jean-Luc Picard.",
+      "unlockSource": "Federation Faction Store at Ops 60+ (Legend / Paragon rank).",
+      "primaryUse": "Dominates G6 FKR space, G6–G7 Polaron Combat Zones, Solo Armadas, and Territory Capture.",
+      "firingPattern": "6 Heavy Type-X Phaser Arrays & Photon Torpedo Spreads.",
+      "abilityName": "Galaxy-Class Command",
+      "abilityDesc": "Massive shield capacity, officer stat amplification, and full Polaron Combat Zone eligibility.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (Polaron space).",
+        "specialty": "Enterprise-E Picard (C) + Enterprise-E Data + Rachel Garrett (G6/G7 grinding).",
+        "lowerDeck": "Planetfall Uhura + Hugh Culber + Lower Deck Apex Barrier officers."
+      },
+      "upgradeNotes": "Requires 6★ Rare/Epic Gas & Ore plus Sigma (Σ) resources.",
+      "refits": [
+        {
+          "name": "Base Galaxy-Class Hull",
+          "bonus": "Standard 6★ Epic Explorer stats."
+        },
+        {
+          "name": "All Good Things Dreadnought Refit",
+          "bonus": "Enhances firepower, shield health, and officer stats."
+        }
+      ],
+      "refineryProtocols": "Eligible FKR flagship for high-level Polaron & Sigma loops.",
+      "scrappingRoi": "Do NOT scrap—cornerstone G6/G7 Federation flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "uss-sovereign",
+      "name": "U.S.S. Sovereign",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7)",
+      "shipClass": "Battleship",
+      "faction": "Federation",
+      "rarity": "Epic",
+      "opsUnlock": 66,
+      "maxTier": 15,
+      "warpMin": 650,
+      "warpMax": 2200,
+      "verdict": "Endgame Powerhouse",
+      "verdictType": "must",
+      "badges": [
+        "7★ Federation Epic",
+        "G7 Veil Access",
+        "Polaron Eligible"
+      ],
+      "origins": "Sovereign-class Starfleet heavy battleship engineered to confront the Borg and Dominion threats.",
+      "unlockSource": "Federation Faction Store at Ops 66+ (G7 Faction tier).",
+      "primaryUse": "Penetrating G7 Veil space, clearing Level 66–80 Polaron Combat Zones, and leading G7 Solo/Group Armadas.",
+      "firingPattern": "7 Heavy Quantum Torpedo & Type-XII Phaser Batteries.",
+      "abilityName": "Sovereign Vanguard",
+      "abilityDesc": "Endgame G7 hull plating, Apex Barrier penetration, and full Polaron Combat Zone eligibility.",
+      "crews": {
+        "grinding": "Planetfall Uhura (C) + Planetfall Kirk + Planetfall Ortegas (G7 Polaron hostiles).",
+        "specialty": "Enterprise-E Picard (C) + Rachel Garrett + Enterprise-E Data (G7 Veil hostiles).",
+        "lowerDeck": "Planetfall Uhura + Planetfall Scotty + G7 Apex/Isolytic officers."
+      },
+      "upgradeNotes": "Requires 7★ Refined Materials, 7★ Ship Parts, and Sigma (Σ) Parsteel/Tritanium/Dilithium.",
+      "refits": [
+        {
+          "name": "Base Sovereign Hull",
+          "bonus": "Standard 7★ Epic Battleship stats."
+        }
+      ],
+      "refineryProtocols": "Uses 7★ Faction & Polaron Refinery protocols.",
+      "scrappingRoi": "Do NOT scrap—top-tier Grade 7 flagship.",
+      "linkedTool": {
+        "name": "Polaron & Infusion Calculator",
+        "url": "https://deepspacemechanics.github.io/stfc-polaron-calculator/"
+      }
+    },
+    {
+      "id": "g7-heavy-survey",
+      "name": "K'Vort Heavy Survey (G7)",
+      "stars": 7,
+      "gradeLabel": "7★ (Grade 7)",
+      "shipClass": "Survey",
+      "faction": "Klingon",
+      "rarity": "Rare",
+      "opsUnlock": 66,
+      "maxTier": 15,
+      "warpMin": 620,
+      "warpMax": 2100,
+      "verdict": "Must-Build Workhorse",
+      "verdictType": "must",
+      "badges": [
+        "7★ Klingon Survey",
+        "7★ Node Miner",
+        "Sigma Cargo"
+      ],
+      "origins": "Heavy Klingon Empire deep-core industrial harvester built for Grade 7 resource extraction.",
+      "unlockSource": "Klingon Faction Store at Ops 66+.",
+      "primaryUse": "Harvesting 7★ Raw Gas, Ore, and Crystal nodes in deep G7 systems to sustain Grade 7 ship and research costs.",
+      "firingPattern": "3 Heavy Industrial Mining Lasers + 2 Defense Disruptors.",
+      "abilityName": "Imperial Deep-Core Extraction",
+      "abilityDesc": "High 7★ mining speed and massive Protected Cargo threshold for deep-space nodes.",
+      "crews": {
+        "grinding": "T'Pring (C) + Stonn + Barot (or G7 specialized mining officers).",
+        "specialty": "Joaquin (C) + Dupont + T'Pring for maximum Protected Cargo.",
+        "lowerDeck": "High-health officers to maximize Protected Cargo cap."
+      },
+      "upgradeNotes": "Prioritize Mining Lasers, Cargo Hold, and Warp Core using 7★ Survey Parts.",
+      "refits": [
+        {
+          "name": "Base 7★ Survey Hull",
+          "bonus": "Standard Grade 7 mining configuration."
+        }
+      ],
+      "refineryProtocols": "Feeds 7★ Raw Gas, Ore, and Crystal into the Grade 7 Materials Refinery.",
+      "scrappingRoi": "Do NOT scrap—essential for sustaining Grade 7 economy.",
+      "linkedTool": null
+    }
+  ]
+};
+
+    var allShips = FALLBACK_DATA.ships;
+    var activeStar = "all";
+    var activeClass = "all";
+    var compareIds = [];
+    var currentModalShip = null;
+
+    function setStarFilter(starVal) {
+      activeStar = String(starVal);
+      var buttons = document.querySelectorAll("#starFilters .filter-btn");
+      for (var i = 0; i < buttons.length; i++) {
+        var isMatch = buttons[i].getAttribute("data-star") === activeStar;
+        if (isMatch) {
+          buttons[i].classList.add("active");
+        } else {
+          buttons[i].classList.remove("active");
+        }
+      }
+      renderShips();
+    }
+
+    function setClassFilter(classVal) {
+      activeClass = String(classVal);
+      var buttons = document.querySelectorAll("#classFilters .filter-btn");
+      for (var i = 0; i < buttons.length; i++) {
+        var isMatch = buttons[i].getAttribute("data-ship-class") === activeClass;
+        if (isMatch) {
+          buttons[i].classList.add("active");
+        } else {
+          buttons[i].classList.remove("active");
+        }
+      }
+      renderShips();
+    }
+
+    function resetFilters() {
+      document.getElementById("factionSelect").value = "all";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("buildableOnly").checked = false;
+      activeStar = "all";
+      activeClass = "all";
+      setStarFilter("all");
+      setClassFilter("all");
+    }
+
+    function loadShipsData() {
+      renderShips();
+      handleHashOpen();
+      if (window.fetch) {
+        fetch("./ships.json", { cache: "no-store" })
+          .then(function (res) {
+            return res.ok ? res.json() : null;
+          })
+          .then(function (parsed) {
+            if (parsed && Array.isArray(parsed.ships) && parsed.ships.length > 0) {
+              allShips = parsed.ships;
+              renderShips();
+            }
+          })
+          .catch(function () {
+            // Keep FALLBACK_DATA if offline or local file
+          });
+      }
+    }
+
+    function getVerdictClass(type) {
+      if (type === "must") return "v-must";
+      if (type === "specialty") return "v-specialty";
+      if (type === "scrap") return "v-scrap";
+      return "v-good";
+    }
+
+    function getFactionColor(faction) {
+      if (faction === "Federation") return "#56B4D3";
+      if (faction === "Klingon") return "#D96B6B";
+      if (faction === "Romulan") return "#5CB88A";
+      return "#E5A952";
+    }
+
+    function renderShipSvg(ship, isRefit) {
+      var color = isRefit ? "#E5A952" : getFactionColor(ship.faction);
+      var cls = ship.shipClass;
+      if (cls === "Survey") {
+        return '<svg width="160" height="96" viewBox="0 0 160 96" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+          '<rect x="10" y="10" width="140" height="76" rx="8" stroke="' + color + '" stroke-opacity="0.35" fill="#0B0F17"/>' +
+          '<rect x="34" y="34" width="66" height="28" rx="6" stroke="' + color + '" stroke-width="2"/>' +
+          '<polygon points="100,38 132,48 100,58" stroke="' + color + '" stroke-width="2" fill="' + color + '" fill-opacity="0.16"/>' +
+          '<rect x="22" y="24" width="38" height="7" rx="3" stroke="' + color + '" stroke-width="1.5"/>' +
+          '<rect x="22" y="65" width="38" height="7" rx="3" stroke="' + color + '" stroke-width="1.5"/>' +
+          '</svg>';
+      }
+      if (cls === "Explorer") {
+        return '<svg width="160" height="96" viewBox="0 0 160 96" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+          '<rect x="10" y="10" width="140" height="76" rx="8" stroke="' + color + '" stroke-opacity="0.35" fill="#0B0F17"/>' +
+          '<circle cx="104" cy="48" r="22" stroke="' + color + '" stroke-width="2" fill="' + color + '" fill-opacity="0.14"/>' +
+          '<rect x="44" y="43" width="42" height="10" rx="4" stroke="' + color + '" stroke-width="2"/>' +
+          '<rect x="24" y="24" width="48" height="7" rx="3.5" stroke="' + color + '" stroke-width="1.8"/>' +
+          '<rect x="24" y="65" width="48" height="7" rx="3.5" stroke="' + color + '" stroke-width="1.8"/>' +
+          '</svg>';
+      }
+      if (cls === "Battleship") {
+        return '<svg width="160" height="96" viewBox="0 0 160 96" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+          '<rect x="10" y="10" width="140" height="76" rx="8" stroke="' + color + '" stroke-opacity="0.35" fill="#0B0F17"/>' +
+          '<polygon points="28,32 98,26 134,48 98,70 28,64 42,48" stroke="' + color + '" stroke-width="2" fill="' + color + '" fill-opacity="0.16"/>' +
+          '<line x1="56" y1="48" x2="124" y2="48" stroke="' + color + '" stroke-width="2"/>' +
+          '</svg>';
+      }
+      return '<svg width="160" height="96" viewBox="0 0 160 96" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+        '<rect x="10" y="10" width="140" height="76" rx="8" stroke="' + color + '" stroke-opacity="0.35" fill="#0B0F17"/>' +
+        '<polygon points="26,24 136,48 26,72 52,48" stroke="' + color + '" stroke-width="2" fill="' + color + '" fill-opacity="0.18"/>' +
+        '<line x1="52" y1="48" x2="136" y2="48" stroke="' + color + '" stroke-width="1.8"/>' +
+        '</svg>';
+    }
+
+    function renderShips() {
+      var faction = document.getElementById("factionSelect").value;
+      var ops = Math.min(80, Math.max(1, parseInt(document.getElementById("opsInput").value, 10) || 52));
+      var buildableOnly = document.getElementById("buildableOnly").checked;
+      var query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      var filtered = allShips.filter(function (s) {
+        if (activeStar !== "all" && String(s.stars) !== activeStar) return false;
+        if (activeClass !== "all" && s.shipClass !== activeClass) return false;
+        if (faction !== "all" && s.faction !== faction) return false;
+        if (buildableOnly && s.opsUnlock > ops) return false;
+        if (query) {
+          var hay = [
+            s.name, s.gradeLabel, s.shipClass, s.faction, s.rarity,
+            s.verdict, s.primaryUse, s.origins, s.scrappingRoi,
+            s.crews.grinding, s.crews.specialty, s.crews.lowerDeck,
+            (s.badges || []).join(" ")
+          ].join(" ").toLowerCase();
+          if (hay.indexOf(query) === -1) return false;
+        }
+        return true;
+      });
+
+      var starLabel = activeStar === "all" ? "All Stars" : activeStar + "&#9733; Ships";
+      var classLabel = activeClass === "all" ? "All Classes" : activeClass + "s";
+      document.getElementById("resultsCount").innerHTML =
+        'Showing <strong>' + filtered.length + ' of ' + allShips.length + '</strong> ships &bull; <span class="active-summary">' +
+        starLabel + ' &middot; ' + classLabel + ' (Ops ' + ops + ')</span>';
+
+      var grid = document.getElementById("shipGrid");
+      if (filtered.length === 0) {
+        grid.innerHTML = '<div class="filter-card" style="grid-column:1/-1; text-align:center;">No ships match <strong>' + starLabel + ' + ' + classLabel + '</strong> with your current filters. Click <strong>Reset All Filters</strong> to view all 25 ships.</div>';
+        return;
+      }
+
+      var htmlParts = [];
+      for (var i = 0; i < filtered.length; i++) {
+        var s = filtered[i];
+        var isSelected = compareIds.indexOf(s.id) !== -1;
+        var readyLabel = s.opsUnlock <= ops ? "Ops " + s.opsUnlock + " (Unlocked)" : "Unlocks Ops " + s.opsUnlock;
+        var primaryCrewShort = s.crews.grinding.split("(")[0].trim();
+        var scrapShort = s.verdictType === "scrap" ? "Scrap at Ops 39+" : "Keep / Loop Core";
+
+        htmlParts.push(
+          '<article class="ship-card">' +
+            '<div>' +
+              '<div class="ship-top">' +
+                '<span class="star-badge">' + s.stars + '&#9733; &bull; ' + s.rarity + '</span>' +
+                '<span class="class-badge">' + s.shipClass + ' &bull; ' + s.faction + '</span>' +
+              '</div>' +
+              '<div class="ship-title-row">' +
+                '<h2 class="ship-name">' + s.name + '</h2>' +
+                '<span class="ops-pill">' + readyLabel + '</span>' +
+              '</div>' +
+              '<div class="ship-meta">Max Tier ' + s.maxTier + ' &bull; Warp ' + s.warpMin + '&ndash;' + s.warpMax.toLocaleString() + '</div>' +
+              '<span class="verdict-tag ' + getVerdictClass(s.verdictType) + '">' + s.verdict + '</span>' +
+              '<p class="ship-summary">' + s.primaryUse + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<div class="mini-stats">' +
+                '<div><span>Primary Crew</span>' + primaryCrewShort + '</div>' +
+                '<div><span>Scrap / Keep</span>' + scrapShort + '</div>' +
+              '</div>' +
+              '<div class="card-actions">' +
+                '<button class="btn-open" type="button" data-action="open" data-ship-id="' + s.id + '">Inspect Full Profile &#8594;</button>' +
+                '<button class="btn-compare ' + (isSelected ? "selected" : "") + '" type="button" data-action="compare" data-ship-id="' + s.id + '">' +
+                  (isSelected ? "&#10003; Added" : "+ Compare") +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+      grid.innerHTML = htmlParts.join("");
+    }
+
+    document.getElementById("shipGrid").addEventListener("click", function (e) {
+      var target = e.target;
+      while (target && target !== this) {
+        if (target.tagName === "BUTTON" && target.getAttribute("data-action")) {
+          var action = target.getAttribute("data-action");
+          var shipId = target.getAttribute("data-ship-id");
+          if (action === "open") {
+            openShipModal(shipId);
+          } else if (action === "compare") {
+            toggleCompare(shipId);
+          }
+          return;
+        }
+        target = target.parentNode;
+      }
+    });
+
+    function openShipModal(shipId) {
+      var ship = null;
+      for (var i = 0; i < allShips.length; i++) {
+        if (allShips[i].id === shipId) {
+          ship = allShips[i];
+          break;
+        }
+      }
+      if (!ship) return;
+      currentModalShip = ship;
+      window.location.hash = "ship=" + ship.id;
+
+      var badgesHtml = (ship.badges || []).map(function (b) {
+        return '<span class="class-badge" style="color:var(--accent-cyan);">' + b + '</span>';
+      }).join(" ");
+
+      var refitsHtml = (ship.refits || []).map(function (r, idx) {
+        return '<button class="filter-btn ' + (idx === 0 ? "active" : "") + '" type="button" onclick="selectRefit(' + idx + ')">' + r.name + '</button>';
+      }).join("");
+
+      var toolHtml = ship.linkedTool
+        ? '<div class="detail-panel" style="margin-top:14px; border-color:var(--accent-cyan);">' +
+            '<h3>Connected Interactive Calculator</h3>' +
+            '<p style="margin-bottom:8px;">Optimize crews, warp ranges, and resource yields for the <strong>' + ship.name + '</strong>:</p>' +
+            '<a class="back-link" href="' + ship.linkedTool.url + '">Open ' + ship.linkedTool.name + ' &#8594;</a>' +
+          '</div>'
+        : "";
+
+      var g4PackHtml = ship.stars >= 4
+        ? '<div class="companion-strip" style="margin-top:16px;">' +
+            '<div class="companion-text">' +
+              '<span>Grade ' + ship.stars + ' Upgrade &amp; Scrapping Sheet:</span> Need exact tier-by-tier refined material totals and scrapping ROI tables offline? Grab the <strong>$5.00 G4&ndash;G7 Master Fleet &amp; Scrapping Companion Pack</strong> on Ko-fi.' +
+            '</div>' +
+            '<a class="kofi-cta" href="https://ko-fi.com/deepspacemechanics/shop" target="_blank" rel="noopener">Get $5 Companion Pack &#8594;</a>' +
+          '</div>'
+        : "";
+
+      document.getElementById("shipModalContent").innerHTML =
+        '<div class="brand-tag">' + ship.gradeLabel + ' &bull; ' + ship.shipClass + ' &bull; ' + ship.faction + ' (' + ship.rarity + ')</div>' +
+        '<h2 style="font-size:1.6rem; margin-bottom:8px;">' + ship.name + '</h2>' +
+        '<div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px;">' +
+          '<span class="verdict-tag ' + getVerdictClass(ship.verdictType) + '" style="margin-bottom:0;">' + ship.verdict + '</span>' +
+          '<span class="class-badge">Unlocks Ops ' + ship.opsUnlock + '</span>' +
+          badgesHtml +
+        '</div>' +
+        '<div class="schematic-box">' +
+          '<div id="modalSvgWrap">' + renderShipSvg(ship, false) + '</div>' +
+          '<div>' +
+            '<div style="font-size:0.82rem; color:var(--text-secondary); text-transform:uppercase; font-weight:700;">Hull &amp; Refit Visual Preview</div>' +
+            '<div id="refitBonusText" style="font-size:0.94rem; margin-top:4px;">' + (ship.refits[0] ? ship.refits[0].bonus : "") + '</div>' +
+            '<div class="refit-pills" id="refitPills">' + refitsHtml + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="slider-box">' +
+          '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">' +
+            '<strong style="color:var(--accent-cyan);">Interactive Tier &amp; Warp Range Preview: <span id="tierValLabel">Tier 1 / ' + ship.maxTier + '</span></strong>' +
+            '<span id="tierWarpLabel" style="color:var(--accent-amber); font-weight:700;">Est. Warp Range: ' + ship.warpMin + '</span>' +
+          '</div>' +
+          '<input id="tierSlider" type="range" min="1" max="' + ship.maxTier + '" value="1" oninput="updateTierSlider(this.value)" />' +
+          '<div id="tierPhaseLabel" style="font-size:0.86rem; color:var(--text-secondary);">Early Tier Build: Focus on base Shipyard &amp; Warp Core upgrades.</div>' +
+        '</div>' +
+        '<div class="detail-grid">' +
+          '<div class="detail-panel">' +
+            '<h3>Origins &amp; Blueprint Sourcing</h3>' +
+            '<p style="margin-bottom:8px;"><strong>Lore Origin:</strong> ' + ship.origins + '</p>' +
+            '<p><strong>How to Unlock:</strong> ' + ship.unlockSource + '</p>' +
+          '</div>' +
+          '<div class="detail-panel">' +
+            '<h3>Primary Role &amp; Firing Pattern</h3>' +
+            '<p style="margin-bottom:8px;"><strong>Primary Use:</strong> ' + ship.primaryUse + '</p>' +
+            '<p style="margin-bottom:8px;"><strong>Weapons:</strong> ' + ship.firingPattern + '</p>' +
+            '<p><strong>Ship Ability (' + ship.abilityName + '):</strong> ' + ship.abilityDesc + '</p>' +
+          '</div>' +
+        '</div>' +
+        '<div class="detail-panel" style="margin-top:14px;">' +
+          '<h3>Best Bridge &amp; Lower-Deck Crews</h3>' +
+          '<ul>' +
+            '<li style="margin-bottom:6px;"><strong>Primary Loop / Hostile Grinding:</strong> ' + ship.crews.grinding + '</li>' +
+            '<li style="margin-bottom:6px;"><strong>Armadas / PvP / Specialized Role:</strong> ' + ship.crews.specialty + '</li>' +
+            '<li><strong>Lower Deck Synergies:</strong> ' + ship.crews.lowerDeck + '</li>' +
+          '</ul>' +
+        '</div>' +
+        '<div class="detail-grid">' +
+          '<div class="detail-panel">' +
+            '<h3>Upgrade Notes &amp; Refinery Protocols</h3>' +
+            '<p style="margin-bottom:8px;"><strong>Upgrade Path:</strong> ' + ship.upgradeNotes + '</p>' +
+            '<p><strong>Refinery / Archive Loop:</strong> ' + ship.refineryProtocols + '</p>' +
+          '</div>' +
+          '<div class="detail-panel">' +
+            '<h3>Scrapping ROI &amp; Keep Verdict</h3>' +
+            '<p>' + ship.scrappingRoi + '</p>' +
+          '</div>' +
+        '</div>' +
+        toolHtml +
+        g4PackHtml;
+
+      document.getElementById("shipModal").classList.add("open");
+    }
+
+    function selectRefit(idx) {
+      if (!currentModalShip) return;
+      var refit = currentModalShip.refits[idx];
+      document.getElementById("modalSvgWrap").innerHTML = renderShipSvg(currentModalShip, idx > 0);
+      document.getElementById("refitBonusText").textContent = refit ? refit.bonus : "";
+      var pills = document.querySelectorAll("#refitPills .filter-btn");
+      for (var i = 0; i < pills.length; i++) {
+        if (i === idx) {
+          pills[i].classList.add("active");
+        } else {
+          pills[i].classList.remove("active");
+        }
+      }
+    }
+
+    function updateTierSlider(val) {
+      if (!currentModalShip) return;
+      var t = parseInt(val, 10);
+      var maxT = currentModalShip.maxTier;
+      var ratio = maxT > 1 ? (t - 1) / (maxT - 1) : 1;
+      var estWarp = Math.round(currentModalShip.warpMin + ratio * (currentModalShip.warpMax - currentModalShip.warpMin));
+
+      document.getElementById("tierValLabel").textContent = "Tier " + t + " / " + maxT;
+      document.getElementById("tierWarpLabel").textContent = "Est. Warp Range: " + estWarp.toLocaleString();
+
+      var phase = "Early Tiers: Focus on Common refined materials and base Warp Core range.";
+      if (t === maxT) {
+        phase = "Max Tier (" + maxT + "): Maximum warp range unlocked; eligible for Independent Archive Mastery or peak Scrapyard payout.";
+      } else if (ratio >= 0.65) {
+        phase = "Upper Tiers: Requires Rare/Epic refined materials; unlocks deep-space system access.";
+      } else if (ratio >= 0.3) {
+        phase = "Mid Tiers: Primary Uncommon refined material investment window.";
+      }
+      document.getElementById("tierPhaseLabel").textContent = phase;
+    }
+
+    function closeShipModal() {
+      document.getElementById("shipModal").classList.remove("open");
+      if (window.location.hash.indexOf("#ship=") === 0 && window.history && window.history.replaceState) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    }
+
+    function toggleCompare(shipId) {
+      var idx = compareIds.indexOf(shipId);
+      if (idx >= 0) {
+        compareIds.splice(idx, 1);
+      } else {
+        if (compareIds.length >= 3) {
+          compareIds.shift();
+        }
+        compareIds.push(shipId);
+      }
+      updateCompareBar();
+      renderShips();
+    }
+
+    function clearCompare() {
+      compareIds = [];
+      updateCompareBar();
+      renderShips();
+    }
+
+    function updateCompareBar() {
+      var bar = document.getElementById("compareBar");
+      var txt = document.getElementById("compareBarText");
+      if (compareIds.length === 0) {
+        bar.classList.remove("visible");
+        return;
+      }
+      var names = compareIds.map(function (id) {
+        for (var i = 0; i < allShips.length; i++) {
+          if (allShips[i].id === id) return allShips[i].name;
+        }
+        return id;
+      });
+      txt.textContent = "Compare (" + compareIds.length + "/3): " + names.join(" vs. ");
+      bar.classList.add("visible");
+    }
+
+    function openCompareModal() {
+      if (compareIds.length === 0) return;
+      var selected = [];
+      for (var i = 0; i < compareIds.length; i++) {
+        for (var j = 0; j < allShips.length; j++) {
+          if (allShips[j].id === compareIds[i]) {
+            selected.push(allShips[j]);
+            break;
+          }
+        }
+      }
+      var headers = selected.map(function (s) {
+        return '<th>' + s.name + '<br><span style="color:var(--text-secondary); font-weight:400;">' + s.gradeLabel + ' &bull; ' + s.shipClass + '</span></th>';
+      }).join("");
+
+      function row(label, fn) {
+        return '<tr><td><strong>' + label + '</strong></td>' + selected.map(function (s) { return '<td>' + fn(s) + '</td>'; }).join("") + '</tr>';
+      }
+
+      document.getElementById("compareModalContent").innerHTML =
+        '<div class="brand-tag">Deep Space Mechanics</div>' +
+        '<h2 style="margin-bottom:8px;">Side-by-Side Ship Comparison</h2>' +
+        '<div class="table-wrap"><table><thead><tr><th>Attribute</th>' + headers + '</tr></thead><tbody>' +
+          row("Faction & Rarity", function (s) { return s.faction + " (" + s.rarity + ")"; }) +
+          row("Ops Unlock", function (s) { return "Ops " + s.opsUnlock; }) +
+          row("Max Tier", function (s) { return "Tier " + s.maxTier; }) +
+          row("Warp Range", function (s) { return s.warpMin + " &ndash; " + s.warpMax.toLocaleString(); }) +
+          row("Tactical Verdict", function (s) { return "<strong>" + s.verdict + "</strong>"; }) +
+          row("Weapons & Pattern", function (s) { return s.firingPattern; }) +
+          row("Ship Ability", function (s) { return "<strong>" + s.abilityName + ":</strong> " + s.abilityDesc; }) +
+          row("Primary Crew", function (s) { return s.crews.grinding; }) +
+          row("Lower Deck Synergy", function (s) { return s.crews.lowerDeck; }) +
+          row("Scrapping ROI", function (s) { return s.scrappingRoi; }) +
+        '</tbody></table></div>';
+
+      document.getElementById("compareModal").classList.add("open");
+    }
+
+    function closeCompareModal() {
+      document.getElementById("compareModal").classList.remove("open");
+    }
+
+    function handleHashOpen() {
+      var h = window.location.hash;
+      if (h && h.indexOf("#ship=") === 0) {
+        var id = h.replace("#ship=", "").trim();
+        for (var i = 0; i < allShips.length; i++) {
+          if (allShips[i].id === id) {
+            openShipModal(id);
+            break;
+          }
+        }
+      }
+    }
+
+    window.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        closeShipModal();
+        closeCompareModal();
+      }
+    });
+
+    loadShipsData();
+  </script>
+  <script data-goatcounter="https://deepspacemechanics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
