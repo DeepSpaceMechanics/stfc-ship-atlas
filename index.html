@@ -724,6 +724,7 @@
       line-height: 1.5;
       font-size: 0.8rem;
     }
+    .dsm-discord-row { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
   </style>
 </head>
 <body>
@@ -6240,6 +6241,7 @@
             '<p>' + ship.scrappingRoi + '</p>' +
           '</div>' +
         '</div>' +
+        '<div class="dsm-discord-row"><button type="button" class="dsm-discord-btn" onclick="copyShipDiscord(this)">Copy Ship Profile for Discord</button></div>' +
         toolHtml +
         g4PackHtml;
 
@@ -6392,6 +6394,17 @@
     });
 
     loadShipsData();
+    function copyShipDiscord(btn) {
+  if (!currentModalShip) return;
+  var s = currentModalShip;
+  var msg = "**" + s.name + "** (" + s.stars + "★ " + s.rarity + " " + s.faction + " " + s.shipClass + " | Ops " + s.opsUnlock + " | Warp " + s.warpMin + "–" + s.warpMax.toLocaleString() + ")\n" +
+    "• **Verdict:** " + s.verdict + " | **Polaron Cleared:** " + (isPolaronCleared(s) ? "Yes" : "No") + "\n" +
+    "• **Primary Role:** " + s.primaryUse + "\n" +
+    "• **Primary Crew:** " + s.crews.grinding + "\n" +
+    "• **Lower Deck:** " + s.crews.lowerDeck + "\n" +
+    "• **Direct Profile:** https://deepspacemechanics.github.io/stfc-ship-atlas/#ship=" + s.id;
+  if (window.DSM) window.DSM.copyForDiscord(msg);
+}
   </script>
   <script src="https://deepspacemechanics.github.io/assets/dsm-shared.js"></script>
 <script>DSM.renderNav("dsmNavHost", "atlas");</script>
